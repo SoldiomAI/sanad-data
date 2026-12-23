@@ -4671,6 +4671,48 @@
       ]
     },
     {
+      "id": "osint-tk-13581",
+      "severity": "FLASH",
+      "sparkle": true,
+      "unread": false,
+      "is_pushed_notification": true,
+      "category_en": "KUWAIT OFFICIAL",
+      "category_ar": "Kuwait Official",
+      "list_tag": "Kuwait Official",
+      "custom_rule": "Kcg",
+      "title_en": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base",
+      "title_ar": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base",
+      "regen_ai_brief_en": [
+        "• Multi-Source Corroboration: Verified across 1 independent source(s) (Bing News query) with composite risk score 8.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
+      ],
+      "regen_ai_brief_ar": [
+        "• Multi-Source Corroboration: Verified across 1 independent source(s) (Bing News query) with composite risk score 8.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
+      ],
+      "location_label": "Kuwait City · Al Kuwayt · 0.4 mi N",
+      "lat": 29.3697,
+      "lon": 47.9783,
+      "distance_mi": 0.4,
+      "bearing": "N",
+      "geo_precision": "city",
+      "source_primary": "Bing News query",
+      "sources_count": 1,
+      "url_primary": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c38f0ff6b42bba50f2b4a06a813ee&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fworld%2firan-s-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military-base%2far-AA2k6IBC&c=9973080876155672845&mkt=ar-xa",
+      "timestamp": "2026-12-22T00:45:00Z",
+      "timestamp_utc": "2026-12-22T00:45:00Z",
+      "timeline": [
+        {
+          "time": "00:45 UTC",
+          "location": "Kuwait City · Al Kuwayt",
+          "description": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base",
+          "source": "Bing News query"
+        }
+      ]
+    },
+    {
       "id": "osint-tk-1365",
       "severity": "ALERT",
       "sparkle": false,
@@ -4793,6 +4835,48 @@
           "location": "Kuwait City · Al Kuwayt",
           "description": "Kuwaiti air defenses are currently countering hostile missile and drone attacks, - Kuwaiti Ministry of Defense",
           "source": "Telegram @LiveUAMap"
+        }
+      ]
+    },
+    {
+      "id": "osint-tk-13594",
+      "severity": "ALERT",
+      "sparkle": false,
+      "unread": false,
+      "is_pushed_notification": true,
+      "category_en": "MARITIME EVENTS",
+      "category_ar": "Maritime events",
+      "list_tag": "Maritime events",
+      "custom_rule": "Kcg",
+      "title_en": "📡 Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC 📌 Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy says two more oil tankers have caught fire after hitting sea mines in the Strait of Hormuz, bringing to four the number of vessels that caught fire while attempting to transfer oil illegally in the strategic waterway. In a statement on Wednesday evening, the IRGC Navy said the tankers were hit in separate incidents, one east and the other west of the strait. They were taking part in an “illegal” ship-to-ship (STS) transfer of crude oil, it said. ​",
+      "title_ar": "📡 Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC 📌 Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy says two more oil tankers have caught fire after hitting sea mines in the Strait of Hormuz, bringing to four the number of vessels that caught fire while attempting to transfer oil illegally in the strategic waterway. In a statement on Wednesday evening, the IRGC Navy said the tankers were hit in separate incidents, one east and the other west of the strait. They were taking part in an “illegal” ship-to-ship (STS) transfer of crude oil, it said. ​",
+      "regen_ai_brief_en": [
+        "• Multi-Source Corroboration: Verified across 1 independent source(s) (tg:irna_en) with composite risk score 7.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Maritime events · Custom Alert Rule: Kcg"
+      ],
+      "regen_ai_brief_ar": [
+        "• Multi-Source Corroboration: Verified across 1 independent source(s) (tg:irna_en) with composite risk score 7.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Maritime events · Custom Alert Rule: Kcg"
+      ],
+      "location_label": "Kuwait City · Al Kuwayt · 0.4 mi N",
+      "lat": 29.3697,
+      "lon": 47.9783,
+      "distance_mi": 0.4,
+      "bearing": "N",
+      "geo_precision": "city",
+      "source_primary": "Telegram @irna_en",
+      "sources_count": 1,
+      "url_primary": "https://t.me/Irna_en/43511",
+      "timestamp": "2026-12-23T21:03:15Z",
+      "timestamp_utc": "2026-12-23T21:03:15Z",
+      "timeline": [
+        {
+          "time": "21:03 UTC",
+          "location": "Kuwait City · Al Kuwayt",
+          "description": "📡 Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC 📌 Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy says two more oil tankers have caught fire after hitting sea mines in the Strait of Hormuz, bringing to four the number of vessels that caught fire while attempting to transfer oil illegally in the strategic waterway. In a statement on Wednesday evening, the IRGC Navy said the tankers were hit in separate incidents, one east and the other west of the strait. They were taking part in an “illegal” ship-to-ship (STS) transfer of crude oil, it said. ​",
+          "source": "Telegram @irna_en"
         }
       ]
     },
@@ -6643,96 +6727,12 @@
           "source": "Times Kuwait (+1 sources)"
         }
       ]
-    },
-    {
-      "id": "osint-tk-570",
-      "severity": "ALERT",
-      "sparkle": false,
-      "unread": false,
-      "is_pushed_notification": true,
-      "category_en": "KUWAIT OFFICIAL",
-      "category_ar": "Kuwait Official",
-      "list_tag": "Kuwait Official",
-      "custom_rule": "Kcg",
-      "title_en": "UAE President declares 2027 the Year of Resilience and 28 February the Day of Resilience",
-      "title_ar": "UAE President declares 2027 the Year of Resilience and 28 February the Day of Resilience",
-      "regen_ai_brief_en": [
-        "• Multi-Source Corroboration: Verified across 2 independent source(s) (The National UAE, tg:wamnews_en) with composite risk score 6.0.",
-        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
-        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
-      ],
-      "regen_ai_brief_ar": [
-        "• Multi-Source Corroboration: Verified across 2 independent source(s) (The National UAE, tg:wamnews_en) with composite risk score 6.0.",
-        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
-        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
-      ],
-      "location_label": "Kuwait City · Al Kuwayt · 0.4 mi N",
-      "lat": 29.3697,
-      "lon": 47.9783,
-      "distance_mi": 0.4,
-      "bearing": "N",
-      "geo_precision": "city",
-      "source_primary": "The National UAE",
-      "sources_count": 2,
-      "url_primary": "https://t.me/wamnews_en/32438",
-      "timestamp": "2026-12-23T05:58:45Z",
-      "timestamp_utc": "2026-12-23T05:58:45Z",
-      "timeline": [
-        {
-          "time": "05:58 UTC",
-          "location": "Kuwait City · Al Kuwayt",
-          "description": "UAE President declares 2027 the Year of Resilience and 28 February the Day of Resilience",
-          "source": "The National UAE (+1 sources)"
-        }
-      ]
-    },
-    {
-      "id": "osint-tk-1137",
-      "severity": "ALERT",
-      "sparkle": false,
-      "unread": false,
-      "is_pushed_notification": false,
-      "category_en": "CENTCOM",
-      "category_ar": "استخبارات المصادر المفتوحة",
-      "list_tag": "CENTCOM",
-      "custom_rule": null,
-      "title_en": "Earthquake M 5.3 - South Sandwich Islands region",
-      "title_ar": "Earthquake M 5.3 - South Sandwich Islands region",
-      "regen_ai_brief_en": [
-        "• Multi-Source Corroboration: Verified across 1 independent source(s) (USGS) with composite risk score 5.6.",
-        "• Sector & Proximity: Gulf & Regional OSINT Monitor (0.0 mi N of Kuwait Command Center).",
-        "• Domain Classification: CENTCOM"
-      ],
-      "regen_ai_brief_ar": [
-        "• Multi-Source Corroboration: Verified across 1 independent source(s) (USGS) with composite risk score 5.6.",
-        "• Sector & Proximity: Gulf & Regional OSINT Monitor (0.0 mi N of Kuwait Command Center).",
-        "• Domain Classification: CENTCOM"
-      ],
-      "location_label": "Gulf & Regional OSINT Monitor · 0.0 mi N",
-      "lat": 29.3759,
-      "lon": 47.9774,
-      "distance_mi": 0.0,
-      "bearing": "N",
-      "geo_precision": "city",
-      "source_primary": "USGS",
-      "sources_count": 1,
-      "url_primary": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r",
-      "timestamp": "2026-12-23T16:21:55Z",
-      "timestamp_utc": "2026-12-23T16:21:55Z",
-      "timeline": [
-        {
-          "time": "16:21 UTC",
-          "location": "Gulf & Regional OSINT Monitor",
-          "description": "Earthquake M 5.3 - South Sandwich Islands region",
-          "source": "USGS"
-        }
-      ]
     }
   ],
   "sources_registry_summary": {
     "total_agent_slots": 1000,
     "active_configured_sources": 1000,
-    "harvested_events_in_db": 14831,
+    "harvested_events_in_db": 14903,
     "sector_counts": {
       "ALL": 1000,
       "Gulf": 34,
