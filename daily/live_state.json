@@ -6351,6 +6351,48 @@
       ]
     },
     {
+      "id": "osint-tk-465",
+      "severity": "ALERT",
+      "sparkle": false,
+      "unread": false,
+      "is_pushed_notification": true,
+      "category_en": "KUWAIT OFFICIAL",
+      "category_ar": "Kuwait Official",
+      "list_tag": "Kuwait Official",
+      "custom_rule": "Kcg",
+      "title_en": "Kuwait Club targets Amir Cup final as Fahaheel eyes upset",
+      "title_ar": "Kuwait Club targets Amir Cup final as Fahaheel eyes upset",
+      "regen_ai_brief_en": [
+        "• Multi-Source Corroboration: Verified across 2 independent source(s) (Arab Times Kuwait, Bing News query) with composite risk score 6.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
+      ],
+      "regen_ai_brief_ar": [
+        "• Multi-Source Corroboration: Verified across 2 independent source(s) (Arab Times Kuwait, Bing News query) with composite risk score 6.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
+      ],
+      "location_label": "Kuwait City · Al Kuwayt · 0.4 mi N",
+      "lat": 29.3697,
+      "lon": 47.9783,
+      "distance_mi": 0.4,
+      "bearing": "N",
+      "geo_precision": "city",
+      "source_primary": "Arab Times Kuwait",
+      "sources_count": 2,
+      "url_primary": "https://www.arabtimesonline.com/news/kuwait-club-targets-amir-cup-final-as-fahaheel-eyes-upset/",
+      "timestamp": "2026-12-23T17:07:00Z",
+      "timestamp_utc": "2026-12-23T17:07:00Z",
+      "timeline": [
+        {
+          "time": "17:07 UTC",
+          "location": "Kuwait City · Al Kuwayt",
+          "description": "Kuwait Club targets Amir Cup final as Fahaheel eyes upset",
+          "source": "Arab Times Kuwait (+1 sources)"
+        }
+      ]
+    },
+    {
       "id": "osint-tk-1763",
       "severity": "URGENT",
       "sparkle": false,
@@ -6685,54 +6727,12 @@
           "source": "Times Kuwait (+1 sources)"
         }
       ]
-    },
-    {
-      "id": "osint-tk-372",
-      "severity": "ALERT",
-      "sparkle": false,
-      "unread": false,
-      "is_pushed_notification": true,
-      "category_en": "KUWAIT OFFICIAL",
-      "category_ar": "Kuwait Official",
-      "list_tag": "Kuwait Official",
-      "custom_rule": "Kcg",
-      "title_en": "Kuwait University Modernizes Academic Research Infrastructure With Google Cloud Gemini Enterprise (timeskuwait.com)",
-      "title_ar": "Kuwait University Modernizes Academic Research Infrastructure With Google Cloud Gemini Enterprise (timeskuwait.com)",
-      "regen_ai_brief_en": [
-        "• Multi-Source Corroboration: Verified across 2 independent source(s) (Times Kuwait, tg:thetimeskuwait) with composite risk score 6.0.",
-        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
-        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
-      ],
-      "regen_ai_brief_ar": [
-        "• Multi-Source Corroboration: Verified across 2 independent source(s) (Times Kuwait, tg:thetimeskuwait) with composite risk score 6.0.",
-        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
-        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
-      ],
-      "location_label": "Kuwait City · Al Kuwayt · 0.4 mi N",
-      "lat": 29.3697,
-      "lon": 47.9783,
-      "distance_mi": 0.4,
-      "bearing": "N",
-      "geo_precision": "city",
-      "source_primary": "Times Kuwait",
-      "sources_count": 2,
-      "url_primary": "https://t.me/thetimeskuwait/26170",
-      "timestamp": "2026-12-23T11:25:42Z",
-      "timestamp_utc": "2026-12-23T11:25:42Z",
-      "timeline": [
-        {
-          "time": "11:25 UTC",
-          "location": "Kuwait City · Al Kuwayt",
-          "description": "Kuwait University Modernizes Academic Research Infrastructure With Google Cloud Gemini Enterprise (timeskuwait.com)",
-          "source": "Times Kuwait (+1 sources)"
-        }
-      ]
     }
   ],
   "sources_registry_summary": {
     "total_agent_slots": 1000,
     "active_configured_sources": 1000,
-    "harvested_events_in_db": 14903,
+    "harvested_events_in_db": 14960,
     "sector_counts": {
       "ALL": 1000,
       "Gulf": 34,
