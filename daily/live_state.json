@@ -3537,10 +3537,52 @@
       ]
     },
     {
+      "id": "osint-tk-13493",
+      "severity": "ALERT",
+      "sparkle": false,
+      "unread": true,
+      "is_pushed_notification": true,
+      "category_en": "KUWAIT OFFICIAL",
+      "category_ar": "Kuwait Official",
+      "list_tag": "Kuwait Official",
+      "custom_rule": "Kcg",
+      "title_en": "Houthi aggression draws sharp rebuke from Kuwait Cabinet",
+      "title_ar": "Houthi aggression draws sharp rebuke from Kuwait Cabinet",
+      "regen_ai_brief_en": [
+        "• Multi-Source Corroboration: Verified across 3 independent source(s) (Arab Times Kuwait, Bing News query, Google News Kuwait query) with composite risk score 8.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
+      ],
+      "regen_ai_brief_ar": [
+        "• Multi-Source Corroboration: Verified across 3 independent source(s) (Arab Times Kuwait, Bing News query, Google News Kuwait query) with composite risk score 8.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
+      ],
+      "location_label": "Kuwait City · Al Kuwayt · 0.4 mi N",
+      "lat": 29.3697,
+      "lon": 47.9783,
+      "distance_mi": 0.4,
+      "bearing": "N",
+      "geo_precision": "city",
+      "source_primary": "Arab Times Kuwait",
+      "sources_count": 3,
+      "url_primary": "https://www.arabtimesonline.com/news/houthi-aggression-draws-sharp-rebuke-from-kuwait-cabinet/",
+      "timestamp": "2026-12-23T20:30:12Z",
+      "timestamp_utc": "2026-12-23T20:30:12Z",
+      "timeline": [
+        {
+          "time": "20:30 UTC",
+          "location": "Kuwait City · Al Kuwayt",
+          "description": "Houthi aggression draws sharp rebuke from Kuwait Cabinet",
+          "source": "Arab Times Kuwait (+2 sources)"
+        }
+      ]
+    },
+    {
       "id": "osint-tk-1383",
       "severity": "FLASH",
       "sparkle": true,
-      "unread": true,
+      "unread": false,
       "is_pushed_notification": true,
       "category_en": "KUWAIT OFFICIAL",
       "category_ar": "Kuwait Official",
@@ -3575,6 +3617,48 @@
           "location": "Kuwait City · Al Kuwayt",
           "description": "Kuwait Condemns Renewed Iranian Missile and Drone Attacks, Reserves Right to Self-Defense - Arab Times Kuwait News",
           "source": "Google News Kuwait query"
+        }
+      ]
+    },
+    {
+      "id": "osint-tk-459",
+      "severity": "ALERT",
+      "sparkle": false,
+      "unread": false,
+      "is_pushed_notification": true,
+      "category_en": "KUWAIT OFFICIAL",
+      "category_ar": "Kuwait Official",
+      "list_tag": "Kuwait Official",
+      "custom_rule": "Kcg",
+      "title_en": "Kuwait property trade takes massive 42% hit",
+      "title_ar": "Kuwait property trade takes massive 42% hit",
+      "regen_ai_brief_en": [
+        "• Multi-Source Corroboration: Verified across 3 independent source(s) (Arab Times Kuwait, Google News Kuwait query, Bing News query) with composite risk score 8.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
+      ],
+      "regen_ai_brief_ar": [
+        "• Multi-Source Corroboration: Verified across 3 independent source(s) (Arab Times Kuwait, Google News Kuwait query, Bing News query) with composite risk score 8.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Kuwait Official · Custom Alert Rule: Kcg"
+      ],
+      "location_label": "Kuwait City · Al Kuwayt · 0.4 mi N",
+      "lat": 29.3697,
+      "lon": 47.9783,
+      "distance_mi": 0.4,
+      "bearing": "N",
+      "geo_precision": "city",
+      "source_primary": "Arab Times Kuwait",
+      "sources_count": 3,
+      "url_primary": "https://www.arabtimesonline.com/news/kuwait-property-trade-takes-massive-42-hit/",
+      "timestamp": "2026-12-23T20:02:15Z",
+      "timestamp_utc": "2026-12-23T20:02:15Z",
+      "timeline": [
+        {
+          "time": "20:02 UTC",
+          "location": "Kuwait City · Al Kuwayt",
+          "description": "Kuwait property trade takes massive 42% hit",
+          "source": "Arab Times Kuwait (+2 sources)"
         }
       ]
     },
@@ -4713,6 +4797,48 @@
       ]
     },
     {
+      "id": "osint-tk-13482",
+      "severity": "ALERT",
+      "sparkle": false,
+      "unread": false,
+      "is_pushed_notification": true,
+      "category_en": "MARITIME EVENTS",
+      "category_ar": "Maritime events",
+      "list_tag": "Maritime events",
+      "custom_rule": "Kcg",
+      "title_en": "قطر تدين استهداف إيران ناقلة الغاز الشمال وتؤكد حقها في حماية مصالحها",
+      "title_ar": "قطر تدين استهداف إيران ناقلة الغاز الشمال وتؤكد حقها في حماية مصالحها",
+      "regen_ai_brief_en": [
+        "• Multi-Source Corroboration: Verified across 1 independent source(s) (Al-Quds Newspaper) with composite risk score 7.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Maritime events · Custom Alert Rule: Kcg"
+      ],
+      "regen_ai_brief_ar": [
+        "• Multi-Source Corroboration: Verified across 1 independent source(s) (Al-Quds Newspaper) with composite risk score 7.0.",
+        "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
+        "• Domain Classification: Maritime events · Custom Alert Rule: Kcg"
+      ],
+      "location_label": "Kuwait City · Al Kuwayt · 0.4 mi N",
+      "lat": 29.3697,
+      "lon": 47.9783,
+      "distance_mi": 0.4,
+      "bearing": "N",
+      "geo_precision": "city",
+      "source_primary": "Al-Quds Newspaper",
+      "sources_count": 1,
+      "url_primary": "https://alquds.com/ar/posts/531791-qatar-condemns-iran-attack-gas-tanker",
+      "timestamp": "2026-12-23T20:36:49Z",
+      "timestamp_utc": "2026-12-23T20:36:49Z",
+      "timeline": [
+        {
+          "time": "20:36 UTC",
+          "location": "Kuwait City · Al Kuwayt",
+          "description": "قطر تدين استهداف إيران ناقلة الغاز الشمال وتؤكد حقها في حماية مصالحها",
+          "source": "Al-Quds Newspaper"
+        }
+      ]
+    },
+    {
       "id": "osint-tk-330",
       "severity": "URGENT",
       "sparkle": false,
@@ -5805,7 +5931,7 @@
       ]
     },
     {
-      "id": "osint-tk-459",
+      "id": "osint-tk-13492",
       "severity": "ALERT",
       "sparkle": false,
       "unread": false,
@@ -5814,8 +5940,8 @@
       "category_ar": "Kuwait Official",
       "list_tag": "Kuwait Official",
       "custom_rule": "Kcg",
-      "title_en": "Kuwait property trade takes massive 42% hit",
-      "title_ar": "Kuwait property trade takes massive 42% hit",
+      "title_en": "Can a Thumbs-Up Cost You $82,000?",
+      "title_ar": "Can a Thumbs-Up Cost You $82,000?",
       "regen_ai_brief_en": [
         "• Multi-Source Corroboration: Verified across 2 independent source(s) (Arab Times Kuwait, Google News Kuwait query) with composite risk score 6.0.",
         "• Sector & Proximity: Kuwait City · Al Kuwayt (0.4 mi N of Kuwait Command Center).",
@@ -5834,14 +5960,14 @@
       "geo_precision": "city",
       "source_primary": "Arab Times Kuwait",
       "sources_count": 2,
-      "url_primary": "https://www.arabtimesonline.com/news/kuwait-property-trade-takes-massive-42-hit/",
-      "timestamp": "2026-12-23T20:02:15Z",
-      "timestamp_utc": "2026-12-23T20:02:15Z",
+      "url_primary": "https://www.arabtimesonline.com/news/can-a-thumbs-up-cost-you-82000/",
+      "timestamp": "2026-12-23T20:51:45Z",
+      "timestamp_utc": "2026-12-23T20:51:45Z",
       "timeline": [
         {
-          "time": "20:02 UTC",
+          "time": "20:51 UTC",
           "location": "Kuwait City · Al Kuwayt",
-          "description": "Kuwait property trade takes massive 42% hit",
+          "description": "Can a Thumbs-Up Cost You $82,000?",
           "source": "Arab Times Kuwait (+1 sources)"
         }
       ]
@@ -6601,138 +6727,12 @@
           "source": "USGS"
         }
       ]
-    },
-    {
-      "id": "osint-tk-1626",
-      "severity": "URGENT",
-      "sparkle": false,
-      "unread": false,
-      "is_pushed_notification": true,
-      "category_en": "CENTCOM",
-      "category_ar": "استخبارات المصادر المفتوحة",
-      "list_tag": "CENTCOM",
-      "custom_rule": null,
-      "title_en": "عاجل | زيلنسكي لأكسيوس: ترمب وعد بتسريع تسليم صواريخ باتريوت الاعتراضية لأوكرانيا",
-      "title_ar": "عاجل | زيلنسكي لأكسيوس: ترمب وعد بتسريع تسليم صواريخ باتريوت الاعتراضية لأوكرانيا",
-      "regen_ai_brief_en": [
-        "• Multi-Source Corroboration: Verified across 1 independent source(s) (tg:AjaNews) with composite risk score 5.0.",
-        "• Sector & Proximity: Kyiv / Eastern Europe Theater (1715.5 mi NW of Kuwait Command Center).",
-        "• Domain Classification: CENTCOM"
-      ],
-      "regen_ai_brief_ar": [
-        "• Multi-Source Corroboration: Verified across 1 independent source(s) (tg:AjaNews) with composite risk score 5.0.",
-        "• Sector & Proximity: Kyiv / Eastern Europe Theater (1715.5 mi NW of Kuwait Command Center).",
-        "• Domain Classification: CENTCOM"
-      ],
-      "location_label": "Kyiv / Eastern Europe Theater · 1715.5 mi NW",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "distance_mi": 1715.5,
-      "bearing": "NW",
-      "geo_precision": "city",
-      "source_primary": "Telegram @AjaNews",
-      "sources_count": 1,
-      "url_primary": "https://t.me/AjaNews/528193",
-      "timestamp": "2026-12-23T20:25:17Z",
-      "timestamp_utc": "2026-12-23T20:25:17Z",
-      "timeline": [
-        {
-          "time": "20:25 UTC",
-          "location": "Kyiv / Eastern Europe Theater",
-          "description": "عاجل | زيلنسكي لأكسيوس: ترمب وعد بتسريع تسليم صواريخ باتريوت الاعتراضية لأوكرانيا",
-          "source": "Telegram @AjaNews"
-        }
-      ]
-    },
-    {
-      "id": "osint-tk-161",
-      "severity": "ALERT",
-      "sparkle": false,
-      "unread": false,
-      "is_pushed_notification": true,
-      "category_en": "CYBER THREATS",
-      "category_ar": "Cyber Threats",
-      "list_tag": "Cyber Threats",
-      "custom_rule": null,
-      "title_en": "[VEXY RANSOMWARE] - Ransomware Victim: Sunset Ripples Wedding -  #Dark_Web #Data_Breach #OSINT #Ransomware #Threatintel #Tor #Vexy_Ransomware",
-      "title_ar": "[VEXY RANSOMWARE] - Ransomware Victim: Sunset Ripples Wedding -  #Dark_Web #Data_Breach #OSINT #Ransomware #Threatintel #Tor #Vexy_Ransomware",
-      "regen_ai_brief_en": [
-        "• Multi-Source Corroboration: Verified across 2 independent source(s) (Ransomware.live, tg:RedPacketSecurity) with composite risk score 5.0.",
-        "• Sector & Proximity: Gulf & Regional OSINT Monitor (0.0 mi N of Kuwait Command Center).",
-        "• Domain Classification: Cyber Threats"
-      ],
-      "regen_ai_brief_ar": [
-        "• Multi-Source Corroboration: Verified across 2 independent source(s) (Ransomware.live, tg:RedPacketSecurity) with composite risk score 5.0.",
-        "• Sector & Proximity: Gulf & Regional OSINT Monitor (0.0 mi N of Kuwait Command Center).",
-        "• Domain Classification: Cyber Threats"
-      ],
-      "location_label": "Gulf & Regional OSINT Monitor · 0.0 mi N",
-      "lat": 29.3759,
-      "lon": 47.9774,
-      "distance_mi": 0.0,
-      "bearing": "N",
-      "geo_precision": "city",
-      "source_primary": "Ransomware.live",
-      "sources_count": 2,
-      "url_primary": "https://t.me/RedPacketSecurity/129295",
-      "timestamp": "2026-12-23T20:13:13Z",
-      "timestamp_utc": "2026-12-23T20:13:13Z",
-      "timeline": [
-        {
-          "time": "20:13 UTC",
-          "location": "Gulf & Regional OSINT Monitor",
-          "description": "[VEXY RANSOMWARE] - Ransomware Victim: Sunset Ripples Wedding -  #Dark_Web #Data_Breach #OSINT #Ransomware #Threatintel #Tor #Vexy_Ransomware",
-          "source": "Ransomware.live (+1 sources)"
-        }
-      ]
-    },
-    {
-      "id": "osint-tk-160",
-      "severity": "ALERT",
-      "sparkle": false,
-      "unread": false,
-      "is_pushed_notification": true,
-      "category_en": "CYBER THREATS",
-      "category_ar": "Cyber Threats",
-      "list_tag": "Cyber Threats",
-      "custom_rule": null,
-      "title_en": "[INTERLOCK] - Ransomware Victim: ATICO-Fakhreldin Group -  #Dark_Web #Data_Breach #Interlock #OSINT #Ransomware #Threatintel #Tor",
-      "title_ar": "[INTERLOCK] - Ransomware Victim: ATICO-Fakhreldin Group -  #Dark_Web #Data_Breach #Interlock #OSINT #Ransomware #Threatintel #Tor",
-      "regen_ai_brief_en": [
-        "• Multi-Source Corroboration: Verified across 2 independent source(s) (Ransomware.live, tg:RedPacketSecurity) with composite risk score 5.0.",
-        "• Sector & Proximity: Gulf & Regional OSINT Monitor (0.0 mi N of Kuwait Command Center).",
-        "• Domain Classification: Cyber Threats"
-      ],
-      "regen_ai_brief_ar": [
-        "• Multi-Source Corroboration: Verified across 2 independent source(s) (Ransomware.live, tg:RedPacketSecurity) with composite risk score 5.0.",
-        "• Sector & Proximity: Gulf & Regional OSINT Monitor (0.0 mi N of Kuwait Command Center).",
-        "• Domain Classification: Cyber Threats"
-      ],
-      "location_label": "Gulf & Regional OSINT Monitor · 0.0 mi N",
-      "lat": 29.3759,
-      "lon": 47.9774,
-      "distance_mi": 0.0,
-      "bearing": "N",
-      "geo_precision": "city",
-      "source_primary": "Ransomware.live",
-      "sources_count": 2,
-      "url_primary": "https://t.me/RedPacketSecurity/129293",
-      "timestamp": "2026-12-23T20:13:11Z",
-      "timestamp_utc": "2026-12-23T20:13:11Z",
-      "timeline": [
-        {
-          "time": "20:13 UTC",
-          "location": "Gulf & Regional OSINT Monitor",
-          "description": "[INTERLOCK] - Ransomware Victim: ATICO-Fakhreldin Group -  #Dark_Web #Data_Breach #Interlock #OSINT #Ransomware #Threatintel #Tor",
-          "source": "Ransomware.live (+1 sources)"
-        }
-      ]
     }
   ],
   "sources_registry_summary": {
     "total_agent_slots": 1000,
     "active_configured_sources": 1000,
-    "harvested_events_in_db": 14682,
+    "harvested_events_in_db": 14831,
     "sector_counts": {
       "ALL": 1000,
       "Gulf": 34,
