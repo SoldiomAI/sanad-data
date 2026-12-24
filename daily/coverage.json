@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-24T12:15:40Z",
-  "cycles_completed": 5,
-  "events_db_total": 26409,
-  "rows_fetched_this_cycle": 1326,
-  "new_rows_inserted_this_cycle": 476,
+  "updated_utc": "2026-12-24T12:24:49Z",
+  "cycles_completed": 6,
+  "events_db_total": 27161,
+  "rows_fetched_this_cycle": 1620,
+  "new_rows_inserted_this_cycle": 648,
   "direct_connectors": {
     "CISA KEV": {
       "attempted": 1,
@@ -49,11 +49,11 @@
   "social_free": {
     "total_verified_pool": 292,
     "attempted_this_cycle": 292,
-    "succeeded_this_cycle": 246
+    "succeeded_this_cycle": 292
   },
   "rss": {
     "total_verified_pool": 849,
     "attempted_this_cycle": 156,
-    "succeeded_this_cycle": 148
+    "succeeded_this_cycle": 156
   }
 }
