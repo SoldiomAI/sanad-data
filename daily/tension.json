@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:35+00:00",
+ "updated": "2026-12-24T02:53+00:00",
  "note": "مؤشرٌ حسابيٌّ شفّافٌ من كثافة المواد المُسنَدة وحدَها — ليس تقييمًا استخباراتيًّا رسميًّا",
  "formula": "score = min(100, 4·عاجل + 3·ألفاظ تصعيد + 8·تحذيرات + 4·شائعات + 2·أخبار أخرى + بيانات رسمية)",
  "countries": [
@@ -9,170 +9,52 @@
    "en": "Kuwait",
    "lat": 29.3,
    "lon": 47.8,
-   "score": 60,
+   "score": 52,
    "level": "متوتّر",
-   "delta": 4,
+   "delta": 0,
    "parts": {
-    "n": 3,
+    "n": 5,
     "u": 0,
-    "w": 0,
-    "a": 6,
+    "w": 1,
+    "a": 4,
     "r": 1,
-    "o": 2
+    "o": 3
    },
    "events": [
     {
-     "h": "الحرس الثوري الإيراني يعلن مهاجمة \"منظومة باتريوت أمريكية\" في الكويت",
+     "h": "شمس «النصر» تشرق في الكويت بذهب «السوبر السعودي»",
      "g": "حسن",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QdUZTSGxNbHlLbWRib0xIVzU1bVRvYXVlWjZFQ0RTd0tJWXRIdUtORFhRMkNobW1GaldNbG1PZzNBSTZvbWJHcmloRjAwUTUxNTBxeFN3T3VTd2ZWOWfSAWNBVV95cUxPUmNsTmFXYW8wV19sd09wQ1NFVXVwLW1iWnhxMHpacGp4TEFpMnB2eHZXTy1BU2NhVDFJRUdIdzN5OWl4RVB4TWoyUFdnN1JMWFNDQmNZY2R3Z1ZwVG5ST2JRR2M?oc=5",
-     "at": "2026-12-22T04:14+00:00",
-     "src": "BBC"
+     "u": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5356287-%D8%B4%D9%85%D8%B3-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%AA%D8%B4%D8%B1%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+     "at": "2026-12-24T01:54+00:00",
+     "src": "الشرق الأوسط"
     },
     {
-     "h": "الكويت تقر فقدان الجنسية عن 52 شخصاً",
+     "h": "الشيخ عبد الله بن زايد يؤكد تضامن الإمارات الكامل مع الكويت",
      "g": "حسن",
-     "u": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/21/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D9%82%D8%B1-%D9%81%D9%82%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%B9%D9%86-52-%D8%B4%D8%AE%D8%B5%D8%A7-",
-     "at": "2026-12-21T15:37+00:00",
-     "src": "العربية"
-    },
-    {
-     "h": "وزير شئون الديوان الأميري يرعى حفل افتتاح معرض الكويت الفني الثاني في متحف قصر السلام",
-     "g": "صحيح",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WOUlkYzlLcHdvLUJZbmxCVk5vYlE5ZTNJQjZxNG1DN1FIbzZTVWRoX0xMQk1UUmxFNXdIN19vZ0ZmaE80QUtGLTdCWmJoYjA5TUJDQjRsYlZkQQ?oc=5",
-     "at": "2026-12-21T00:08+00:00",
-     "src": "كونا"
-    }
-   ],
-   "signals": [
-    {
-     "kind": "flight",
-     "src": "OpenSky",
-     "lat": 29.3,
-     "lon": 47.8,
-     "detail": "2 طائرةً في المجالِ الجوّيِّ الآن",
-     "url": "https://opensky-network.org/",
-     "at": "2026-12-23T09:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ps",
-   "name": "فلسطين",
-   "en": "Palestine",
-   "lat": 31.9,
-   "lon": 35.2,
-   "score": 37,
-   "level": "مترقّب",
-   "delta": 11,
-   "parts": {
-    "n": 14,
-    "u": 0,
-    "w": 3,
-    "a": 0,
-    "r": 0,
-    "o": 0
-   },
-   "events": [
-    {
-     "h": "جثامين 4 جنود تصل نيبال بعد ضربة إسرائيلية بسوريا",
-     "g": "حسن",
-     "u": "https://www.skynewsarabia.com/world/1913122-%D8%AC%D8%AB%D8%A7%D9%85%D9%8A%D9%86-4-%D8%AC%D9%86%D9%88%D8%AF-%D8%AA%D8%B5%D9%84-%D9%86%D9%8A%D8%A8%D8%A7%D9%84-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A8%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-     "at": "2026-12-23T09:19+00:00",
+     "u": "https://www.skynewsarabia.com/middle-east/1913249-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%A4%D9%83%D8%AF-%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
+     "at": "2026-12-23T19:45+00:00",
      "src": "سكاي نيوز عربية"
     },
     {
-     "h": "الإصابات تضاعفت 4 مرات.. \"التهاب السحايا\" كابوس صحي يهدد رضع غزة",
+     "h": "رونالدو يحتفل باللقب 38 في الكويت",
      "g": "حسن",
-     "u": "https://www.aljazeera.net/news/2026/12/23/%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B6%D8%A7%D8%B9%D9%81%D8%AA-4-%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7",
-     "at": "2026-12-23T06:40+00:00",
-     "src": "الجزيرة نت"
-    },
-    {
-     "h": "من إيران إلى غزة وسوريا، ما الذي حمله أول لقاء بين آيزنكوت وترامب؟",
-     "g": "حسن",
-     "u": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
-     "at": "2026-12-23T06:26+00:00",
-     "src": "بي بي سي عربي"
-    },
-    {
-     "h": "آيزنكوت يلتقي ترامب للمرة الأولى منذ توليه رئاسة الوزراء في إسرائيل",
-     "g": "حسن",
-     "u": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261223-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%84%D8%AA%D9%82%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86%D8%B0-%D8%AA%D9%88%D9%84%D9%8A%D9%87-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-     "at": "2026-12-23T06:18+00:00",
-     "src": "فرانس ٢٤ عربي"
-    },
-    {
-     "h": "غزة.. استشهاد 3 فلسطينيين بنيران الاحتلال وتحذير من كارثة إنسانية مضاعفة",
-     "g": "حسن",
-     "u": "https://www.aljazeera.net/news/2026/12/23/%d8%ba%d8%b2%d8%a9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d8%aa%d9%82%d8%aa%d9%84-3-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d9%8a%d9%86-%d9%88%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d9%85%d9%86?traffic_source=rss",
-     "at": "2026-12-23T05:56+00:00",
-     "src": "الجزيرة نت"
-    }
-   ],
-   "signals": [
-    {
-     "kind": "flight",
-     "src": "OpenSky",
-     "lat": 31.9,
-     "lon": 35.2,
-     "detail": "56 طائرةً في المجالِ الجوّيِّ الآن",
-     "url": "https://opensky-network.org/",
-     "at": "2026-12-23T09:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ir",
-   "name": "إيران",
-   "en": "Iran",
-   "lat": 32.0,
-   "lon": 53.0,
-   "score": 32,
-   "level": "مترقّب",
-   "delta": -37,
-   "parts": {
-    "n": 9,
-    "u": 0,
-    "w": 0,
-    "a": 1,
-    "r": 1,
-    "o": 2
-   },
-   "events": [
-    {
-     "h": "القيادة المركزية الأمريكية تنشر فيديو \"تعطيل\" سفينة حاولت خرق حصار إيران بخليج عُمان",
-     "g": "حسن",
-     "u": "https://arabic.cnn.com/middle-east/article/2026/12/23/centcom-disable-non-compliant-merchant-vessel-in-gulf-of-oman",
-     "at": "2026-12-23T07:50+00:00",
-     "src": "CNN Arabic"
-    },
-    {
-     "h": "من إيران إلى غزة وسوريا، ما الذي حمله أول لقاء بين آيزنكوت وترامب؟",
-     "g": "حسن",
-     "u": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
-     "at": "2026-12-23T06:26+00:00",
-     "src": "بي بي سي عربي"
-    },
-    {
-     "h": "منظمة حقوق الإنسان في إيران تحذر من خطر إعدام ما لا يقل عن 144 سجيناً سياسياً عشية عيد الميلاد",
-     "g": "حسن",
-     "u": "https://www.iranintl.com/202612237808",
-     "at": "2026-12-23T06:12+00:00",
-     "src": "إيران إنترناشونال"
-    },
-    {
-     "h": "آيزنكوت: تحديد إسقاط النظام الإيراني هدفاً خطأ استراتيجي",
-     "g": "حسن",
-     "u": "https://www.alarabiya.net/arab-and-world/2026/12/23/%D8%A7%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D8%B3%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%87%D8%AF%D9%81%D8%A7-%D8%AE%D8%B7%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A",
-     "at": "2026-12-23T05:38+00:00",
+     "u": "https://www.alarabiya.net/sport/2026/12/23/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%84%D9%84%D9%82%D8%A8-%D8%A7%D9%84%D9%80-38-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
+     "at": "2026-12-23T19:19+00:00",
      "src": "العربية"
     },
     {
-     "h": "مباشر: الحرس الثوري الإيراني يتوعّد واشنطن برد \"حاسم وقاس\" عقب مقتل ثلاثة إيرانيين في العراق",
+     "h": "%23الكويت تحبط مخططاً إرهابياً لـ %23داعش يستهدف مناسبات دينية%0A https://ara.tv/0eojj",
+     "g": "",
+     "u": "https://t.me/s/alarabiya",
+     "at": "2026-12-23T17:34:23Z",
+     "src": "Telegram @alarabiya"
+    },
+    {
+     "h": "داخلية الكويت: إحباط مخططين لـ\"داعش والقاعدة\" ضد منشآت حيوية ومناسبات دينية",
      "g": "حسن",
-     "u": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%BA%D8%B2%D8%A9",
-     "at": "2026-12-23T05:29+00:00",
-     "src": "فرانس ٢٤ عربي"
+     "u": "https://arabic.cnn.com/middle-east/article/2026/12/23/kuwaiti-interior-ministry-foiled-isis-plot-targeting-religious-events",
+     "at": "2026-12-23T13:55+00:00",
+     "src": "CNN Arabic"
     }
    ],
    "signals": []
@@ -183,52 +65,286 @@
    "en": "Saudi Arabia",
    "lat": 24.0,
    "lon": 45.0,
-   "score": 20,
-   "level": "هادئ",
-   "delta": -3,
+   "score": 39,
+   "level": "مترقّب",
+   "delta": 13,
    "parts": {
-    "n": 8,
+    "n": 13,
     "u": 0,
-    "w": 1,
+    "w": 4,
     "a": 0,
     "r": 0,
     "o": 1
    },
    "events": [
     {
-     "h": "السوق السعودية تتراجع 0.61 % في التعاملات المبكرة إلى 9829 نقطة",
+     "h": "وزير الدفاع السعودي يصل إلى بكين في زيارة رسمية",
      "g": "حسن",
-     "u": "https://aawsat.com/node/5355918",
-     "at": "2026-12-23T09:15+00:00",
+     "u": "https://aawsat.com/node/5356295",
+     "at": "2026-12-24T02:05+00:00",
      "src": "الشرق الأوسط"
     },
     {
-     "h": "مساعي مانشستر يونايتد للبقاء؛ الشياطين الحمر يسعون لضم هداف الدوري السعودي",
+     "h": "رونالدو يقود النصر للتتويج بالسوبر السعودي ويقترب من حاجز الألف هدف",
      "g": "حسن",
-     "u": "https://www.iranintl.com/202612235367",
-     "at": "2026-12-23T07:20+00:00",
+     "u": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261224-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-992-%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
+     "at": "2026-12-24T02:04+00:00",
+     "src": "فرانس ٢٤ عربي"
+    },
+    {
+     "h": "«التحالف»: اعتراض باليستي أطلقه الحوثيون باتجاه شرق السعودية",
+     "g": "حسن",
+     "u": "https://aawsat.com/node/5356293",
+     "at": "2026-12-24T02:01+00:00",
+     "src": "الشرق الأوسط"
+    },
+    {
+     "h": "شمس «النصر» تشرق في الكويت بذهب «السوبر السعودي»",
+     "g": "حسن",
+     "u": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5356287-%D8%B4%D9%85%D8%B3-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%AA%D8%B4%D8%B1%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+     "at": "2026-12-24T01:54+00:00",
+     "src": "الشرق الأوسط"
+    },
+    {
+     "h": "السعودية تدعم موازنة اليمن بمبلغ 60 مليون دولار",
+     "g": "حسن",
+     "u": "https://aawsat.com/node/5356291",
+     "at": "2026-12-24T01:50+00:00",
+     "src": "الشرق الأوسط"
+    }
+   ],
+   "signals": []
+  },
+  {
+   "id": "iq",
+   "name": "العراق",
+   "en": "Iraq",
+   "lat": 33.0,
+   "lon": 44.0,
+   "score": 39,
+   "level": "مترقّب",
+   "delta": 14,
+   "parts": {
+    "n": 9,
+    "u": 0,
+    "w": 7,
+    "a": 0,
+    "r": 0,
+    "o": 0
+   },
+   "events": [
+    {
+     "h": "«الكتائب» تخطط لـ«شل بغداد»",
+     "g": "حسن",
+     "u": "https://aawsat.com/node/5356292",
+     "at": "2026-12-24T01:59+00:00",
+     "src": "الشرق الأوسط"
+    },
+    {
+     "h": "العراق يستبعد انطلاق الهجمات على ناقلات النفط من أراضيه",
+     "g": "حسن",
+     "u": "https://www.skynewsarabia.com/middle-east/1913245-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B3%D8%AA%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87",
+     "at": "2026-12-24T00:49+00:00",
+     "src": "سكاي نيوز عربية"
+    },
+    {
+     "h": "السعودية تعترض مسيّرات للحوثيين وبغداد تنفي انطلاق الهجمات على ناقلات النفط من أراضيها",
+     "g": "حسن",
+     "u": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+     "at": "2026-12-23T23:33+00:00",
+     "src": "فرانس ٢٤ عربي"
+    },
+    {
+     "h": "القاهرة تُصدر بياناً عن \"تعرض ناقلة نفط على متنها بحارة مصريون لاعتداء\" قرب البصرة",
+     "g": "حسن",
+     "u": "https://arabic.cnn.com/middle-east/article/2026/12/24/cairo-comments-on-attack-on-a-tanker-carrying-egyptians-near-basra",
+     "at": "2026-12-23T22:05+00:00",
+     "src": "CNN بالعربية"
+    },
+    {
+     "h": "استهداف ناقلة نفط ثالثة قبالة البصرة.. \"الهجمات لم تنطلق من العراق\"",
+     "g": "حسن",
+     "u": "https://www.alarabiya.net/arab-and-world/2026/12/23/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%85%D8%B3%D9%8A-%D8%B1%D8%A9-%D8%AC%D9%86%D9%88%D8%A8-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9",
+     "at": "2026-12-23T20:38+00:00",
+     "src": "العربية"
+    }
+   ],
+   "signals": []
+  },
+  {
+   "id": "ir",
+   "name": "إيران",
+   "en": "Iran",
+   "lat": 32.0,
+   "lon": 53.0,
+   "score": 34,
+   "level": "مترقّب",
+   "delta": -15,
+   "parts": {
+    "n": 14,
+    "u": 0,
+    "w": 0,
+    "a": 0,
+    "r": 1,
+    "o": 2
+   },
+   "events": [
+    {
+     "h": "\"تسريبات\" عن خطة ضد إيران خلال 10 أيام يدفع بها هيغسيث والأخير يرد",
+     "g": "حسن",
+     "u": "https://arabic.cnn.com/middle-east/article/2026/12/24/tucker-carlson-hegsith-iran-plan-leak-reaction",
+     "at": "2026-12-24T02:39+00:00",
+     "src": "CNN بالعربية"
+    },
+    {
+     "h": "مقررو الأمم المتحدة الخاصون يحذرون من تصاعد قمع المحامين المستقلين في إيران",
+     "g": "حسن",
+     "u": "https://www.iranintl.com/202612245678",
+     "at": "2026-12-24T00:44+00:00",
      "src": "إيران إنترناشونال"
     },
     {
-     "h": "عاجل | التحالف: الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها المليشيا الحوثية باتجاه منطقة الرياض",
+     "h": "ترامب بعد اجتماعه بآيزنكوت: لا خطط فورية لمزيد من العمليات العسكرية في إيران",
      "g": "حسن",
-     "u": "https://www.aljazeera.net/news/2026/12/23/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%ac%d9%88%d9%8a-%d8%a7%d8%b9%d8%aa%d8%b1%d8%b6-%d9%88%d8%af%d9%85%d8%b1?traffic_source=rss",
-     "at": "2026-12-23T06:09+00:00",
+     "u": "https://www.bbc.com/arabic/articles/crpddvvdej80o?at_medium=RSS&at_campaign=rss",
+     "at": "2026-12-23T23:24+00:00",
+     "src": "بي بي سي عربي"
+    },
+    {
+     "h": "بي بي سي تلجأ إلى الأمم المتحدة بعد تهديدات إيرانية باعتبارها \"هدفاً عسكرياً\"",
+     "g": "حسن",
+     "u": "https://www.bbc.com/arabic/articles/ck4ggpp8e3jjo?at_medium=RSS&at_campaign=rss",
+     "at": "2026-12-23T21:48+00:00",
+     "src": "بي بي سي عربي"
+    },
+    {
+     "h": "بعد لقاء فلوريدا.. ترامب وآيزنكوت يرسمان 3 خطوط حمراء لإيران",
+     "g": "حسن",
+     "u": "https://www.skynewsarabia.com/world/1913248-%D9%84%D9%82%D8%A7%D8%A1-%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B1%D8%B3%D9%85%D8%A7%D9%86-3-%D8%AE%D8%B7%D9%88%D8%B7-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+     "at": "2026-12-23T21:03+00:00",
+     "src": "سكاي نيوز عربية"
+    }
+   ],
+   "signals": []
+  },
+  {
+   "id": "ps",
+   "name": "فلسطين",
+   "en": "Palestine",
+   "lat": 31.9,
+   "lon": 35.2,
+   "score": 32,
+   "level": "مترقّب",
+   "delta": -4,
+   "parts": {
+    "n": 16,
+    "u": 0,
+    "w": 0,
+    "a": 0,
+    "r": 0,
+    "o": 0
+   },
+   "events": [
+    {
+     "h": "هآرتس: ترامب لن يمنح إسرائيل تفويضاً مطلقاً بعد الآن لمتابعة جميع أهدافها الإقليمية",
+     "g": "حسن",
+     "u": "https://www.iranintl.com/202612248480",
+     "at": "2026-12-24T02:11+00:00",
+     "src": "إيران إنترناشونال"
+    },
+    {
+     "h": "ساندرز يتوعد بعرقلة صفقات ترمب لتسليح إسرائيل",
+     "g": "حسن",
+     "u": "https://www.aljazeera.net/news/2026/12/24/%d8%b3%d8%a7%d9%86%d8%af%d8%b1%d8%b2-%d9%8a%d8%aa%d9%88%d8%b9%d8%af-%d8%a8%d8%b9%d8%b1%d9%82%d9%84%d8%a9-%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%aa%d8%b1%d9%85%d8%a8-%d9%84%d8%aa%d8%b3%d9%84%d9%8a%d8%ad?traffic_source=rss",
+     "at": "2026-12-23T22:24+00:00",
      "src": "الجزيرة نت"
     },
     {
-     "h": "الجزيرة نت.. ما حقيقة تشققات الأرض في ليبيا؟ ما أثر الرياضة على جسمك؟",
+     "h": "فوضى نتنياهو.. هل ستُشعل حربا أهلية في إسرائيل؟",
      "g": "حسن",
-     "u": "https://www.aljazeera.net/video/2026/12/23/%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d8%aa-%d9%85%d8%a7-%d8%ad%d9%82%d9%8a%d9%82%d8%a9-%d8%aa%d8%b4%d9%82%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%b1%d8%b6-%d9%81%d9%8a?traffic_source=rss",
-     "at": "2026-12-23T05:50+00:00",
+     "u": "https://www.aljazeera.net/politics/2026/12/24/%d9%86%d8%aa%d9%86%d9%8a%d8%a7%d9%87%d9%88-%d9%88%d9%85%d9%82%d8%a7%d9%85%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d9%88%d8%b6%d9%89-%d9%84%d8%a5%d8%b3%d9%82%d8%a7%d8%b7-%d8%ad%d9%83%d9%88%d9%85%d8%a9?traffic_source=rss",
+     "at": "2026-12-23T22:03+00:00",
      "src": "الجزيرة نت"
     },
     {
-     "h": "هل السعودية أقرب للتطبيع مع إسرائيل؟.. ترامب يرد",
+     "h": "شهادة عائد من غزة.. رفح لم تعد موجودة وأفق لا نهاية له من الخيام",
      "g": "حسن",
-     "u": "https://arabic.cnn.com/middle-east/article/2026/12/23/saudi-israel-normalization-trump-response",
-     "at": "2026-12-23T02:42+00:00",
-     "src": "CNN Arabic"
+     "u": "https://www.aljazeera.net/news/2026/12/23/%D9%84%D9%8A%D8%A7%D9%84-%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9-%D9%88%D8%A3%D9%81%D9%82-%D9%85%D9%86-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%83%D9%8A%D9%81-%D8%AA%D9%81%D8%A7%D9%82%D9%85",
+     "at": "2026-12-23T20:44+00:00",
+     "src": "الجزيرة نت"
+    },
+    {
+     "h": "عاجل | وزارة الصحة بغزة: توقف المولد الرئيسي الثاني في مستشفى الرنتيسي التخصصي للأطفال عن العمل بشكل كامل",
+     "g": "",
+     "u": "https://t.me/s/ajanews",
+     "at": "2026-12-23T17:34:24Z",
+     "src": "Telegram @ajanews"
+    }
+   ],
+   "signals": [
+    {
+     "kind": "flight",
+     "src": "OpenSky",
+     "lat": 31.9,
+     "lon": 35.2,
+     "detail": "32 طائرةً في المجالِ الجوّيِّ الآن",
+     "url": "https://opensky-network.org/",
+     "at": "2026-12-24T02:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ye",
+   "name": "اليمن",
+   "en": "Yemen",
+   "lat": 15.5,
+   "lon": 47.5,
+   "score": 21,
+   "level": "هادئ",
+   "delta": 0,
+   "parts": {
+    "n": 6,
+    "u": 0,
+    "w": 3,
+    "a": 0,
+    "r": 0,
+    "o": 0
+   },
+   "events": [
+    {
+     "h": "«التحالف»: اعتراض باليستي أطلقه الحوثيون باتجاه شرق السعودية",
+     "g": "حسن",
+     "u": "https://aawsat.com/node/5356293",
+     "at": "2026-12-24T02:01+00:00",
+     "src": "الشرق الأوسط"
+    },
+    {
+     "h": "السعودية تدعم موازنة اليمن بمبلغ 60 مليون دولار",
+     "g": "حسن",
+     "u": "https://aawsat.com/node/5356291",
+     "at": "2026-12-24T01:50+00:00",
+     "src": "الشرق الأوسط"
+    },
+    {
+     "h": "عاجل | القوات الحكومية اليمنية: نفذنا ٩١٣ عملية استهداف لمليشيا الحوثي الإرهابية خلال الساعات الماضية",
+     "g": "",
+     "u": "https://t.me/s/ajanews",
+     "at": "2026-12-23T17:34:24Z",
+     "src": "Telegram @ajanews"
+    },
+    {
+     "h": "مصر تفرض ضوابط جديدة لدخول اليمنيين اعتباراً من يناير 2027 https://ara.tv/a5srq",
+     "g": "",
+     "u": "https://t.me/s/alarabiya",
+     "at": "2026-12-23T17:34:23Z",
+     "src": "Telegram @alarabiya"
+    },
+    {
+     "h": "بعد عقدين بغوانتانامو.. 11 يمنيا يواجهون خطر الترحيل من عمان وتحذير من \"قتلهم\"",
+     "g": "حسن",
+     "u": "https://www.aljazeera.net/news/2026/12/23/%D8%A8%D8%B9%D8%AF-%D8%B9%D9%82%D8%AF%D9%8A%D9%86-%D8%A8%D8%BA%D9%88%D8%A7%D9%86%D8%AA%D8%A7%D9%86%D8%A7%D9%85%D9%88-11-%D9%8A%D9%85%D9%86%D9%8A%D8%A7-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86",
+     "at": "2026-12-23T12:30+00:00",
+     "src": "الجزيرة نت"
     }
    ],
    "signals": []
@@ -239,126 +355,11 @@
    "en": "Oman",
    "lat": 21.0,
    "lon": 57.0,
-   "score": 18,
+   "score": 15,
    "level": "هادئ",
    "delta": 0,
    "parts": {
     "n": 7,
-    "u": 0,
-    "w": 1,
-    "a": 0,
-    "r": 0,
-    "o": 1
-   },
-   "events": [
-    {
-     "h": "القيادة المركزية الأمريكية تنشر فيديو \"تعطيل\" سفينة حاولت خرق حصار إيران بخليج عُمان",
-     "g": "حسن",
-     "u": "https://arabic.cnn.com/middle-east/article/2026/12/23/centcom-disable-non-compliant-merchant-vessel-in-gulf-of-oman",
-     "at": "2026-12-23T07:50+00:00",
-     "src": "CNN Arabic"
-    },
-    {
-     "h": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
-     "g": "حسن",
-     "u": "https://www.bbc.com/arabic/articles/c84gg90910lqo",
-     "at": "2026-12-23T00:01+00:00",
-     "src": "BBC"
-    },
-    {
-     "h": "بين الوساطة وأمن الملاحة... ماذا يجمع عمان وباكستان؟",
-     "g": "حسن",
-     "u": "https://www.independentarabia.com/node/665774/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D9%88%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AC%D9%85%D8%B9-%D8%B9%D9%85%D8%A7%D9%86-%D9%88%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D8%9F",
-     "at": "2026-12-22T14:57+00:00",
-     "src": "اندبندنت عربية"
-    },
-    {
-     "h": "سلطنة عُمان تسند مشروعاً لتخزين الطاقة الكهرومائية باستثمارات تتجاوز 1.3 مليار ريال",
-     "g": "حسن",
-     "u": "https://cnnbusinessarabic.com/energy-and-sustainability/1154877/%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-%D8%AA%D8%B3%D9%86%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D9%88%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-13-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%B1%D9%8A%D8%A7%D9%84",
-     "at": "2026-12-22T13:19+00:00",
-     "src": "CNN الاقتصادية"
-    },
-    {
-     "h": "سلطنة عُمان وباكستان توقعان 15 مذكرة تفاهم لتعزيز التعاون الاقتصادي",
-     "g": "حسن",
-     "u": "https://cnnbusinessarabic.com/sectors/1154874/%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-%D9%88%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-15-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A",
-     "at": "2026-12-22T12:17+00:00",
-     "src": "CNN الاقتصادية"
-    }
-   ],
-   "signals": [
-    {
-     "kind": "flight",
-     "src": "OpenSky",
-     "lat": 21.0,
-     "lon": 57.0,
-     "detail": "3 طائرةً في المجالِ الجوّيِّ الآن",
-     "url": "https://opensky-network.org/",
-     "at": "2026-12-23T09:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "iq",
-   "name": "العراق",
-   "en": "Iraq",
-   "lat": 33.0,
-   "lon": 44.0,
-   "score": 17,
-   "level": "هادئ",
-   "delta": 0,
-   "parts": {
-    "n": 4,
-    "u": 0,
-    "w": 3,
-    "a": 0,
-    "r": 0,
-    "o": 0
-   },
-   "events": [
-    {
-     "h": "مباشر: الحرس الثوري الإيراني يتوعّد واشنطن برد \"حاسم وقاس\" عقب مقتل ثلاثة إيرانيين في العراق",
-     "g": "حسن",
-     "u": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%BA%D8%B2%D8%A9",
-     "at": "2026-12-23T05:29+00:00",
-     "src": "فرانس ٢٤ عربي"
-    },
-    {
-     "h": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
-     "g": "حسن",
-     "u": "https://www.bbc.com/arabic/articles/c84gg90910lqo",
-     "at": "2026-12-23T00:01+00:00",
-     "src": "BBC"
-    },
-    {
-     "h": "العراق يتحرك أمنياً ودبلوماسياً لوقف هجمات ناقلات النفط",
-     "g": "حسن",
-     "u": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/23/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AA%D8%AD%D8%B1%D9%83-%D8%A7%D9%85%D9%86%D9%8A%D8%A7-%D9%88%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A7-%D9%84%D9%88%D9%82%D9%81-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7",
-     "at": "2026-12-22T22:25+00:00",
-     "src": "العربية"
-    },
-    {
-     "h": "سائق مستشاري الحرس الثوري في العراق يكشف تفاصيل الضربة",
-     "g": "حسن",
-     "u": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/23/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-     "at": "2026-12-22T20:48+00:00",
-     "src": "العربية"
-    }
-   ],
-   "signals": []
-  },
-  {
-   "id": "ae",
-   "name": "الإمارات",
-   "en": "UAE",
-   "lat": 24.2,
-   "lon": 54.3,
-   "score": 9,
-   "level": "هادئ",
-   "delta": 2,
-   "parts": {
-    "n": 4,
     "u": 0,
     "w": 0,
     "a": 0,
@@ -367,25 +368,84 @@
    },
    "events": [
     {
-     "h": "\"أبوظبي الأول\" ينضم إلى \"سويفت\" بصفته وسيطاً لربط المدفوعات",
+     "h": "مصر وعُمان لتعزيز التعاون العسكري البحري",
      "g": "حسن",
-     "u": "https://www.skynewsarabia.com/business/1913121-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%8A%D9%86%D8%B6%D9%85-%D8%B3%D9%88%D9%8A%D9%81%D8%AA-%D8%A8%D8%B5%D9%81%D8%AA%D9%87-%D9%88%D8%B3%D9%8A%D8%B7%D8%A7-%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A7%D8%AA",
-     "at": "2026-12-23T09:08+00:00",
-     "src": "سكاي نيوز عربية"
+     "u": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5356047-%D9%85%D8%B5%D8%B1-%D9%88%D8%B9%D9%8F%D9%85%D8%A7%D9%86-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A",
+     "at": "2026-12-23T14:26+00:00",
+     "src": "الشرق الأوسط"
     },
     {
-     "h": "الإمارات تدين تصريحات سياسيين إسرائيليين ضد مواطنين عرب بإسرائيل",
+     "h": "بعد عقدين بغوانتانامو.. 11 يمنيا يواجهون خطر الترحيل من عمان وتحذير من \"قتلهم\"",
      "g": "حسن",
-     "u": "https://arabic.cnn.com/middle-east/article/2026/12/23/uae-condems-israeli-hate-speech-against-arabs",
-     "at": "2026-12-23T02:55+00:00",
+     "u": "https://www.aljazeera.net/news/2026/12/23/%D8%A8%D8%B9%D8%AF-%D8%B9%D9%82%D8%AF%D9%8A%D9%86-%D8%A8%D8%BA%D9%88%D8%A7%D9%86%D8%AA%D8%A7%D9%86%D8%A7%D9%85%D9%88-11-%D9%8A%D9%85%D9%86%D9%8A%D8%A7-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86",
+     "at": "2026-12-23T12:30+00:00",
+     "src": "الجزيرة نت"
+    },
+    {
+     "h": "في موسكو: النفطي يلتقي نظيره بسلطنة عُمان",
+     "g": "صحيح",
+     "u": "https://espacemanager.com/ar/%D9%81%D9%8A-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%A7%D9%84%D9%86%D9%81%D8%B7%D9%8A-%D9%8A%D9%84%D8%AA%D9%82%D9%8A-%D9%86%D8%B8%D9%8A%D8%B1%D9%87-%D8%A8%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%8F%D9%85/",
+     "at": "2026-12-23T12:16+00:00",
+     "src": "Espacemanager"
+    },
+    {
+     "h": "القيادة المركزية الأمريكية تنشر فيديو \"تعطيل\" سفينة حاولت خرق حصار إيران بخليج عُمان",
+     "g": "حسن",
+     "u": "https://arabic.cnn.com/middle-east/article/2026/12/23/centcom-disable-non-compliant-merchant-vessel-in-gulf-of-oman",
+     "at": "2026-12-23T07:50+00:00",
      "src": "CNN Arabic"
     },
     {
-     "h": "الإمارات تدين تصريحات بعض السياسيين الإسرائيليين العنصرية",
+     "h": "بين الوساطة وأمن الملاحة... ماذا يجمع عمان وباكستان؟",
      "g": "حسن",
-     "u": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOeGdFZmd2dkIyRjlvSVVJczV0N0hRR2dvaEFmZmNLb1FuaGktbzNiMHBRaUFGSU5kVE9RREZUMlpab1p6YjI1djc4dUM2MXhZZDB0bDFSdkwyaExwS0NfbVE1QWRsS1ZPVjFhQ1c0clc3NUlTV2VhS1ZtVkFCa2pqVUUyWkhqZmxUTlRLOURZNTFKeEI4ZGJjajAta3ptejdxOFFNbDVQSVNwMnNIdTlhb1ZFUEJ4QkhFVGhqcllKcDNiQXZkRHl4TnlCTkc5Q2NQQTZ0WmpyNGNMcjNEc3U4YlRSN2pJMHZoa09SVllhWVdoYjhBTURJYXpTVE93Zy1GT0VJTWE3UWttZzFMT01lbm13NkFLVW9qRXZJRWJEM1BWRWxqc2JLVnNXVVVfQ3htelRoazZrZm5nYXo3anhnbVFwWk50VTdlMU0zd2J0VzdMbERETmE4bXZiVjhKcjdXUEtaV1RqR01qU1NBMnhUZ1h4ZW1xZXQzWEc2NmpWZUtxTXVWT1VVY1Yta3RQaHd6a1dINWhfLUxybi05NlQzamlBRDlPcWRGeFhJbUpWUlpLNTlqQTJFazB4aXp4c3JqakRKLWxtd3NQUUFzeUVPSGR3Y0RtcUV1QTQyS1lWaTFuMjhkcWfSAesDQVVfeXFMT0ltZ0RzeUs2OWt6TW9VZHVlNlQwNllOaUtPZ25jaVpaZ3Awc041akl5ZFhWb2tZQjJOXzFXbV94RGpmaUFFQ01kamhBQVV2cTltQlk5djFmT2ZvT3o5NUkydkdaR01YS1pSSUNrd1ZpbWRDaC1VbGRudHZKTWdYaGhwc3A3YkJHOThPYUp5Q3RJdWhRRFpheVhweW91WDBGb2lZdGlSRklER2ZRN3YyVnNJVWVzM3JXNDhHeXJvaHlSWm9oY25uYjNzZVl4MVJSNFNIUm1aV2M3NUx2OVA1Nm5LZ3B2QkhwOWhWdnZQMGhZc3BvM1BPZXF1LUhxQXd4RlhNaFYzR0xXZnN0OEVfWEpOSVlrYkh5SVBLV0xzdUNFV29lcEJYeThiSFRFSGdxQTBaTHpwc3BSSlNkUVNaX290RmFoX3h6OWdnalR6MFRsTWZfT2E0N3MzTWI2UWFnR05wOFUtUmppRVNxcTRxUm9NT3pwVUI2N1RUSC1URjZCcUF0bzhsYk91blVac2E0aDN5TVJMR1NYb1QyUFVMQ2thbjRSU19VZ2NBZDlndnQyVFZDTkJnd0lZbV8zUW4zTzQ2NEM3SW1xUDR1SjRJczVRdUtPaE9OT2pJdEpXY3hQbE5jaHp4SFMyZnM?oc=5",
-     "at": "2026-12-22T21:05+00:00",
+     "u": "https://www.independentarabia.com/node/665774/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D9%88%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AC%D9%85%D8%B9-%D8%B9%D9%85%D8%A7%D9%86-%D9%88%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D8%9F",
+     "at": "2026-12-22T14:57+00:00",
+     "src": "اندبندنت عربية"
+    }
+   ],
+   "signals": [
+    {
+     "kind": "flight",
+     "src": "OpenSky",
+     "lat": 21.0,
+     "lon": 57.0,
+     "detail": "5 طائرةً في المجالِ الجوّيِّ الآن",
+     "url": "https://opensky-network.org/",
+     "at": "2026-12-24T02:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ae",
+   "name": "الإمارات",
+   "en": "UAE",
+   "lat": 24.2,
+   "lon": 54.3,
+   "score": 8,
+   "level": "هادئ",
+   "delta": 1,
+   "parts": {
+    "n": 3,
+    "u": 0,
+    "w": 0,
+    "a": 0,
+    "r": 0,
+    "o": 2
+   },
+   "events": [
+    {
+     "h": "الشيخ عبد الله بن زايد يؤكد تضامن الإمارات الكامل مع الكويت",
+     "g": "حسن",
+     "u": "https://www.skynewsarabia.com/middle-east/1913249-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%A4%D9%83%D8%AF-%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
+     "at": "2026-12-23T19:45+00:00",
      "src": "سكاي نيوز عربية"
+    },
+    {
+     "h": "الكشف عن سرقة سيارات بقيمة 2.6 مليون جنيه استرليني في لندن لشحنها إلى الإمارات",
+     "g": "حسن",
+     "u": "https://www.bbc.com/arabic/articles/cqr775gn7d1ko?at_medium=RSS&at_campaign=rss",
+     "at": "2026-12-23T18:30+00:00",
+     "src": "بي بي سي عربي"
     },
     {
      "h": "السعودية والإمارات في سباق الذكاء الاصطناعي.. هل تدفع المياه والطاقة ثمن أحلام المستقبل؟",
@@ -401,39 +461,11 @@
      "src": "OpenSky",
      "lat": 24.2,
      "lon": 54.3,
-     "detail": "70 طائرةً في المجالِ الجوّيِّ الآن",
+     "detail": "62 طائرةً في المجالِ الجوّيِّ الآن",
      "url": "https://opensky-network.org/",
-     "at": "2026-12-23T09:35+00:00"
+     "at": "2026-12-24T02:53+00:00"
     }
    ]
-  },
-  {
-   "id": "ye",
-   "name": "اليمن",
-   "en": "Yemen",
-   "lat": 15.5,
-   "lon": 47.5,
-   "score": 5,
-   "level": "هادئ",
-   "delta": -5,
-   "parts": {
-    "n": 1,
-    "u": 0,
-    "w": 1,
-    "a": 0,
-    "r": 0,
-    "o": 0
-   },
-   "events": [
-    {
-     "h": "عاجل | التحالف: الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها المليشيا الحوثية باتجاه منطقة الرياض",
-     "g": "حسن",
-     "u": "https://www.aljazeera.net/news/2026/12/23/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%ac%d9%88%d9%8a-%d8%a7%d8%b9%d8%aa%d8%b1%d8%b6-%d9%88%d8%af%d9%85%d8%b1?traffic_source=rss",
-     "at": "2026-12-23T06:09+00:00",
-     "src": "الجزيرة نت"
-    }
-   ],
-   "signals": []
   },
   {
    "id": "bh",
@@ -441,27 +473,35 @@
    "en": "Bahrain",
    "lat": 26.0,
    "lon": 50.5,
-   "score": 1,
+   "score": 3,
    "level": "هادئ",
    "delta": 0,
    "parts": {
-    "n": 0,
+    "n": 1,
     "u": 0,
     "w": 0,
     "a": 0,
     "r": 0,
     "o": 1
    },
-   "events": [],
+   "events": [
+    {
+     "h": "البحرين تدعو مجلس الأمن لإنفاذ جزاءات إيران ووقف اعتداءاتها",
+     "g": "حسن",
+     "u": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5350628-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%84%D8%A5%D9%86%D9%81%D8%A7%D8%B0-%D8%AC%D8%B2%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%88%D9%82%D9%81-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA%D9%87%D8%A7",
+     "at": "2026-12-23T15:14+00:00",
+     "src": "الشرق الأوسط"
+    }
+   ],
    "signals": [
     {
      "kind": "flight",
      "src": "OpenSky",
      "lat": 26.0,
      "lon": 50.5,
-     "detail": "13 طائرةً في المجالِ الجوّيِّ الآن",
+     "detail": "16 طائرةً في المجالِ الجوّيِّ الآن",
      "url": "https://opensky-network.org/",
-     "at": "2026-12-23T09:35+00:00"
+     "at": "2026-12-24T02:53+00:00"
     }
    ]
   },
@@ -471,27 +511,35 @@
    "en": "Qatar",
    "lat": 25.3,
    "lon": 51.2,
-   "score": 0,
+   "score": 2,
    "level": "هادئ",
-   "delta": 0,
+   "delta": -7,
    "parts": {
-    "n": 0,
+    "n": 1,
     "u": 0,
     "w": 0,
     "a": 0,
     "r": 0,
     "o": 0
    },
-   "events": [],
+   "events": [
+    {
+     "h": "قطر والأردن يبحثان تعزيز التعاون العسكري",
+     "g": "حسن",
+     "u": "https://www.ajnet.me/news/2026/12/23/%D9%82%D8%B7%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86",
+     "at": "2026-12-23T11:54+00:00",
+     "src": "الجزيرة نت"
+    }
+   ],
    "signals": [
     {
      "kind": "flight",
      "src": "OpenSky",
      "lat": 25.3,
      "lon": 51.2,
-     "detail": "20 طائرةً في المجالِ الجوّيِّ الآن",
+     "detail": "23 طائرةً في المجالِ الجوّيِّ الآن",
      "url": "https://opensky-network.org/",
-     "at": "2026-12-23T09:35+00:00"
+     "at": "2026-12-24T02:53+00:00"
     }
    ]
   }
