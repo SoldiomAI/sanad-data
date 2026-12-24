@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:54+00:00",
+ "updated": "2026-12-23T09:37+00:00",
  "note": "موجة اليوم للجمهور — مشاركة سريعة. الأسعار للتوضيح العام وليست نصيحة استثمارية.",
  "note_en": "Today’s wave for everyone — quick shares. Prices are for general awareness, not investment advice.",
  "disclaimer": "الأسعار للتوضيح العام وليست نصيحة استثمارية.",
@@ -10,8 +10,8 @@
    "label": "نفط",
    "label_en": "Oil",
    "unit": "USD/bbl",
-   "price": 81.25,
-   "chg_pct": 0.0,
+   "price": 82.1,
+   "chg_pct": 1.05,
    "currency": "USD",
    "src": "Yahoo Finance"
   },
@@ -20,8 +20,8 @@
    "label": "ذهب",
    "label_en": "Gold",
    "unit": "USD/oz",
-   "price": 3640.0,
-   "chg_pct": -1.03,
+   "price": 3617.7,
+   "chg_pct": -1.64,
    "currency": "USD",
    "src": "Yahoo Finance"
   },
@@ -30,8 +30,8 @@
    "label": "بيتكوين",
    "label_en": "Bitcoin",
    "unit": "USD",
-   "price": 47174.0,
-   "chg_pct": 0.05,
+   "price": 47106.0,
+   "chg_pct": 3.72,
    "currency": "USD",
    "src": "CoinGecko"
   }
@@ -39,50 +39,8 @@
  "cards": [
   {
    "kind": "story",
-   "head": "رونالدو يسجل في فوز النصر بكأس السوبر السعودية على حساب الأهلي",
-   "he": "Ronaldo Scores as Al Nassr Defeats Al Ahli to Win Saudi Super Cup",
-   "grade": "صحيح",
-   "src": "Reuters",
-   "link": "https://www.reuters.com/ar/sports/DUWFPZMQWZJSTG3ZTM7SUPB7UY-2026-12-23/",
-   "at": "2026-12-23T20:46+00:00",
-   "cat": "الخليج",
-   "score": 6,
-   "isnad": {
-    "الاتصال": 2,
-    "عدالة المصدر": 2,
-    "الضبط": 0,
-    "عدم الشذوذ": 1,
-    "انتفاء العلة": 1
-   },
-   "slot": "top",
-   "kicker": "أبرز مُسنَد",
-   "kicker_en": "Top graded",
-   "cta": "شارك",
-   "cta_en": "Share",
-   "action": "share_story"
-  },
-  {
-   "kind": "country",
-   "slot": "map",
-   "id": "ir",
-   "name": "إيران",
-   "en": "Iran",
-   "heat": 100,
-   "n": 93,
-   "summary": "خلال آخر أسبوع رصد سَنَد 93 خبرًا مُسنَدًا عن إيران (93 حسن). أبرزها: «\"تسريبات\" عن خطة ضد إيران خلال 10 أيام يدفع بها هيغسيث والأخير يرد».",
-   "summary_en": "Over the last week Sanad graded 93 stories on Iran (93 credible).",
-   "kicker": "دولة على الخريطة",
-   "kicker_en": "On the map",
-   "cta": "افتح الخريطة",
-   "cta_en": "Open map",
-   "action": "open_map",
-   "head": "إيران",
-   "he": "Iran"
-  },
-  {
-   "kind": "story",
-   "head": "ChatGPT الجديد للخدمات المالية يصبح أكثر ذكاءً مع GPT-6.3 Astra",
-   "he": "New ChatGPT for Financial Services Gets Smarter with GPT-6.3 Astra",
+   "head": "خدمة ChatGPT للخدمات المالية الجديدة تصبح أكثر ذكاءً مع GPT-6.3 Astra",
+   "he": "ChatGPT's New Financial Services Product Gets Smarter with GPT-6.3 Astra",
    "grade": "صحيح",
    "src": "أوبن إيه آي",
    "link": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -96,12 +54,44 @@
     "عدم الشذوذ": 0,
     "انتفاء العلة": 1
    },
-   "slot": "ai",
-   "kicker": "تقنية · ذكاء",
-   "kicker_en": "Tech · AI",
-   "cta": "اقرأ",
-   "cta_en": "Read",
-   "action": "open_story"
+   "slot": "top",
+   "kicker": "أبرز مُسنَد",
+   "kicker_en": "Top graded",
+   "cta": "شارك",
+   "cta_en": "Share",
+   "action": "share_story"
+  },
+  {
+   "kind": "country",
+   "slot": "map",
+   "id": "us",
+   "name": "أمريكا",
+   "en": "United States",
+   "heat": 100,
+   "n": 106,
+   "summary": "خلال آخر أسبوع رصد سَنَد 106 خبرًا مُسنَدًا عن أمريكا (106 حسن). أبرزها: «بعد عقود من تغطية الحروب.. مراسل CNN نيك روبرتسون يروي قصة إصابته بالسرطان».",
+   "summary_en": "Over the last week Sanad graded 106 stories on United States (106 credible).",
+   "kicker": "دولة على الخريطة",
+   "kicker_en": "On the map",
+   "cta": "افتح الخريطة",
+   "cta_en": "Open map",
+   "action": "open_map",
+   "head": "أمريكا",
+   "he": "United States"
+  },
+  {
+   "kind": "action",
+   "slot": "verify",
+   "kicker": "تحقّق",
+   "kicker_en": "Verify",
+   "head": "الصق رابطًا — حكمٌ واضح بلا كشف أدوات الغرفة",
+   "he": "Paste a link — clear verdict, no toolkit exposed",
+   "cta": "افحص رابطًا",
+   "cta_en": "Check a link",
+   "action": "open_verify",
+   "grade": "",
+   "src": "",
+   "link": ""
   }
  ]
 }
