@@ -1,0 +1,59 @@
+{
+  "updated_utc": "2026-12-24T12:05:05Z",
+  "cycles_completed": 4,
+  "events_db_total": 25651,
+  "rows_fetched_this_cycle": 1328,
+  "new_rows_inserted_this_cycle": 131,
+  "direct_connectors": {
+    "CISA KEV": {
+      "attempted": 1,
+      "succeeded": 1,
+      "items": 8,
+      "error": null
+    },
+    "GDACS": {
+      "attempted": 1,
+      "succeeded": 1,
+      "items": 8,
+      "error": null
+    },
+    "USGS": {
+      "attempted": 1,
+      "succeeded": 1,
+      "items": 8,
+      "error": null
+    },
+    "ReliefWeb": {
+      "attempted": 1,
+      "succeeded": 1,
+      "items": 8,
+      "error": null
+    }
+  },
+  "telegram_paced": {
+    "total_live_pool": 1098,
+    "tiers": {
+      "1h": 557,
+      "6h": 158,
+      "24h": 277,
+      "7d": 106
+    },
+    "attempted_this_cycle": 15,
+    "succeeded_this_cycle": 15,
+    "cumulative_unique_attempted": 1098,
+    "coverage_pct_6h": 100.0,
+    "http_429_this_cycle": 0,
+    "http_429_24h": 0,
+    "pace_seconds": 1.15
+  },
+  "social_free": {
+    "total_verified_pool": 292,
+    "attempted_this_cycle": 292,
+    "succeeded_this_cycle": 289
+  },
+  "rss": {
+    "total_verified_pool": 851,
+    "attempted_this_cycle": 236,
+    "succeeded_this_cycle": 114
+  }
+}
