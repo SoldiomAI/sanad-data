@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-25T13:14:25Z",
-  "cycles_completed": 161,
-  "events_db_total": 63759,
-  "rows_fetched_this_cycle": 1549,
-  "new_rows_inserted_this_cycle": 231,
+  "updated_utc": "2026-12-25T13:24:12Z",
+  "cycles_completed": 162,
+  "events_db_total": 64047,
+  "rows_fetched_this_cycle": 1552,
+  "new_rows_inserted_this_cycle": 173,
   "direct_connectors": {
     "CISA KEV": {
       "attempted": 1,
@@ -71,7 +71,7 @@
     "attempted_this_cycle": 15,
     "succeeded_this_cycle": 15,
     "probed_24h_verified_handles": 1098,
-    "w1_rolling_unique_attempted": 990,
+    "w1_rolling_unique_attempted": 991,
     "full_rotation_hours_at_32_per_10m": 5.72,
     "http_429_this_cycle": 0,
     "http_429_24h": 0,
@@ -150,7 +150,7 @@
     },
     "social_free_count": 575,
     "rss_count": 837,
-    "telegram_w1_polled_count": 990,
+    "telegram_w1_polled_count": 991,
     "social_free": {
       "Youtube · Reuters breaking / World": {
         "last_attempt_utc": "2026-12-24T12:54:00Z",
@@ -1851,1753 +1851,1753 @@
         "last_error": null
       },
       "Youtube · Reuters breaking / World (UTb7kYRX8-EiaN3XFrSQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Mastodon · European Commission (eu/@eucommission.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Bluesky · Reuters breaking / World (ed?actor=reuters.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Associated Press (eed?actor=apnews.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Associated Press (X5wxOL_s5yw0dQk7NtgA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Mastodon · NetBlocks (ocial/@netblocks.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · Bloomberg (?actor=bloomberg.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · AFP (z6n8QccTd6K_xdwKqa0A)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Mastodon · Bellingcat (cial/@Bellingcat.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · BNO News (Af0r6kIOj8783xDye2pQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Mastodon · OCCRP (urna.host/@occrp.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Federal Reserve (r=federalreserve.gov)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · ANI (video wire) (QDgA8J8_iiwc5-KoAQlg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Foreign Office (rFeed?actor=diplo.de)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Mastodon · Kevin Beaumont (ial/@gossithedog.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · European Commission (d?actor=ec.europa.eu)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ministry of Interior (gDziaiOlk9sGfl67zsEQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Mastodon · BleepingComputer (bleepingcomputer.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · WHO (orFeed?actor=who.int)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Mastodon · Le Monde (.social/@lemonde.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · UNHCR (Feed?actor=unhcr.org)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Mastodon · Tagesschau (ARD) (cial/@tagesschau.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · UNRWA (Feed?actor=unrwa.org)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Israel Defense Forces (NWlihdgaycQpO3zi-jYg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Bluesky · ICRC (rFeed?actor=icrc.org)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Prime Minister's Office (JnRPZjXhgvVMhXKNSJvQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Bluesky · Flightradar24 (or=flightradar24.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Mastodon · Hong Kong Free Press (don.online/@hkfp.rss)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ministry of Foreign Affairs (Z6ROUfiMqSRrsMQamlhA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · National Weather Service (d?actor=nws.noaa.gov)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Bellingcat (actor=bellingcat.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Institute for the Study of War (udyofwar.bsky.social)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Lebanese Presidency (eGQZvUxUwFXhitMRNMyQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Bluesky · OCCRP (Feed?actor=occrp.org)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · BleepingComputer (bleepingcomputer.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ministry of Foreign Affairs (K_VuVsyrEt4jQoztdQ2g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · The National (=thenationalnews.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Armed Forces spokesperson (vwPA0ewLnAcNvCF8ZEhg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Bluesky · Al Jazeera English (?actor=aljazeera.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Bianet (eed?actor=bianet.org)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ministry of Foreign Affairs (V_MONOWXKGBGrZdly7Lw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · The New York Times (ed?actor=nytimes.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · White House (RlFDqcWM4y7FfpiAN3KQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · The Washington Post (r=washingtonpost.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · CNN (orFeed?actor=cnn.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · State Department (hpmNnLxlOYipqh8wbM3A)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · CBS News (ed?actor=cbsnews.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Department of War / Defense (ofAxlrUAgnu7QEwKQwxw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · NPR (orFeed?actor=npr.org)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Politico (d?actor=politico.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Axios (Feed?actor=axios.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · FBI (5S-iuV221aM4vxaHbU6w)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Bluesky · CNBC (rFeed?actor=cnbc.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · FEMA (Yey5SZMid_VZk9D8tYmA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Bluesky · The Globe and Mail (=theglobeandmail.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · Global News (?actor=globalnews.ca)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · FAA (oWtWg9BPyZK8YxMrH2Zw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · The Guardian (ctor=theguardian.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · NTSB (dWbxxvQqDAHmyMrEF7Kw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · Financial Times (r=financialtimes.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · The Economist (?actor=economist.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · SEC (da15--amT6JyBiJnWmNA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Bluesky · The Independent (=the-independent.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Meduza (Feed?actor=meduza.io)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Ukrainska Pravda (Feed?actor=pravda.ua)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Foreign Office (6ZVke4P2GYpk6eq4BPIQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Bluesky · Kyiv Independent (=kyivindependent.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Civil Georgia (rFeed?actor=civil.ge)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ministry of Defence (4iQA05tA_F4lgCTlWBFw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Bluesky · Euronews (d?actor=euronews.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Metropolitan Police (e--tV7PTSI-ZnEbiAwUA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Bluesky · Politico Europe (ed?actor=politico.eu)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Élysée (eEhnVIdn4T01gUphIltw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Bluesky · France 24 (d?actor=france24.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · RFI (horFeed?actor=rfi.fr)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Foreign Ministry (tQw_aTIIt1i8ysgYMH3w)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · Le Monde (eed?actor=lemonde.fr)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Foreign Office (p9GcXspUXMjsKeVdmlvA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · BFMTV (Feed?actor=bfmtv.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Bluesky · EFE (orFeed?actor=efe.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · European Commission (aviJxybo1RTdzvYcU91A)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Bluesky · El País (eed?actor=elpais.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · El Mundo (mundo.es.web.brid.gy)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · President Zelensky (zBKrqP0ZQF6RN4RJtF2Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Bluesky · Lusa (orFeed?actor=lusa.pt)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · General Staff (u3bDYe1HMHOQLvufXqjA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Público (eed?actor=publico.pt)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · VRT NWS (Feed?actor=vrtnws.be)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Air Force (-2zTad5ZVU1fQEtT6DSA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Bluesky · TVP World (tvpworld.bsky.social)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Defence Intelligence (AVJUrNIdngeiQh0OIScw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Bluesky · Hong Kong Free Press (actor=hongkongfp.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ministry of Defence (Z7gEgbry5FI2-46EX3jA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · The Japan Times (tor=japantimes.co.jp)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Kremlin (iUDyOBtkaTWGRfGnKaHw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ministry of Foreign Affairs (o0BXjIUlZ-YylYF8oNxg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · Folha de S.Paulo (Feed?actor=folha.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bluesky · O Globo (tor=oglobo.globo.com)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Bluesky · Confidencial (encialni.bsky.social)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · Ministry of National Defense (HYC1RL5FZxPN-pz4KDpg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · Ministry of Foreign Affairs (Fj9gC3meixU8fqKJdgxA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · Prime Minister's Office (9hpqUEXsXUIcf0qDcBIA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · Ministry of Foreign Affairs (yB3H9Q0o0ZxsIUG1hZVQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · United Nations (114-PQNYkurlTg6hekZw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · WHO (-dOwgza1IguKA86jqxNA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · IAEA (zF7cdxa0jZv_fDE_wm4A)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · UNHCR (DAoIMGP3m9tAgnniNEYw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · ICRC (ACOXbNnPs2RXA_Iv9pxA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · OPEC (n6DJQZtj-bdZVuafOnLg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · Flightradar24 (I_kXwKl_QhyW9jK_8gIA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · CISA (q9roe-npgzrVwbpoAy0A)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · Institute for the Study of War (udqD0bS_hrA0DfU4BwOw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · OCCRP (Fen-6WQOxmDHK3saMD8A)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · Amit Segal (N12) (PVg2MpjNdCKd6Zrv78Jg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · الراي (y7s_VPsTS_TtnWIlJF6w)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · كويتنا (2aeGR7QBSR-6CTURNf_w)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Shargh (NGnZvswkYwNiNMfDoIeg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Iran International (6bC0Wrqq9Bcq7EkH_yQw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · BBC Persian (k9MrT3DGWmVqdsj5y0EA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Radio Farda (Cssczpdf9f9oNJPQKiIQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · VOA Persian (fDeGMwUxPjnlsKagcwKw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Youtube · Manoto (dm0u-2FRffBnxQYHuTHA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · IranWire (aYVnChZR9w8XQ-MYSE9w)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Haaretz (H-2D7ToBOhcKeYLB339g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Jerusalem Post (LdCANnMAdMyrXdYbSlxg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Times of Israel (3VQFIITaRegPDkLlLeKA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · i24NEWS (DpsWKADrDia0c99X37vg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Kan (FqiCe1dCUxRe0_YNZ6gg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · N13 (Channel 13) (Ys3ZtsGMmt3L5eaywsXA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Channel 14 (ImtWikw9usC1pl_9m1nQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Walla News (F7EQiw1TV-_9nMYy8lgw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Youtube · Arutz Sheva (jcEEX7zUSvS3IWWX_nmw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Srugim (fHXxrIlPq6UEz4b64J6g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Kikar HaShabbat (1JzwJzAVVJToQ4ezjDtg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · +972 Magazine (B7J77CNSNWC6Qh3Ys1fg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · JNS (cdDLzkNJf2_CNNzdI-UQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · TheMarker (n2i4J8S7L8apCoGuCDzg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Saudi Press Agency (SPA) (SeR8UCA7c_Ys6lFqxX7Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · Al Arabiya (pxixMCwoANAftn6IxkTg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Al Hadath (5BGAhtWxDfqbza9T9hqA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Asharq News (UVYt9gjg8MnlGacySUdg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Arab News (DegIWgK51cGakXcf1dOQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Okaz (AgyI_i3BM-06SaxbniQg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Sky News Arabia (XOvggjKtCagMfxvcCzAA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The National (f0VFdlSTzcJghW9z1DAA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Gulf News (uTQZarVcFR_fgQXvsLpw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Khaleej Times (G9NIqdx-xcZGt7ETfkpA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Qatar News Agency (QNA) (RGnv1mfhLOMP2B4W_s8Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Al Jazeera (wzLy-8yKzIbsmZTzxDgw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Al Jazeera English (e-wNBqNL5ZzHSJj3l8Bg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Times of Oman (QsP0qU8ICNOeijXxdJJg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Rudaw (HoE2Ykw0sguyi5AjhrjQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Alsumaria (dSvXarykqCL4fqS3rm1Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · WAFA (CdX-RomwcpzCsb8hpiFA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ma'an News Agency (reKB-JvsnWGwmsGN6deA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · Quds News Network (uMGTQXLitNuiU4SIe5vQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Al Mayadeen (FHCU-2eGF7V5ciMkoPHw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · LBCI (6gpKewomi17XDyPfpFjA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · MTV Lebanon (To_wMqGtLiA4xX7roORg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · SANA (peidso85hQh1fvxcVwjw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Enab Baladi (SMELWF9cQPbiB74gYuWA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Syria TV (Z22yL1IW0R2u0jnnyYog)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Al-Mamlaka (iFAzTgl17k7awGbuoYew)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Roya News (6Qe9EiMTyJeFdmf2sgvA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · MENA (fqLmr_WTJlWdI4ih2eDg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ahram (fXUG5dbM8iGINnqsdriQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Youm7 (JMCY2WSvvGdqWrOjo8oQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Al-Masry Al-Youm (rilfFKdjXRC1guWNZ85g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Al Qahera News (yejXTxWaKfrgp1Oq7CMQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Anadolu Agency (ZYhcirOke2vipxs4lT2w)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · TRT World (WeaHhqgM4Ry-RMpM2YYw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Hürriyet (5QIMVodVaYWXp7sHV-6Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Bianet (aeDI9kIYm2e2szwCnmRA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · APS (IlP3EtlxWLM4TFKAA7Wg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Mosaique FM (8T-vG9SeQ-FKOCt_o8MA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Radio Dabanga (QBxxdURbqd_CXVbNnBYA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The New York Times (bDFdCpuN8CMEg0VuEBqA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Washington Post (62-u_v4DvJ8TCFtpi4GA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · CNN (vZG-5ko_eiXAupbDfxWw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · NBC News (0bbntWzzVIaj2z3QigXg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · CBS News (1vwvWtl6T73JiExfWs1g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · ABC News (2mrWuNuyYy4gbM6fU18Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Youtube · Fox News (JgqnII2ZOINSWNOGFThA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · PBS NewsHour (FN9Tx6xh-skXCuRHCDpQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Politico (tvMmHXbutALaw9XzRkAg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Youtube · CNBC (J_dzjViJCoLf5uKUTwoA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · Al-Monitor (LvlUBxIKkd2nNLyjmmew)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · RFE/RL (Qif8SJIS3XxU8iqHoInw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Youtube · CBC News (jvySyX2svDmsle_--dpA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · The Globe and Mail (YUb8C_19bWOCKF9jRwSg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Global News (tXXpo4Ge1ReTEboVvTDg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · BBC News (niRr50-MSBwiO3YDb3RA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · BBC Arabic (k6aHijZq-GJBBB9YpReA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Guardian (w8xwDNhU9gdohEcJu4aA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Financial Times (xsWakJucWg46KW5RsvPw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Economist (5jTq6Xx_DosDFxVXnWaQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Youtube · Sky News (dktPbSTixAyNGwb-UYkQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Telegraph (LNge0xqQHWM5B5EFH9Cg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Independent (wRhftzkiov5wKR7M_LsQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Middle East Eye (fZh5SBxxMNYdg0VzRFkg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · RTÉ (lgHCdAsCNeAdNRTbS4hg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Meduza (0BJyAAObw1irWxu6IPkw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Novaya Gazeta Europe (lJlI3gjuOMrKppvPlDww)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · TV Rain (belOloxR3wzwJG9x8YqQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ukrinform (kCK6iFHPE0lmpaYL-WxQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Suspilne (6gj8G7dqwPxg9KwHrj5Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ukrainska Pravda (arf_xrUZ_CJGQY5g4aEg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Kyiv Independent (C5yzlYgjKoJABDZ7zEyw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Hromadske (GvjIJwxn1KeZR3JtE-uQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · AZERTAC (1pcBIblzC_XTBoDHwGvw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Kazinform (C9vdaSRlES5QJwKHhbJA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Tengrinews (wOq2dw-_pghudWqMdalA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · Gazeta.uz (ZcDf6qNqgS33gBYUCdIQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Euronews (Z3UV4jOidv8ppoVuvW9Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · France 24 (PCZNChQdGa9EkATeye4g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · RFI (fSpMpPIZ9z6KHoezLUAg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Le Monde (RDnhk5H8h16jpS84uqsA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Le Figaro (z_XYeKWd0OIyjp95dqyQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · BFMTV (DLMDV86ldKoFVc_g8P0g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Bild (cMHyrT_xyWlgy5WGpFFQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · ANSA (CZ28JQUZYno7TSlLKNoQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Corriere della Sera (CxEqj8bfRfYbK1FNNNkQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · La Repubblica (PmjVRHLL8x8vq5fOKflg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · EFE (S-YNyaWyOucx8bGrHVvw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · El País (vJeZO4RigQ898WdDNoBw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Lusa (5iRaliVVQywggMVrs-fA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · VRT NWS (JNXcer3yKj9Q-RWOFZuw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · SWI swissinfo (NXE52LrCUmzelRMYS7NQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · SVT (Et3jfinzlQql4uEYjAVw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · NRK (vtY7fDYVEVkgWez2tAgA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · PAP (MSAg4RVYdSLx6098RI-Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · TVP World (UPsHj7bXt24SUWNoZ0zA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · ERR (l7J64EbvvlygsfiFriIw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · LRT (nMZaxcv1KZDAJsgHXcOA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · TOLOnews (KEREcKsqhB9DFvT61LZQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Hindu (jZ48-FDxLleBYaP0SZIg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Times of India (HqySbfy5FcPP6MD_S-Yg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Indian Express (DFSxHHOW1PpBccdSxOTA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · NDTV (Mm1mMw0F81Z37aaEzTUA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Hindustan Times (lHFkt2yB_WzL67aruVBQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · bdnews24 (MRqrsABGBh-6eFUlMuAA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ada Derana (3OZi788Ok44K97WAhLKQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Xinhua (DXQDmqnaqIEPdEapEFVQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · CGTN (Nz-aDmcr2uuto8_DL2jg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Global Times (SfFMUHEeMXt1EKIcN1oA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Youtube · China Daily (ujLjSL34EPNxtwKRi_vg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · South China Morning Post (UWizzKc1tptprBkWjX2Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Hong Kong Free Press (umLEHbPUS-lpucrXPcGQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Youtube · Focus Taiwan (CNA) (mKGCl6EVLh7z6sq7TBZA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · NHK World (Ejw8F2nQDtmUKPFNF7_A)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Nikkei Asia (HQ8yI3f43ogvFJyVMfhQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · Yonhap (_t5p4L4aFsvdW3uHjnnw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Korea Herald (Yzfu7mHLQ7nG6AMnTc9g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Straits Times (_I9eiRewn2KoU-nawrDg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · CNA (jt4dlz1Gjl58fzQrrKZg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · The Star (vshQVx1d7BqCsPnVuNIw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Antara (cJqVpDHSfr_MdEuclSCg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Kompas (xpUn1mrn14xU0JpsLhDg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Rappler (ZdQxYXnbN4uWJg96oGxw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Inquirer (AX-ujvZ0eTMLGG2vki9w)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · VnExpress (5nl5llhUL4QKq03qan8g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "Youtube · Vietnam News Agency (7_Jy7V12NspJBcxsQFyA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · ABC News Australia (O39Bk5sMo66-6o6Spn6Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · SBS News (TCooIMbBFHNbPcSS70uw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · RNZ (OXwfZE1SaCQ4jRAuaoXQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Youtube · NZ Herald (xyRVgb5Yf1lvQxkRrYYQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · El Universal (Ek1w7DgoHs_G3w1biz-w)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Folha de S.Paulo (uiV9wAR3i8p19Ygc7izg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · O Globo (xqzMBF2CXTImn_a4aCVg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · G1 (mdJSSiR7fkh2A-c6emsA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · La Nación (3hpU7EFBSk817y9qZkiA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Clarín (GMWnToRcQRqmyVB4R2xQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Infobae (U0EGXN7Su7MfNqcTGNHg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · El Tiempo (-b0fCK3eQCpwS6MT0aNw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · El Espectador (dMS-M4mRdbxPuErz1CVw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · La Tercera (_IiWGNvyvwSF3Sd-aQFA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · El Comercio (GUPjKLqa3zgdmhKCZONg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Andina (gA_ORVMB4N6vuOhx8_Cg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · El Universo (BAR1YA6bQRNVCLYOM6Sg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Cubadebate (gMWmwx-6BbCyVThijKQQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · 14ymedio (Ih8AmcLJAhfDycFyddHg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Confidencial (Dmj_hrxj8CV-bpa8nSCQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Africanews (E8NeF5QHY2dtdLRBCCLA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Fana Media Corporation (Xd8pSeqURf5MT2fqE51g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Ethiopian News Agency (aw-eGJSkvcXHyTpQyT1Q)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Studio Tamani (znHYhxozo9tX6sgt6TdA)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · Premium Times (x72IVpUVXvTBjBeZzOLQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · News Agency of Nigeria (wKYII2PKPomxql2jfKgg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Channels TV (GDNclvmg6RW0vipJYsTQ)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · APS (oOv4RSzdZKlmPTguYjtg)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Youtube · Garowe Online (gANrl74ypR0ihi8K9uMw)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
       },
       "Youtube · SABC News (H-uI81UUtEMDsowQyx1g)": {
-        "last_attempt_utc": "2026-12-25T13:13:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3605,31 +3605,31 @@
     },
     "rss": {
       "Dernières Nouvelles d'Alsace": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "EU Civil Protection": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "FT Energy": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Financial Times": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Fox Business": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3653,43 +3653,43 @@
         "last_error": "timeout"
       },
       "ICI (France Bleu)": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "International: Top News And Analysis": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "L'Express": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "La Dépêche du Midi": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Le Figaro": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Le Monde International": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Le Monde à la une": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3701,7 +3701,7 @@
         "last_error": "timeout"
       },
       "Le Progrès": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3713,31 +3713,31 @@
         "last_error": "timeout"
       },
       "N1 Slovenia": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "NDTV News Search Records Found 1000": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "NYT > World News": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Nice-Matin": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "PR Newswire": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3749,7 +3749,7 @@
         "last_error": "timeout"
       },
       "Sud Ouest": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3761,31 +3761,31 @@
         "last_error": "timeout"
       },
       "The Atlantic": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "The Insider": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "The Irish Times": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "The Sofia Globe": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "TheJournal.ie": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3797,13 +3797,13 @@
         "last_error": "HTTP 429"
       },
       "Trump - Truth Social": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Turkmen.news": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
@@ -3815,19 +3815,19 @@
         "last_error": "HTTPSConnectionPool(host='www.ts.fi', port=443): Max retries exceeded with url: /rss.xml (Caused by "
       },
       "Vatican News English": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Verslo žinios": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Vijesti": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3851,7 +3851,7 @@
         "last_error": "HTTPConnectionPool(host='feeds.washingtonpost.com', port=80): Max retries exceeded with url: /rss/wo"
       },
       "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3881,19 +3881,19 @@
         "last_error": "timeout"
       },
       "Äripäev": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "ČT24": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "ZEIT ONLINE | Nachrichten, Hintergründe und Debatten": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3905,19 +3905,19 @@
         "last_error": "HTTPSConnectionPool(host='www.tagesschau.de', port=443): Max retries exceeded with url: https://www."
       },
       "ECDC": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "BBC News - India": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "Business Line - Home": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3929,7 +3929,7 @@
         "last_error": "timeout"
       },
       "Economic Times": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3941,7 +3941,7 @@
         "last_error": "timeout"
       },
       "Home Page": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -3953,109 +3953,109 @@
         "last_error": "HTTP 403"
       },
       "Latest And Breaking Hindi News Headlines, News In Hindi | अमर उजाला हिंदी न्यूज़ | - Amar Ujala": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "NDTV News -   Topstories": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "OpIndia": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Scroll.in": {
-        "last_attempt_utc": "2026-12-25T13:04:50Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Swarajya": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "TechGenyz": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "The Hindu - Home": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Times of India": {
-        "last_attempt_utc": "2026-12-25T13:04:50Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "देश | दैनिक भास्कर": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "ઈન્ડિયા | દિવ્ય ભાસ્કર": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Republika Online RSS Feed": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "IrishCentral.com - Top Stories": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "IrishExaminer.com": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "The42": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "BRIDGE（ブリッジ）テクノロジー＆スタートアップ情報": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "NYT > Japan": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "朝日新聞デジタル": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "14ymedio": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4067,55 +4067,55 @@
         "last_error": "HTTPSConnectionPool(host='abstvradio.com', port=443): Max retries exceeded with url: /feed/ (Caused "
       },
       "Agência Brasil": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Amandala": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Antigua.news": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "BBC Latin America": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "BBC News Brasil": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Barbados Today": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "BioBioChile": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Brasil Paralelo": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Brazil Reports": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
@@ -4133,7 +4133,7 @@
         "last_error": "HTTPSConnectionPool(host='www.cnc3.co.tt', port=443): Max retries exceeded with url: /feed/ (Caused "
       },
       "Caracas Chronicles": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
@@ -4145,19 +4145,19 @@
         "last_error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
       },
       "Channel 5 Belize": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Ciperchile": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Clarín": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4169,31 +4169,31 @@
         "last_error": "HTTP 502"
       },
       "DBS TV St Lucia": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "DW Brasil": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "De Ware Tijd": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "De West": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Demerara Waves Online News": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4205,25 +4205,25 @@
         "last_error": "HTTPSConnectionPool(host='www.diariocolatino.com', port=443): Max retries exceeded with url: /feed/ "
       },
       "Diario Libre": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Diario de Cuba": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Divergentes": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "El Comercio": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4235,67 +4235,67 @@
         "last_error": "timeout"
       },
       "El Deber": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "El Día": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "El Espectador": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "El Pitazo": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "El Tiempo": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "El Universo": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Emonews": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Estadão Internacional": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Estadão Política": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Folha Mundo": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "G1 Política": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4319,31 +4319,31 @@
         "last_error": "HTTP 403"
       },
       "HaitiLibre English": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Havana Times": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Hoy": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "IDL-Reporteros": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "InSight Crime": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
@@ -4355,19 +4355,19 @@
         "last_error": "timeout"
       },
       "Jamaica Information Service (JIS)": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Jamaica Observer": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 3,
         "last_error": null
       },
       "La Diaria": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4379,13 +4379,13 @@
         "last_error": "timeout"
       },
       "La Nación Argentina": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "La República Colombia": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4397,13 +4397,13 @@
         "last_error": "timeout"
       },
       "La Silla Vacía": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "La Tercera": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4427,19 +4427,19 @@
         "last_error": "HTTPSConnectionPool(host='www.nbcsvg.com', port=443): Max retries exceeded with url: /feed/ (Caused "
       },
       "NOW Grenada": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Nexo Jornal": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Nicaragua Investiga": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4451,67 +4451,67 @@
         "last_error": "timeout"
       },
       "Plaza Pública": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Prensa Comunitaria": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Proceso Digital": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Página/12": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "RPP Noticias": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Reforma": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "St Lucia Times": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "St Vincent Times": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Suriname Herald": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "TVN Noticias": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Tal Cual": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4523,13 +4523,13 @@
         "last_error": "timeout"
       },
       "The Haitian Times": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "The San Pedro Sun": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4541,13 +4541,13 @@
         "last_error": "HTTP 429"
       },
       "The Tico Times": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "The Voice of Saint Lucia": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -4559,55 +4559,55 @@
         "last_error": "HTTPSConnectionPool(host='weefmgrenada.com', port=443): Max retries exceeded with url: /feed/ (Cause"
       },
       "ZNS Bahamas": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "g1": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "g1 Mundo": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "iWitness News": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Sana'a Center": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "DVB Multimedia Group": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "BLOG POSTS – Mark Avery": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "Conservation Optimism": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
       },
       "GNN Animals": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 1,
         "last_error": null
@@ -4727,7 +4727,7 @@
         "last_error": "timeout"
       },
       "BBC News": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -5453,7 +5453,7 @@
         "last_error": "timeout"
       },
       "CERT-FR": {
-        "last_attempt_utc": "2026-12-25T12:53:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
@@ -8465,43 +8465,43 @@
         "last_error": null
       },
       "Slidstvo.Info": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Sme": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Svenska Dagbladet": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "TA3": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "TV8": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Ta Nea": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Tages-Anzeiger": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -8513,61 +8513,61 @@
         "last_error": "HTTPSConnectionPool(host='www.tagesschau.de', port=443): Max retries exceeded with url: https://www."
       },
       "Telex": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "UNIAN": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Ukrainska Pravda": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Ukrainska Pravda EN": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Ukrinform": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Welt": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Yle News": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "ZDFheute": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "ZN.UA": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Ziarul de Gardă": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -8579,7 +8579,7 @@
         "last_error": "timeout"
       },
       "in.gr": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -8591,37 +8591,37 @@
         "last_error": "timeout"
       },
       "BFMTV Police-Justice": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Bloomberg Markets": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Business Insider": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Chainwire": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Channel 4 News": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
       },
       "Courrier international": {
-        "last_attempt_utc": "2026-12-25T12:43:53Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 4,
         "last_error": null
@@ -8797,7 +8797,7 @@
         "last_error": null
       },
       "alikdailysubscribe": {
-        "last_attempt_utc": "2026-12-25T04:33:55Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
@@ -9037,19 +9037,19 @@
         "last_error": null
       },
       "ktv_iq": {
-        "last_attempt_utc": "2026-12-25T04:33:55Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "tv_2000": {
-        "last_attempt_utc": "2026-12-25T04:33:55Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "lindipendente": {
-        "last_attempt_utc": "2026-12-25T04:43:48Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
@@ -12103,43 +12103,43 @@
         "last_error": null
       },
       "tvronahi_ar": {
-        "last_attempt_utc": "2026-12-25T03:04:59Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "tvsham": {
-        "last_attempt_utc": "2026-12-25T03:04:59Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "alekhbariahsy": {
-        "last_attempt_utc": "2026-12-25T03:04:59Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "asiaplus": {
-        "last_attempt_utc": "2026-12-25T03:04:59Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "asiaplustj": {
-        "last_attempt_utc": "2026-12-25T03:04:59Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "apbusinesstj": {
-        "last_attempt_utc": "2026-12-25T03:04:59Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "mezopotamyaajansi": {
-        "last_attempt_utc": "2026-12-25T03:04:59Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
@@ -12181,13 +12181,13 @@
         "last_error": null
       },
       "turkiyegazetesicomtr": {
-        "last_attempt_utc": "2026-12-25T03:04:59Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
       },
       "ihacomtr": {
-        "last_attempt_utc": "2026-12-25T03:13:43Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 2,
         "last_error": null
@@ -13711,7 +13711,7 @@
         "last_error": null
       },
       "corax_nachhoeren": {
-        "last_attempt_utc": "2026-12-25T04:33:55Z",
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
         "ok": true,
         "items": 0,
         "last_error": null
@@ -14566,6 +14566,12 @@
         "last_attempt_utc": "2026-12-25T13:13:53Z",
         "ok": true,
         "items": 2,
+        "last_error": null
+      },
+      "elsharqtvofficial": {
+        "last_attempt_utc": "2026-12-25T13:23:44Z",
+        "ok": true,
+        "items": 1,
         "last_error": null
       }
     }
