@@ -1,476 +1,33 @@
 {
- "updated": "2026-12-24T22:08+00:00",
+ "updated": "2026-12-25T09:55+00:00",
  "cats": {
-  "الخليج": [
-   {
-    "head": "الكويت.. اكتشاف بقايا كنيسة أثرية عمرها نحو 1300 عام",
-    "src": "العربية",
-    "grade": "حسن",
-    "link": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/24/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A8%D9%82%D8%A7%D9%8A%D8%A7-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D8%AB%D8%B1%D9%8A%D8%A9-%D8%B9%D9%85%D8%B1%D9%87%D8%A7-%D9%86%D8%AD%D9%88-1300-%D8%B9%D8%A7%D9%85",
-    "fa": false,
-    "at": "2026-12-24T16:06+00:00",
-    "he": "Kuwait: Remains of 1,300-Year-Old Historic Church Discovered",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 1,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "السعودية وأوزبكستان تستعرضان فرص تطوير العلاقات",
-    "src": "الشرق الأوسط",
-    "grade": "حسن",
-    "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5355987-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6%D8%A7%D9%86-%D9%81%D8%B1%D8%B5-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA",
-    "fa": false,
-    "at": "2026-12-24T16:57+00:00",
-    "img": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922356.png.webp?VersionId=YohTbGgSi7DjpC6vGtkaf.zFG99PCXJL",
-    "he": "Saudi Arabia and Uzbekistan Review Opportunities to Advance Bilateral Ties",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "في ظل التصعيد مع الحوثيين.. وزير دفاع السعودية يزور الصين وهذا ما سيبحثه",
-    "src": "CNN Arabic",
-    "grade": "حسن",
-    "link": "https://arabic.cnn.com/middle-east/article/2026/12/24/saudi-minister-of-defense-visits-china",
-    "fa": false,
-    "at": "2026-12-24T05:13+00:00",
-    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_12,w_4104,h_2308,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/24/images/353514.jpg",
-    "he": "Amid Escalation with Houthis, Saudi Defense Minister Visits China to Discuss Key Issues",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "الكويت تعلن تصديها لهجمات طائرات مسيّرة معادية",
-    "src": "الجزيرة نت",
-    "grade": "حسن",
-    "link": "https://www.aljazeera.net/news/2026/12/24/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-2",
-    "fa": false,
-    "at": "2026-12-24T17:05+00:00",
-    "img": "https://www.aljazeera.net/wp-content/uploads/2026/03/kuwait-1-1774119732.jpg?resize=1920%2C1440",
-    "he": "Kuwait Announces Interception of Hostile Drone Attacks",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "الحوثيون يسيطرون على أعلى قمة جبلية في تعز، والسعودية تعترض صاروخاً أُطلق باتجاه المنطقة الشرقية",
-    "src": "BBC",
-    "grade": "حسن",
-    "link": "https://www.bbc.com/arabic/articles/cm877xjnpgj1o",
-    "fa": false,
-    "at": "2026-12-24T16:50+00:00",
-    "img": "https://ichef.bbci.co.uk/news/1200/branded_arabic/5a65/live/af48d8d0-ff66-11f1-9898-dd7b9c3a0ba8.jpg",
-    "he": "Houthis Seize Taiz's Highest Mountain Peak; Saudi Arabia Intercepts Missile Fired Toward Eastern Province",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "الكويت تسجل تراجعاً في انتشار السمنة بين البالغين",
-    "src": "العربية",
-    "grade": "حسن",
-    "link": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/24/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%B3%D8%AC%D9%84-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9%D8%A7-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%85%D9%86%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D8%A7%D9%84%D8%BA%D9%8A%D9%86",
-    "fa": false,
-    "at": "2026-12-24T15:09+00:00",
-    "he": "Kuwait Records Decline in Adult Obesity Rates",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "الجيش الكويتي يعلن التصدي لهجمات بمسيّرات معادية",
-    "src": "العربية",
-    "grade": "حسن",
-    "link": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/24/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D9%85%D8%B3%D9%8A-%D8%B1%D8%A7%D8%AA-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9",
-    "fa": false,
-    "at": "2026-12-24T17:09+00:00",
-    "w": 5,
-    "wsrc": [
-     "DW.com",
-     "CNN Arabic",
-     "بوابة الشروق",
-     "بوابة الأهرام"
-    ],
-    "he": "Kuwaiti Military Announces Interception of Hostile Drone Attacks",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "اليمن مباشر.. القوات الحكومية تخوض معارك ضد الحوثيين في الجوف ومأرب",
-    "src": "الجزيرة نت",
-    "grade": "حسن",
-    "link": "https://www.aljazeera.net/news/liveblog/2026/12/25/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%ae%d9%88%d8%b6?traffic_source=rss",
-    "fa": false,
-    "at": "2026-12-24T18:11+00:00",
-    "via": "شبكة إخبارية قطرية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "إعادة فتح مطار طرابلس الدولي بعد إغلاقه لأكثر من 10 سنوات",
-    "src": "سكاي نيوز عربية",
-    "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/middle-east/1913491-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D9%81%D8%AA%D8%AD-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A5%D8%BA%D9%84%D8%A7%D9%82%D9%87-%D9%84%D8%A3%D9%83%D8%AB%D8%B1-10-%D8%B3%D9%86%D9%88%D8%A7%D8%AA",
-    "fa": false,
-    "at": "2026-12-24T21:40+00:00",
-    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913490/95/53/1-1913490.jpg",
-    "via": "قناة إخبارية إماراتية بريطانية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 1,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 5
-   },
-   {
-    "head": "بن شرقي ينقذ الأهلي من فخ سيراميكا كليوباترا",
-    "src": "سكاي نيوز عربية",
-    "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/sport/1913487-%D8%A8%D9%86-%D8%B4%D8%B1%D9%82%D9%8A-%D9%8A%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%81%D8%AE-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7",
-    "fa": false,
-    "at": "2026-12-24T20:44+00:00",
-    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913486/95/53/1-1913486.jpg",
-    "via": "قناة إخبارية إماراتية بريطانية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "مصدر أمني عراقي: انفجار سيارتي جرف الصخر \"ليس قصفا\"",
-    "src": "سكاي نيوز عربية",
-    "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/middle-east/1913484-%D9%85%D8%B5%D8%AF%D8%B1-%D8%A3%D9%85%D9%86%D9%8A-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%AA%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D9%84%D9%8A%D8%B3-%D9%82%D8%B5%D9%81%D8%A7",
-    "fa": false,
-    "at": "2026-12-24T19:16+00:00",
-    "img": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913483/95/53/1-1913483.png",
-    "via": "قناة إخبارية إماراتية بريطانية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "رافينيا: أبطال أوروبا حلمي الأكبر مع برشلونة... وميسي من كوكب آخر",
-    "src": "الشرق الأوسط",
-    "grade": "حسن",
-    "link": "https://aawsat.com/node/5356651",
-    "fa": false,
-    "at": "2026-12-24T22:04+00:00",
-    "img": "https://aawsat.com/s3/files/styles/414x217/public/2026-12/1924394.jpeg.webp",
-    "via": "صحيفة عربية دولية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "بعد 8 أعوام... العليان يعود إلى بيته القديم",
-    "src": "الشرق الأوسط",
-    "grade": "حسن",
-    "link": "https://aawsat.com/node/5356647",
-    "fa": false,
-    "at": "2026-12-24T21:50+00:00",
-    "img": "https://aawsat.com/s3/files/styles/414x217/public/2026-12/1924386.jpeg.webp",
-    "via": "صحيفة عربية دولية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 1,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "الجيش الأميركي يدعم تنفيذ إجراءات «الهجرة» بطائرات وقوات من الحرس الوطني",
-    "src": "الشرق الأوسط",
-    "grade": "حسن",
-    "link": "https://aawsat.com/node/5356646",
-    "fa": false,
-    "at": "2026-12-24T21:49+00:00",
-    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924388.jpeg.webp?VersionId=.rqjhGZ_7yVgIWWMupYNR1dHvJTckSx6",
-    "via": "صحيفة عربية دولية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "رائدان ينفذان مهمة عاجلة خارج محطة الفضاء الدولية ليلة الميلاد",
-    "src": "الشرق الأوسط",
-    "grade": "حسن",
-    "link": "https://aawsat.com/node/5356641",
-    "fa": false,
-    "at": "2026-12-24T21:17+00:00",
-    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924376.jpeg.webp?VersionId=0GeqHcjlFTsjiPH0Byrubb7RoEWfU70a",
-    "via": "صحيفة عربية دولية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "هيئة بحرية: إصابة ناقلتين بمقذوفات مجهولة قبالة سواحل سلطنة عمان",
-    "src": "العربية",
-    "grade": "حسن",
-    "link": "https://www.alarabiya.net/arab-and-world/2026/12/24/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%AC%D9%87%D9%88%D9%84-%D9%82%D8%B1%D8%A8-%D8%B4%D9%86%D8%A7%D8%B5-%D9%81%D9%8A-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86",
-    "fa": false,
-    "at": "2026-12-24T08:33+00:00",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "هيئة بحرية بريطانية: بلاغ عن واقعة أمنية قبالة عُمان",
-    "src": "Reuters",
-    "grade": "صحيح",
-    "link": "https://www.reuters.com/ar/world/5MDDMSUNJVNO3CU74A5NTHHI34-2026-12-24/",
-    "fa": false,
-    "at": "2026-12-24T17:58+00:00",
-    "isnad": {
-     "الاتصال": 2,
-     "عدالة المصدر": 2,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 6
-   },
-   {
-    "head": "مقذوف مجهول يستهدف ناقلة نفط قبالة سواحل عمان",
-    "src": "سكاي نيوز عربية",
-    "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/middle-east/1913343-%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%AC%D9%87%D9%88%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B9%D9%85%D8%A7%D9%86",
-    "fa": false,
-    "at": "2026-12-24T08:52+00:00",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "جدول الإجازات الرسمية في سلطنة عمان 2027.. إليك التفاصيل - قناة ومنصة المشهد",
-    "src": "أخبار العالم اليوم",
-    "grade": "حسن",
-    "link": "https://www.almashhad.com/article/459217420284850-entertainment/319563681859930-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-2027/",
-    "fa": false,
-    "at": "2026-12-24T18:22+00:00",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 1,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 5
-   },
-   {
-    "head": "القيادة المركزية الأمريكية تنشر فيديو \"تعطيل\" سفينة حاولت خرق حصار إيران بخليج عُمان",
-    "src": "CNN Arabic",
-    "grade": "حسن",
-    "link": "https://arabic.cnn.com/middle-east/article/2026/12/23/centcom-disable-non-compliant-merchant-vessel-in-gulf-of-oman",
-    "fa": false,
-    "at": "2026-12-23T07:50+00:00",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "«الدفاع السعودية»: استشهاد وإصابة ضباط سوريين خلال تدريب بحري مشترك",
-    "src": "الشرق الأوسط",
-    "grade": "حسن",
-    "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5348583-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B6%D8%A8%D8%A7%D8%B7-%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A8%D8%AD%D8%B1%D9%8A-%D9%85%D8%B4%D8%AA%D8%B1%D9%83",
-    "fa": false,
-    "at": "2026-12-24T16:51+00:00",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "البحرين تدعو مجلس الأمن لإنفاذ جزاءات إيران ووقف اعتداءاتها",
-    "src": "الشرق الأوسط",
-    "grade": "حسن",
-    "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5350628-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%AF%D8%B9%D9%88-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%84%D8%A5%D9%86%D9%81%D8%A7%D8%B0-%D8%AC%D8%B2%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%88%D9%82%D9%81-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA%D9%87%D8%A7",
-    "fa": false,
-    "at": "2026-12-23T15:14+00:00",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   }
-  ],
-  "فلسطين": [
-   {
-    "head": "«مجلس السلام» يستهدف سلاح «حماس» وأموال «السلطة الفلسطينية»",
-    "src": "الشرق الأوسط",
-    "grade": "حسن",
-    "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5355635-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9",
-    "fa": false,
-    "at": "2026-12-22T13:55+00:00",
-    "img": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921154.jpeg.webp?VersionId=KKlEslP4NsGjeFgzEUcjIgUf7QsSefoz",
-    "he": "'Board of Peace' Targets Hamas Weapons and Palestinian Authority Funds",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "رابع عيد بين الركام.. فما أمنية مسيحيي غزة؟",
-    "src": "الجزيرة نت",
-    "grade": "حسن",
-    "link": "https://www.ajnet.me/politics/2026/12/24/%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%D9%88-%D8%BA%D8%B2%D8%A9-%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86",
-    "fa": false,
-    "at": "2026-12-24T20:05+00:00",
-    "img": "https://www.ajnet.me/wp-content/uploads/2026/12/32-1798104163.jpg?resize=1920%2C1280&amp;quality=80",
-    "he": "A Fourth Christmas Amid the Rubble: What Gaza's Christians Hope For",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "الشيف خوسيه أندريس يصف مدى صعوبة الشتاء في غزة حاليًا",
-    "src": "CNN Arabic",
-    "grade": "حسن",
-    "link": "https://arabic.cnn.com/middle-east/video/2026/12/24/v207573-chef-jose-andres-describes-difficult-winter-gaza-sciutto",
-    "fa": false,
-    "at": "2026-12-24T05:32+00:00",
-    "he": "Chef José Andrés Describes Harsh Reality of Winter in Gaza",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "بين الفقد والاغتراب.. جراح مسيحي يستقبل عيد الميلاد وحيدا في غزة",
-    "src": "الجزيرة نت",
-    "grade": "حسن",
-    "link": "https://www.aljazeera.net/politics/2026/12/24/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D9%82%D8%AF-%D9%88%D8%A7%D9%84%D8%A7%D8%BA%D8%AA%D8%B1%D8%A7%D8%A8-%D8%AC%D8%B1%D8%A7%D8%AD-%D9%85%D8%B3%D9%8A%D8%AD%D9%8A-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84",
-    "fa": false,
-    "at": "2026-12-24T11:12+00:00",
-    "img": "https://www.aljazeera.net/wp-content/uploads/2026/12/image-1798028715.jpg?resize=1920%2C1080&amp;quality=80",
-    "he": "Between Loss and Estrangement: Christian Surgeon Spends Christmas Alone in Gaza",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   }
-  ],
   "عالم": [
    {
-    "head": "من العلاج إلى الخيام.. كيف تضاعف القيود الإسرائيلية معاناة غزة؟",
-    "src": "الجزيرة نت",
+    "head": "الكويت تحبط مخططين إرهابيين.. الاستخبارات تسبق التنفيذ",
+    "src": "سكاي نيوز عربية",
     "grade": "حسن",
-    "link": "https://www.aljazeera.net/politics/2026/12/24/%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%83%D9%8A%D9%81-%D8%AA%D8%B6%D8%A7%D8%B9%D9%81-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF",
+    "link": "https://www.skynewsarabia.com/middle-east/1913527-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%A8%D8%B7-%D9%85%D8%AE%D8%B7%D8%B7%D9%8A%D9%86-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B3%D8%A8%D9%82-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0",
     "fa": false,
-    "at": "2026-12-24T17:28+00:00",
-    "img": "https://www.aljazeera.net/wp-content/uploads/2026/11/6757-1793792042.jpg?resize=1920%2C1280&amp;quality=80",
-    "he": "From Treatment to Tents: How Israeli Restrictions Compound Gaza's Suffering",
+    "at": "2026-12-25T05:31+00:00",
+    "img": "https://www.skynewsarabia.com/images/v1/2026/12/25/1913526/1200/630/1-1913526.jpeg",
+    "he": "Kuwait Foils Two Terror Plots Through Preemptive Intelligence Operation",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "غزة.. قتيلان وإصابات جراء قصف إسرائيل على القطاع",
+    "src": "سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.skynewsarabia.com/middle-east/1913039-%D8%BA%D8%B2%D8%A9-%D9%82%D8%AA%D9%8A%D9%84%D8%A7%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AC%D8%B1%D8%A7%D8%A1-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9",
+    "fa": false,
+    "at": "2026-12-23T04:59+00:00",
+    "he": "Two Killed and Several Injured in Israeli Airstrikes on Gaza",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -481,21 +38,39 @@
     "score": 3
    },
    {
-    "head": "هدنة الميلاد تصمد في أوكرانيا.. ماذا قال بوتين وزيلينسكي؟",
+    "head": "غارديان: بيانات إسرائيلية تظهر خنق تدفق المساعدات إلى غزة وانتهاك خطة ترمب",
+    "src": "الجزيرة نت",
+    "grade": "حسن",
+    "link": "https://www.aljazeera.net/news/2026/12/25/%D8%BA%D8%A7%D8%B1%D8%AF%D9%8A%D8%A7%D9%86-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D8%A9-%D8%AA%D8%B8%D9%87%D8%B1-%D8%AE%D9%86%D9%82-%D8%AA%D8%AF%D9%81%D9%82",
+    "fa": false,
+    "at": "2026-12-25T06:39+00:00",
+    "img": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2e013b675b-1798177083.jpg?resize=1920%2C1440",
+    "he": "Guardian: Israeli Data Shows Choked Gaza Aid Flows in Violation of Trump Plan",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "هجوم قبالة عمان.. البحث عن بحارين هنديين مفقودين",
     "src": "سكاي نيوز عربية",
     "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/world/1913472-%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%AA%D8%B5%D9%85%D8%AF-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%82%D8%A7%D9%84-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%88%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A",
+    "link": "https://www.skynewsarabia.com/middle-east/1913476-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB-%D8%A8%D8%AD%D8%A7%D8%B1%D9%8A%D9%86-%D9%87%D9%86%D8%AF%D9%8A%D9%8A%D9%86-%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86",
     "fa": false,
-    "at": "2026-12-24T17:26+00:00",
-    "img": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913471/1200/630/1-1913471.jpg",
+    "at": "2026-12-24T17:46+00:00",
+    "img": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913475/1200/630/1-1913475.png",
     "w": 5,
     "wsrc": [
-     "اليوم السابع",
      "العربية",
-     "بوابة الشروق",
-     "بوابة أخبار اليوم الإلكترونية"
+     "اليوم السابع",
+     "CNN Arabic",
+     "新华网"
     ],
-    "he": "Christmas Truce Holds in Ukraine as Putin and Zelenskyy Weigh In",
+    "he": "Attack Off Oman Coast Sparks Search for Two Missing Indian Sailors",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -504,6 +79,29 @@
      "انتفاء العلة": 1
     },
     "score": 4
+   },
+   {
+    "head": "كوبا بين الحوار والنار.. روبيو يفاوض وترامب لا يستبعد الأسوأ",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/arab-and-world/2026/12/24/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%85%D9%87%D9%84-%D9%86%D9%81%D8%B3%D9%87-%D8%A7%D8%B3%D8%A7%D8%A8%D9%8A%D8%B9-%D9%84%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7",
+    "fa": false,
+    "at": "2026-12-24T19:18+00:00",
+    "w": 5,
+    "wsrc": [
+     "سكاي نيوز عربية",
+     "اليوم السابع",
+     "بوابة أخبار اليوم الإلكترونية"
+    ],
+    "he": "Cuba Between Dialogue and Fire: Rubio Negotiates as Trump Keeps Worst-Case Options Open",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
    },
    {
     "head": "بعد لقاء ترامب.. إحاطة أمنية تجمع آيزنكوت ونتنياهو",
@@ -511,15 +109,16 @@
     "grade": "حسن",
     "link": "https://www.skynewsarabia.com/world/1913473-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D8%AD%D8%A7%D8%B7%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D8%AA%D8%AC%D9%85%D8%B9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
     "fa": false,
-    "at": "2026-12-24T18:52+00:00",
+    "at": "2026-12-24T18:49+00:00",
     "img": "https://www.skynewsarabia.com/images/v1/2026/11/13/1904671/1200/630/1-1904671.jpg",
     "w": 5,
     "wsrc": [
+     "BBC",
      "مونت كارلو الدولية",
-     "اليوم السابع",
-     "المصري اليوم"
+     "الجزيرة نت",
+     "اليوم السابع"
     ],
-    "he": "Following Trump Meeting, Eisenkot and Netanyahu Hold Security Briefing",
+    "he": "Netanyahu and Eisenkot Hold Security Briefing Following Trump Meeting",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -528,30 +127,6 @@
      "انتفاء العلة": 1
     },
     "score": 4
-   },
-   {
-    "head": "خطط ترامب لترحيل الصوماليين تثير \"صدمة\" أممية",
-    "src": "سكاي نيوز عربية",
-    "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/world/1913457-%D8%AE%D8%B7%D8%B7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%B5%D8%AF%D9%85%D8%A9-%D8%A3%D9%85%D9%85%D9%8A%D8%A9",
-    "fa": false,
-    "at": "2026-12-24T15:12+00:00",
-    "w": 5,
-    "wsrc": [
-     "DW.com",
-     "بوابة الشروق",
-     "المصري اليوم",
-     "اليوم السابع"
-    ],
-    "he": "Trump's Somali Deportation Plans Trigger UN 'Shock'",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
    },
    {
     "head": "بعد الهجمات.. آبي أحمد: أبلغنا قوات الدعم السريع بالابتعاد عن الحدود بين إثيوبيا والسودان",
@@ -562,37 +137,12 @@
     "at": "2026-12-24T15:11+00:00",
     "w": 5,
     "wsrc": [
+     "العربية",
+     "اليوم السابع",
      "سكاي نيوز عربية",
-     "بوابة الأهرام",
-     "اليوم السابع",
-     "العربية"
+     "بوابة الأهرام"
     ],
-    "he": "Following Attacks, Abiy Ahmed Says RSF Told to Stay Away from Ethiopia-Sudan Border",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "بعد شلل بيروت.. حزب الله يعلق احتجاجاته مؤقتا",
-    "src": "سكاي نيوز عربية",
-    "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/middle-east/1913377-%D8%B4%D9%84%D9%84-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA%D9%87-%D9%85%D8%A4%D9%82%D8%AA%D8%A7",
-    "fa": false,
-    "at": "2026-12-24T09:51+00:00",
-    "img": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913375/1200/630/1-1913375.jpg",
-    "w": 5,
-    "wsrc": [
-     "BBC",
-     "CNN Arabic",
-     "بوابة الأهرام",
-     "اليوم السابع"
-    ],
-    "he": "After Paralyzing Beirut, Hezbollah Temporarily Suspends Protests",
+    "he": "Following Attacks, Abiy Ahmed Urges RSF to Stay Clear of Ethiopia-Sudan Border",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -603,55 +153,13 @@
     "score": 4
    },
    {
-    "head": "سعر الدولار في مصر يتراجع مجدداً بعد مكاسب مؤقتة",
-    "src": "العربية",
-    "grade": "حسن",
-    "link": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/24/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B9%D9%88%D8%AF-%D9%84%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%B9%D8%AF-%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%85%D8%A4%D9%82%D8%AA%D8%A9",
-    "fa": false,
-    "at": "2026-12-24T09:06+00:00",
-    "w": 5,
-    "wsrc": [
-     "اليوم السابع",
-     "بوابة الشروق",
-     "جريدة المال",
-     "Masrawy"
-    ],
-    "he": "US Dollar Dips Again in Egypt Following Transitory Gains",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "انتقاد ضمني من مقتدى الصدر لإيران: استهداف السفن في المياه العراقية غير مبرر",
+    "head": "هل كانت روسيا وراء انفجار أحد أكبر مصانع المتفجرات في العالم؟",
     "src": "بي بي سي فارسي",
     "grade": "حسن",
-    "link": "https://www.bbc.co.uk/persian/live/cmpqqd2yx92pt?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/persian/articles/ckreezx2pwx2o?at_medium=RSS&at_campaign=rss",
     "fa": true,
-    "at": "",
-    "he": "In Implicit Rebuke to Iran, Muqtada al-Sadr Declares Attacks on Ships in Iraqi Waters Unjustified",
-    "via": "هيئة بث بريطانية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "باريس تدعو طهران إلى الكف عن الإجراءات «العدائية» ضد فرنسا؛ وإيران تبدي استعدادها للتفاوض مع أوروبا",
-    "src": "بي بي سي فارسي",
-    "grade": "حسن",
-    "link": "https://www.bbc.com/persian/articles/cmeww2jv2rqno?at_medium=RSS&at_campaign=rss",
-    "fa": true,
-    "at": "2026-12-24T16:09+00:00",
-    "he": "Paris Urges Tehran to Halt 'Hostile' Actions Against France as Iran Voices Readiness to Negotiate with Europe",
+    "at": "2026-12-25T07:27+00:00",
+    "he": "Was Russia Behind the Blast at One of the World's Largest Explosives Plants?",
     "via": "هيئة بث بريطانية عامة",
     "isnad": {
      "الاتصال": 1,
@@ -663,40 +171,40 @@
     "score": 3
    },
    {
-    "head": "انفجار في شمال غرب باكستان؛ هجوم انتحاري على صلاة جنازة يسفر عن عدة قتلى وجرحى",
-    "src": "بي بي سي فارسي",
-    "grade": "حسن",
-    "link": "https://www.bbc.com/persian/articles/cm5yyxjzlvz8o?at_medium=RSS&at_campaign=rss",
-    "fa": true,
-    "at": "2026-12-24T12:26+00:00",
-    "he": "Blast in Northwest Pakistan: Suicide Attack on Funeral Prayers Leaves Several Dead and Injured",
-    "via": "هيئة بث بريطانية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "قتلى في انفجار مركبتين تابعتين لحزب الله العراقي",
+    "head": "بالصور: البابا يصلّي للسلام والمسيحيون يحتفلون بعيد الميلاد",
     "src": "بي بي سي عربي",
-    "grade": "حسن",
-    "link": "https://www.bbc.com/arabic/articles/cmlyyg6q1vpzo?at_medium=RSS&at_campaign=rss",
+    "grade": "ضعيف الإسناد",
+    "link": "https://www.bbc.com/arabic/articles/cxq66lez9rd4o?at_medium=RSS&at_campaign=rss",
     "fa": false,
-    "at": "2026-12-24T21:11+00:00",
-    "he": "Blast Hits Kata'ib Hezbollah Vehicles, Leaving Casualties",
+    "at": "2026-12-25T09:19+00:00",
+    "he": "In Pictures: Pope Prays for Peace as Christians Celebrate Christmas",
     "via": "هيئة بث بريطانية عامة",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 0,
      "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 2
+   },
+   {
+    "head": "المغارة التي يُعتقد أنها مكان ميلاد المسيح تخضع لأول ترميم منذ 600 عام",
+    "src": "بي بي سي عربي",
+    "grade": "حسن",
+    "link": "https://www.bbc.com/arabic/articles/cmn001p4j0xjo?at_medium=RSS&at_campaign=rss",
+    "fa": false,
+    "at": "2026-12-25T01:09+00:00",
+    "he": "Grotto Believed to Be Christ's Birthplace Undergoes First Restoration in 600 Years",
+    "via": "هيئة بث بريطانية عامة",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 0,
+     "الضبط": 1,
      "عدم الشذوذ": 1,
      "انتفاء العلة": 1
     },
-    "score": 3
+    "score": 4
    },
    {
     "head": "بيت لحم تحتفل بالميلاد.. فرح يعود إلى ساحة المهد واقتصاد ينتظر التعافي",
@@ -717,31 +225,13 @@
     "score": 2
    },
    {
-    "head": "3 وفيات وإصابة آخرين بانفجار سيارة أجرة في منطقة المزة في دمشق",
-    "src": "بي بي سي عربي",
-    "grade": "حسن",
-    "link": "https://www.bbc.com/arabic/articles/ckvggejr45v5o?at_medium=RSS&at_campaign=rss",
-    "fa": false,
-    "at": "2026-12-24T16:13+00:00",
-    "he": "Three Dead, Others Injured in Taxi Explosion in Damascus's Mazzeh District",
-    "via": "هيئة بث بريطانية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 1,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "الخريجون الدوليون من الجامعات الأمريكية يواجهون مستقبلاً غامضاً في الولايات المتحدة",
+    "head": "العراق ينفي وقوع قصف جوي في جرف النصر وباراك يحذر من محاولات إثارة الانقسام",
     "src": "بي بي سي عربي",
     "grade": "ضعيف الإسناد",
-    "link": "https://www.bbc.com/arabic/articles/c9rkk4le5mdlo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/arabic/articles/cmlyyg6q1vpzo?at_medium=RSS&at_campaign=rss",
     "fa": false,
-    "at": "2026-12-24T19:48+00:00",
-    "he": "International Graduates of US Universities Face Uncertain Future in America",
+    "at": "2026-12-25T07:42+00:00",
+    "he": "Iraq Denies Jurf al-Nasr Airstrike; Barak Warns Against Plots to Sow Division",
     "via": "هيئة بث بريطانية عامة",
     "isnad": {
      "الاتصال": 1,
@@ -753,50 +243,14 @@
     "score": 2
    },
    {
-    "head": "إضاءة شجرة ميلاد جديدة بعد إحراق سابقتها في بيروت، وحزب الله يعلّق احتجاجاته بمناسبة عيد الميلاد",
-    "src": "بي بي سي عربي",
-    "grade": "حسن",
-    "link": "https://www.bbc.com/arabic/articles/cw300p939vg3o?at_medium=RSS&at_campaign=rss",
-    "fa": false,
-    "at": "2026-12-24T18:09+00:00",
-    "he": "New Christmas Tree Lit in Beirut After Arson Attack; Hezbollah Suspends Protests for Holiday",
-    "via": "هيئة بث بريطانية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "بعد ارتفاع الفقر في مصر إلى 36.6%، كيف ستجعل الحكومة \"المواطن أولاً\"؟",
-    "src": "بي بي سي عربي",
-    "grade": "حسن",
-    "link": "https://www.bbc.com/arabic/articles/cw2338e727jko?at_medium=RSS&at_campaign=rss",
-    "fa": false,
-    "at": "2026-12-24T15:48+00:00",
-    "he": "With Egypt's Poverty Rate at 36.6%, How Will the Government Put 'Citizens First'?",
-    "via": "هيئة بث بريطانية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 1,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "الأردن: مجلس النواب يقرّ تعديلات على قانون الضمان الاجتماعي ويرفع سن التقاعد الوجوبي",
+    "head": "الانتخابات الرئاسية الفرنسية: مرشحون يسعون لإقناع الناخبين خلال الأعياد عبر حملات مبتكرة",
     "src": "فرانس ٢٤ عربي",
     "grade": "ضعيف الإسناد",
-    "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D8%AC%D9%88%D8%A8%D9%8A",
+    "link": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261225-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%85%D8%B1%D8%B4%D8%AD%D9%88%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D8%AE%D8%A8%D9%88%D9%86-%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%AD%D9%85%D9%84%D8%A9-%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1",
     "fa": false,
-    "at": "2026-12-24T19:28+00:00",
-    "img": "https://s.france24.com/media/display/2a2cc6a4-855d-11eb-bee3-005056a964fe/w:1024/p:16x9/jordan-terrorisme-cell2_0-1.jpg",
-    "he": "Jordan: House of Representatives Passes Social Security Amendments, Raises Mandatory Retirement Age",
+    "at": "2026-12-25T08:19+00:00",
+    "img": "https://s.france24.com/media/display/a6a01fe6-ff15-11f1-b82a-93f4f5b28d02/w:1024/p:16x9/cover-1-3.png",
+    "he": "French Presidential Race: Candidates Woo Holiday Voters With Innovative Campaigns",
     "via": "قناة دولية فرنسية عامة",
     "isnad": {
      "الاتصال": 1,
@@ -808,89 +262,14 @@
     "score": 2
    },
    {
-    "head": "خليفة حفتر يعلن تسليم قيادة قوات شرق ليبيا (الجيش الوطني الليبي) إلى ابنه صدام",
-    "src": "فرانس ٢٤ عربي",
-    "grade": "حسن",
-    "link": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261224-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D8%AD%D9%81%D8%AA%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%82%D9%88%D8%A7%D8%AA-%D8%B4%D8%B1%D9%82-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D8%A8%D9%86%D9%87-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D8%AD%D9%81%D8%AA%D8%B1",
-    "fa": false,
-    "at": "2026-12-24T18:35+00:00",
-    "he": "Khalifa Haftar Hands Command of Eastern Libyan Forces to Son Saddam",
-    "via": "قناة دولية فرنسية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "القائد العسكري خليفة حفتر يعلن تسليم قيادة قوات شرق ليبيا إلى ابنه صدام",
-    "src": "فرانس ٢٤ عربي",
-    "grade": "حسن",
-    "link": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261224-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D8%AD%D9%81%D8%AA%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%82%D9%88%D8%A7%D8%AA-%D8%B4%D8%B1%D9%82-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D8%A8%D9%86%D9%87-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D8%AD%D9%81%D8%AA%D8%B1",
-    "fa": false,
-    "at": "2026-12-24T18:33+00:00",
-    "img": "https://s.france24.com/media/display/3ba269d6-fd50-11f1-aadf-216aed18483f/w:1024/p:16x9/c4d978ae476e59fa4700c14b8a33f070db19661f.jpg",
-    "he": "Military Commander Khalifa Haftar Hands Command of Eastern Libyan Forces to Son Saddam",
-    "via": "قناة دولية فرنسية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "فرنسا: القضاء يحدد موعد محاكمة شاب يبلغ 19 عاما متهم بقرصنة بيانات عشرات آلاف الصحافيين",
-    "src": "فرانس ٢٤ عربي",
-    "grade": "حسن",
-    "link": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261224-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A-%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D8%B4%D8%A7%D8%A8-%D8%AA%D9%87%D9%85%D8%A9-%D9%82%D8%B1%D8%B5%D9%86%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D9%8A%D9%8A%D9%86",
-    "fa": false,
-    "at": "2026-12-24T18:26+00:00",
-    "img": "https://s.france24.com/media/display/f8ee4e7e-b9c4-11e9-b9b2-005056bff430/w:1024/p:16x9/tribunal_correctionnel_0.jpg",
-    "he": "France Sets Trial Date for 19-Year-Old Accused of Hacking Data of Tens of Thousands of Journalists",
-    "via": "قناة دولية فرنسية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 1,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "أوكرانيا: قصف يطال زابوريجيا قبل ساعة من بدء هدنة عيد الميلاد",
-    "src": "فرانس ٢٤ عربي",
-    "grade": "حسن",
-    "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%82%D8%B5%D9%81-%D9%8A%D8%B7%D8%A7%D9%84-%D8%B2%D8%A7%D8%A8%D9%88%D8%B1%D9%8A%D8%AC%D9%8A%D8%A7-%D9%82%D8%A8%D9%84-%D8%B3%D8%A7%D8%B9%D8%A9-%D9%85%D9%86-%D8%A8%D8%AF%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
-    "fa": false,
-    "at": "2026-12-24T16:56+00:00",
-    "img": "https://s.france24.com/media/display/96196e00-ffb7-11f1-88fc-c96e65c7c051/w:1024/p:16x9/Montage-916-00-00-01-08-Still081.jpg",
-    "he": "Ukraine: Shelling Strikes Zaporizhzhia One Hour Before Christmas Truce Takes Effect",
-    "via": "قناة دولية فرنسية عامة",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "مجلس حقوق الإنسان يعين القاضية التونسية منية عمار رئيسة للجنة التحقيق الدولية بشأن سوريا",
+    "head": "في اليوم الأخير من هدنة أعياد الميلاد... هجمات روسية على جنوب أوكرانيا تسفر عن إصابة أربعة أشخاص",
     "src": "فرانس ٢٤ عربي",
     "grade": "ضعيف الإسناد",
-    "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D9%85%D8%AC%D9%84%D8%B3-%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%82%D8%A7%D8%B6%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D9%84%D8%AC%D9%86%D8%A9-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+    "link": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261225-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D9%85%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%AC%D9%86%D9%88%D8%A8-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B3%D9%81%D8%B1-%D8%B9%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5",
     "fa": false,
-    "at": "2026-12-24T16:51+00:00",
-    "img": "https://s.france24.com/media/display/c2cdc578-ffbb-11f1-a361-dda51d11c6f2/w:1024/p:16x9/mounia-AMMAR.png",
-    "he": "UN Human Rights Council Appoints Tunisian Judge Monia Ammar to Head Syria Commission of Inquiry",
+    "at": "2026-12-25T07:47+00:00",
+    "img": "https://s.france24.com/media/display/d07ba752-ffd0-11f1-abde-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171347Z-82252117-RC2GEPAWDH4Q-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
+    "he": "Four Injured in Russian Strikes on Southern Ukraine on Final Day of Christmas Truce",
     "via": "قناة دولية فرنسية عامة",
     "isnad": {
      "الاتصال": 1,
@@ -902,29 +281,119 @@
     "score": 2
    },
    {
-    "head": "ترمب يعتزم تشديد قيود تصدير الرقائق إلى الصين رغم تمديد الهدنة التجارية",
+    "head": "القضاء الأمريكي يمنع مؤقتا إخفاء مواقع احتجاز المهاجرين غير الشرعيين من قاعدة بيانات عامة",
+    "src": "فرانس ٢٤ عربي",
+    "grade": "ضعيف الإسناد",
+    "link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261225-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D9%85%D9%86%D8%B9-%D9%85%D8%A4%D9%82%D8%AA%D8%A7-%D8%A5%D8%AE%D9%81%D8%A7%D8%A1-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D9%8A%D9%86-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%B9%D8%A7%D9%85%D8%A9",
+    "fa": false,
+    "at": "2026-12-25T07:13+00:00",
+    "img": "https://s.france24.com/media/display/1879df3e-a166-11f1-b2da-005056bfb2b6/w:1024/p:16x9/AP26159716848955.jpg",
+    "he": "US Court Temporarily Blocks Redaction of Undocumented Immigrant Detention Sites From Public Database",
+    "via": "قناة دولية فرنسية عامة",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 0,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 2
+   },
+   {
+    "head": "ترامب يوقع قانون تشديد قيود تصدير الرقائق الإلكترونية رغم تحفظات بكين",
+    "src": "فرانس ٢٤ عربي",
+    "grade": "حسن",
+    "link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261225-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%88%D9%82%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D8%B4%D8%AF%D9%8A%D8%AF-%D9%82%D9%8A%D9%88%D8%AF-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%B1%D8%BA%D9%85-%D8%AA%D8%AD%D9%81%D8%B8%D8%A7%D8%AA-%D8%A8%D9%83%D9%8A%D9%86",
+    "fa": false,
+    "at": "2026-12-25T06:24+00:00",
+    "img": "https://s.france24.com/media/display/c38ce606-dc98-11f1-af0b-1beafce15fea/w:1024/p:16x9/AFP-20261109-D6YK6RR-v1-HighRes-UsPresidentDonaldTrumpFollowedByPresidentAndCeo.jpg",
+    "he": "Trump Signs Stricter Chip Export Restrictions into Law Despite Beijing's Objections",
+    "via": "قناة دولية فرنسية عامة",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 0,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "سوريا: مقتل 3 أشخاص وإصابة 7 آخرين بانفجار سيارة في منطقة المزة بدمشق",
+    "src": "فرانس ٢٤ عربي",
+    "grade": "حسن",
+    "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261225-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D9%85%D8%B4%D9%82-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%AC%D8%B1%D8%AD%D9%89-%D8%AA%D8%AD%D9%82%D9%8A%D9%82",
+    "fa": false,
+    "at": "2026-12-25T02:20+00:00",
+    "img": "https://s.france24.com/media/display/a7179bee-0009-11f2-8475-216aed18483f/w:1024/p:16x9/2026-12-24T163426Z-1304018415-RC2GEPAYXSI9-RTRMADP-3-SYRIA-SECURITY-EXPLOSION.jpg",
+    "via": "قناة دولية فرنسية عامة",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 0,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "الشيخة حسينة بين عودتي \"الهودج\" وثالثة الإعدام",
     "src": "الجزيرة نت",
     "grade": "حسن",
-    "link": "https://www.aljazeera.net/ebusiness/2026/12/25/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b9%d8%aa%d8%b2%d9%85-%d8%aa%d8%b4%d8%af%d9%8a%d8%af-%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a6%d9%82?traffic_source=rss",
+    "link": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d8%b4%d9%8a%d8%ae%d8%a9-%d8%ad%d8%b3%d9%8a%d9%86%d8%a9-%d8%a8%d9%8a%d9%86-%d8%b9%d9%88%d8%af%d8%aa%d9%8a-%d8%a7%d9%84%d9%87%d9%88%d8%af%d8%ac-%d9%88%d8%ab%d8%a7%d9%84%d8%ab%d8%a9?traffic_source=rss",
     "fa": false,
-    "at": "2026-12-24T18:35+00:00",
+    "at": "2026-12-25T06:13+00:00",
     "via": "شبكة إخبارية قطرية",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
      "الضبط": 0,
-     "عدم الشذوذ": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "القيمة السوقية لا تكذب.. 2026 عام الأرقام السلبية لعمر مرموش",
+    "src": "الجزيرة نت",
+    "grade": "حسن",
+    "link": "https://www.aljazeera.net/sport/2026/12/25/%d8%a7%d9%84%d9%82%d9%8a%d9%85%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82%d9%8a%d8%a9-%d9%84%d8%a7-%d8%aa%d9%83%d8%b0%d8%a8-2026-%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d8%b1%d9%82%d8%a7%d9%85?traffic_source=rss",
+    "fa": false,
+    "at": "2026-12-25T06:07+00:00",
+    "via": "شبكة إخبارية قطرية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
      "انتفاء العلة": 1
     },
     "score": 4
    },
    {
-    "head": "كبش الفداء.. من يتحمل مسؤولية تدهور مانشستر يونايتد؟",
+    "head": "الصين تعتزم زيادة الإنفاق الحكومي في 2027 لدعم النمو وتحفيز الاستهلاك",
     "src": "الجزيرة نت",
     "grade": "حسن",
-    "link": "https://www.aljazeera.net/sport/2026/12/25/%d9%83%d8%a8%d8%b4-%d8%a7%d9%84%d9%81%d8%af%d8%a7%d8%a1-%d9%85%d9%86-%d9%8a%d8%aa%d8%ad%d9%85%d9%84-%d9%85%d8%b3%d8%a4%d9%88%d9%84%d9%8a%d8%a9-%d8%aa%d8%af%d9%87%d9%88%d8%b1?traffic_source=rss",
+    "link": "https://www.aljazeera.net/ebusiness/2026/12/25/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%b2%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%a5%d9%86%d9%81%d8%a7%d9%82-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a-%d9%81%d9%8a-2027?traffic_source=rss",
     "fa": false,
-    "at": "2026-12-24T18:30+00:00",
+    "at": "2026-12-25T05:26+00:00",
+    "via": "شبكة إخبارية قطرية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 5
+   },
+   {
+    "head": "تحقيق فساد يؤجج الخلاف بين رئيس السنغال ورئيس البرلمان",
+    "src": "الجزيرة نت",
+    "grade": "حسن",
+    "link": "https://www.aljazeera.net/politics/2026/12/25/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%81%d8%b3%d8%a7%d8%af-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d8%b5%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d9%81-%d8%a8%d9%8a%d9%86-%d8%b1%d8%a6%d9%8a%d8%b3?traffic_source=rss",
+    "fa": false,
+    "at": "2026-12-25T05:09+00:00",
     "via": "شبكة إخبارية قطرية",
     "isnad": {
      "الاتصال": 1,
@@ -936,13 +405,47 @@
     "score": 3
    },
    {
-    "head": "ليبيا.. حفتر يعلن رسميا تسليم قيادة الجيش لنجله صدام",
+    "head": "استدعاء إرث 1971.. ماذا تعني عودة السودان إلى \"قوات الشعب المسلحة\"؟",
+    "src": "الجزيرة نت",
+    "grade": "حسن",
+    "link": "https://www.aljazeera.net/politics/2026/12/25/%d8%a7%d8%b3%d8%aa%d8%af%d8%b9%d8%a7%d8%a1-%d8%a5%d8%b1%d8%ab-1971-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b9%d9%86%d9%8a-%d8%b9%d9%88%d8%af%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86?traffic_source=rss",
+    "fa": false,
+    "at": "2026-12-25T05:03+00:00",
+    "via": "شبكة إخبارية قطرية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "تركيا: الولايات المتحدة تدرس بناء سفن حربية لدينا",
+    "src": "الجزيرة نت",
+    "grade": "حسن",
+    "link": "https://www.aljazeera.net/news/2026/12/25/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%a7%d9%84%d9%88%d9%84%d8%a7%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a8%d9%86%d8%a7%d8%a1-%d8%b3%d9%81%d9%86?traffic_source=rss",
+    "fa": false,
+    "at": "2026-12-25T05:03+00:00",
+    "via": "شبكة إخبارية قطرية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "بعد لقاء ترامب.. آيزنكوت يفتح قنوات التواصل مع الديمقراطيين",
     "src": "سكاي نيوز عربية",
     "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/middle-east/1913482-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AD%D9%81%D8%AA%D8%B1-%D9%8A%D8%B9%D9%84%D9%86-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%84%D9%86%D8%AC%D9%84%D9%87-%D8%B5%D8%AF%D8%A7%D9%85",
+    "link": "https://www.skynewsarabia.com/world/1913570-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%81%D8%AA%D8%AD-%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86",
     "fa": false,
-    "at": "2026-12-24T18:43+00:00",
-    "img": "https://images.skynewsarabia.com/images/v1/2026/12/24/1913481/95/53/1-1913481.jpeg",
+    "at": "2026-12-25T08:33+00:00",
+    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913567/95/53/1-1913567.jpg",
     "via": "قناة إخبارية إماراتية بريطانية",
     "isnad": {
      "الاتصال": 1,
@@ -954,49 +457,13 @@
     "score": 4
    },
    {
-    "head": "وزير دفاع أمريكا يعيّن مساعداً \"هاجم الإسلام\" رئيساً لمكتب الشؤون الدينية",
+    "head": "65 عامًا على أناقتها.. لماذا لا تزال إطلالات جاكلين كينيدي تلهم نجمات اليوم؟",
     "src": "CNN بالعربية",
     "grade": "حسن",
-    "link": "https://arabic.cnn.com/world/article/2026/12/25/pentagon-taps-hegseth-adviser-racist-homophobic-posts-to-lead-religious-affairs",
+    "link": "https://arabic.cnn.com/style/article/2026/12/25/jackie-kennedy-a-timeless-fashion-style",
     "fa": false,
-    "at": "2026-12-24T20:46+00:00",
-    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/25/images/353593.jpg",
-    "via": "شبكة إخبارية أمريكية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "\"يجب أن نتحلى بالأمل\".. فلسطينيون يحتفلون بليلة عيد الميلاد في بيت لحم",
-    "src": "CNN بالعربية",
-    "grade": "حسن",
-    "link": "https://arabic.cnn.com/middle-east/video/2026/12/24/v207620-bethlehem-christmas-celebration-palestine-gaza-digvid",
-    "fa": false,
-    "at": "2026-12-24T19:51+00:00",
-    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/24/images/353592.jpg",
-    "via": "شبكة إخبارية أمريكية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "بين طموحات النمو وأعباء الديون.. ما فرص نجاح برنامج مصر للتحول الاقتصادي حتى 2030؟",
-    "src": "CNN بالعربية",
-    "grade": "حسن",
-    "link": "https://arabic.cnn.com/middle-east/article/2026/12/24/growth-ambitions-debt-pressures-success-egypt-economic-transformation-program",
-    "fa": false,
-    "at": "2026-12-24T19:33+00:00",
-    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/24/images/353591.jpg",
+    "at": "2026-12-25T09:47+00:00",
+    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/14/images/352700.jpg",
     "via": "شبكة إخبارية أمريكية",
     "isnad": {
      "الاتصال": 1,
@@ -1008,13 +475,13 @@
     "score": 4
    },
    {
-    "head": "\"روسيا ستعيد ترتيب صفوفها\".. أوكرانيون يشككون في جدوى هدنة عيد الميلاد",
+    "head": "بعد يوم من بيان آبي أحمد.. الجيش السوداني يعلن التصدي لهجوم \"شنه الدعم السريع من إثيوبيا\"",
     "src": "CNN بالعربية",
     "grade": "حسن",
-    "link": "https://arabic.cnn.com/world/video/2026/12/24/v207617-kyiv-residents-reactions-truce-christmas-eve-ldn-intldsk",
+    "link": "https://arabic.cnn.com/middle-east/article/2026/12/25/sudans-army-says-it-repelled-an-attack-launched-by-the-rsf-from-ethiopia",
     "fa": false,
-    "at": "2026-12-24T18:55+00:00",
-    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/24/images/353589.jpg",
+    "at": "2026-12-25T09:20+00:00",
+    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_325,w_3931,h_2211,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/25/images/353627.jpg",
     "via": "شبكة إخبارية أمريكية",
     "isnad": {
      "الاتصال": 1,
@@ -1026,14 +493,14 @@
     "score": 4
    },
    {
-    "head": "روما يخطط لانتشال دورغو من أوضاعه الصعبة في مان يونايتد",
-    "src": "الشرق الأوسط",
+    "head": "حاصرته مياه الفيضانات.. لحظات إنقاذ سائق من سيارة عالقة في نيوجيرسي",
+    "src": "CNN بالعربية",
     "grade": "حسن",
-    "link": "https://aawsat.com/node/5356652",
+    "link": "https://arabic.cnn.com/miscellaneous/video/2026/12/25/v207646-first-responders-work-to-rescue-trapped-driver",
     "fa": false,
-    "at": "2026-12-24T22:05+00:00",
-    "img": "https://aawsat.com/s3/files/styles/414x217/public/2026-12/1924396.jpeg.webp",
-    "via": "صحيفة عربية دولية",
+    "at": "2026-12-25T09:13+00:00",
+    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/25/images/353626.jpg",
+    "via": "شبكة إخبارية أمريكية",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1044,13 +511,49 @@
     "score": 3
    },
    {
-    "head": "ليبيا تعيد فتح مطار طرابلس الدولي بعد إغلاقه لأكثر من عقد",
+    "head": "فاتورة العشاء بين الأصدقاء.. كيف ترفض تقسيمها بالتساوي بلباقة؟",
+    "src": "CNN بالعربية",
+    "grade": "حسن",
+    "link": "https://arabic.cnn.com/science-and-health/video/2026/12/25/v207641-not-giving-a-f-say-no-splitting-check-wellness-ftrs-vrtc",
+    "fa": false,
+    "at": "2026-12-25T08:21+00:00",
+    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/25/images/353611.jpg",
+    "via": "شبكة إخبارية أمريكية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "في سوريا.. وزير دفاع إسرائيل السابق يبين المخاوف من حكومة آيزنكوت",
+    "src": "CNN بالعربية",
+    "grade": "حسن",
+    "link": "https://arabic.cnn.com/middle-east/article/2026/12/25/katz-syria-new-gov-worries",
+    "fa": false,
+    "at": "2026-12-25T08:14+00:00",
+    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_337,w_4005,h_2253,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/25/images/353623.jpg",
+    "via": "شبكة إخبارية أمريكية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "الجيش السوداني: «الدعم السريع» هاجمت مواقع لنا انطلاقاً من إثيوبيا",
     "src": "الشرق الأوسط",
     "grade": "حسن",
-    "link": "https://aawsat.com/node/5356649",
+    "link": "https://aawsat.com/node/5356752",
     "fa": false,
-    "at": "2026-12-24T21:53+00:00",
-    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924387.jpeg.webp?VersionId=29RbwLqcCCAxXjMHTSOjGeqzh1OSOGJX",
+    "at": "2026-12-25T08:57+00:00",
+    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924529.jpeg.webp?VersionId=kzopYqmR8WnrqO9Sic55J5xC8on0HVeq",
     "via": "صحيفة عربية دولية",
     "isnad": {
      "الاتصال": 1,
@@ -1107,10 +610,10 @@
      "الاتصال": 1,
      "عدالة المصدر": 1,
      "الضبط": 0,
-     "عدم الشذوذ": 0,
+     "عدم الشذوذ": 1,
      "انتفاء العلة": 1
     },
-    "score": 3
+    "score": 4
    },
    {
     "head": "مصر وعُمان لتعزيز التعاون العسكري البحري",
@@ -1118,7 +621,7 @@
     "grade": "حسن",
     "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5356047-%D9%85%D8%B5%D8%B1-%D9%88%D8%B9%D9%8F%D9%85%D8%A7%D9%86-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A",
     "fa": false,
-    "at": "2026-12-24T18:31+00:00",
+    "at": "2026-12-25T03:09+00:00",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1161,6 +664,471 @@
     "score": 4
    }
   ],
+  "الخليج": [
+   {
+    "head": "السعودية تسجل فائضاً تجارياً مع دول الخليج بـ 1.46 مليار دولار خلال نوفمبر",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/aswaq/special-stories/2026/12/25/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-%D9%81%D8%A7%D8%A6%D8%B6%D8%A7-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A7-%D9%85%D8%B9-%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%A8%D9%80-146-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
+    "fa": false,
+    "at": "2026-12-25T08:44+00:00",
+    "he": "Saudi Trade Surplus With GCC Hits $1.46B in November",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 5
+   },
+   {
+    "head": "مهدي: اقتصاد الإمارات وأسواقها صامدة أمام الأزمات",
+    "src": "اقتصاد سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.snabusiness.com/video/1913578-%D9%85%D9%87%D8%AF%D9%8A-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A3%D8%B3%D9%88%D8%A7%D9%82%D9%87%D8%A7-%D8%B5%D8%A7%D9%85%D8%AF%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA",
+    "fa": false,
+    "at": "2026-12-25T09:12+00:00",
+    "img": "https://images.skynewsarabia.com/images/v1/2023/06/02/1626262/1200/630/1-1626262.jpg",
+    "he": "Mehdi: UAE Economy and Markets Resilient Amid Crises",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "السعودية وأوزبكستان تستعرضان فرص تطوير العلاقات",
+    "src": "الشرق الأوسط",
+    "grade": "حسن",
+    "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5355987-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6%D8%A7%D9%86-%D9%81%D8%B1%D8%B5-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA",
+    "fa": false,
+    "at": "2026-12-24T15:59+00:00",
+    "img": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1922356.png.webp?VersionId=YohTbGgSi7DjpC6vGtkaf.zFG99PCXJL",
+    "he": "Saudi Arabia and Uzbekistan Explore Opportunities to Boost Ties",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "السعودية.. إعدام سوادني قتل سودانية في مكة والداخلية تكشف تفاصيل",
+    "src": "CNN Arabic",
+    "grade": "حسن",
+    "link": "https://arabic.cnn.com/middle-east/article/2026/12/25/saudi-execution-sudanese-murder-case",
+    "fa": false,
+    "at": "2026-12-25T05:03+00:00",
+    "he": "Saudi Arabia Executes Sudanese National for Murder in Mecca; Interior Ministry Discloses Details",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "واشنطن توافق على صفقة دفاعية محتملة مع السعودية بـ12 مليار دولار",
+    "src": "BBC",
+    "grade": "حسن",
+    "link": "https://www.bbc.com/arabic/articles/cj5yy9ex33yyo",
+    "fa": false,
+    "at": "2026-12-22T09:55+00:00",
+    "img": "https://ichef.bbci.co.uk/news/1200/branded_arabic/674c/live/d62f1df0-fdeb-11f1-aeca-836e7cd560a6.jpg",
+    "he": "Washington Approves Potential $12B Defense Deal With Saudi Arabia",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 5
+   },
+   {
+    "head": "فجر اليمن.. 162 غارة و1112 عملية تحيّد 546 حوثياً وتدمر 107 آليات قتالية",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/arab-and-world/yemen/2026/12/24/%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%85%D9%86162-%D8%BA%D8%A7%D8%B1%D8%A9-%D9%881112-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D9%8A-%D8%AF-546-%D8%AD%D9%88%D8%AB%D9%8A%D8%A7-%D9%88%D8%AA%D8%AF%D9%85%D8%B1-107-%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%82%D8%AA%D8%A7%D9%84%D9%8A%D8%A9",
+    "fa": false,
+    "at": "2026-12-24T13:27+00:00",
+    "w": 5,
+    "wsrc": [
+     "الشرق الأوسط",
+     "بوابة الشروق",
+     "صحيفة عاجل"
+    ],
+    "he": "Yemen's Fajr Operation: 162 Airstrikes and 1,112 Missions Neutralize 546 Houthis, Destroy 107 Combat Vehicles",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "تحليل: ما الذي تكشفه خطابات عبد الملك الحوثي عن تحول لغته تجاه السعودية؟",
+    "src": "بي بي سي عربي",
+    "grade": "ضعيف الإسناد",
+    "link": "https://www.bbc.com/arabic/articles/ck1llgz9zg7no?at_medium=RSS&at_campaign=rss",
+    "fa": false,
+    "at": "2026-12-25T09:50+00:00",
+    "he": "Analysis: What Abdul-Malik al-Houthi's Speeches Reveal About Shifting Rhetoric on Saudi Arabia",
+    "via": "هيئة بث بريطانية عامة",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 0,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 2
+   },
+   {
+    "head": "مباشر: فقدان بحارين هنديين إثر إصابة ناقلة نفط قبالة عُمان وسط توتر في مضيق هرمز",
+    "src": "فرانس ٢٤ عربي",
+    "grade": "حسن",
+    "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261225-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+    "fa": false,
+    "at": "2026-12-25T05:58+00:00",
+    "img": "https://s.france24.com/media/display/53eabc1c-e24a-11f1-bd31-f71d22e7fea9/w:1024/p:16x9/%D9%87%D8%B1%D9%85%D8%B22.jpg",
+    "via": "قناة دولية فرنسية عامة",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 0,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "فيديو.. 115 قتيلا جراء فيضانات اجتاحت كينشاسا",
+    "src": "سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.skynewsarabia.com/world/1913592-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-115-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%AC%D8%B1%D8%A7%D8%A1-%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%AC%D8%AA%D8%A7%D8%AD%D8%AA-%D9%83%D9%8A%D9%86%D8%B4%D8%A7%D8%B3%D8%A7",
+    "fa": false,
+    "at": "2026-12-25T09:30+00:00",
+    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913589/95/53/1-1913589.JPG",
+    "via": "قناة إخبارية إماراتية بريطانية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "لندن تأخذ إجازة من صخبها.. لماذا تتوقف المواصلات بالكريسماس؟",
+    "src": "سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.skynewsarabia.com/varieties/1913588-%D9%84%D9%86%D8%AF%D9%86-%D8%AA%D8%A3%D8%AE%D8%B0-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D8%B5%D8%AE%D8%A8%D9%87%D8%A7-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3",
+    "fa": false,
+    "at": "2026-12-25T09:13+00:00",
+    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913576/95/53/1-1913576.jpg",
+    "via": "قناة إخبارية إماراتية بريطانية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "بالفيديو.. تصديات ياسين بونو تبهر لامين يامال",
+    "src": "سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.skynewsarabia.com/sport/1913587-%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AA%D8%B5%D8%AF%D9%8A%D8%A7%D8%AA-%D9%8A%D8%A7%D8%B3%D9%8A%D9%86-%D8%A8%D9%88%D9%86%D9%88-%D8%AA%D8%A8%D9%87%D8%B1-%D9%84%D8%A7%D9%85%D9%8A%D9%86-%D9%8A%D8%A7%D9%85%D8%A7%D9%84",
+    "fa": false,
+    "at": "2026-12-25T09:11+00:00",
+    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913586/95/53/1-1913586.png",
+    "via": "قناة إخبارية إماراتية بريطانية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "لغز انفجار صربيا.. ترامب يعد بكشف الحقيقة خلال 24 ساعة",
+    "src": "سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.skynewsarabia.com/world/1913565-%D9%84%D8%BA%D8%B2-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B5%D8%B1%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AF-%D8%A8%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D8%A9-24-%D8%B3%D8%A7%D8%B9%D8%A9",
+    "fa": false,
+    "at": "2026-12-25T08:31+00:00",
+    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913564/95/53/1-1913564.JPG",
+    "via": "قناة إخبارية إماراتية بريطانية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "في جزيرة فيلكا بالكويت.. كنيسة أثرية تكشف ملامح التوسع الرهباني قديمًا",
+    "src": "CNN بالعربية",
+    "grade": "حسن",
+    "link": "https://arabic.cnn.com/travel/article/2026/12/25/ancient-church-uncovered-kuwait-failaka-island",
+    "fa": false,
+    "at": "2026-12-25T08:27+00:00",
+    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/25/images/353620.jpg",
+    "via": "شبكة إخبارية أمريكية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "الصين تعتزم زيادة الإنفاق لدعم النمو في 2027",
+    "src": "الشرق الأوسط",
+    "grade": "حسن",
+    "link": "https://aawsat.com/node/5356768",
+    "fa": false,
+    "at": "2026-12-25T09:41+00:00",
+    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924550.jpeg.webp?VersionId=MVEDxGrsUUpQhYzKPqW2kvJsOSaen8lt",
+    "via": "صحيفة عربية دولية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 5
+   },
+   {
+    "head": "وثيقة استخبارية عراقية تستبعد قصف مركبتي جرف الصخر",
+    "src": "الشرق الأوسط",
+    "grade": "حسن",
+    "link": "https://aawsat.com/node/5356767",
+    "fa": false,
+    "at": "2026-12-25T09:39+00:00",
+    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924554.jpeg.webp?VersionId=AjsRFKMyWPfd2ncaa_0OL9n25CABAjgc",
+    "via": "صحيفة عربية دولية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "لامينز: وضع مانشستر يونايتد كارثي… وعلينا القتال",
+    "src": "الشرق الأوسط",
+    "grade": "حسن",
+    "link": "https://aawsat.com/node/5356757",
+    "fa": false,
+    "at": "2026-12-25T09:11+00:00",
+    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924544.jpeg.webp?VersionId=kE6auMjW96zA8c04l9qv1GUMeV6eXSnv",
+    "via": "صحيفة عربية دولية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "«هل نسيتم شيئاً؟»... هيلاري كلينتون تروي كيف غادرت وزوجها الكرملين من دون ابنتهما",
+    "src": "الشرق الأوسط",
+    "grade": "حسن",
+    "link": "https://aawsat.com/node/5356754",
+    "fa": false,
+    "at": "2026-12-25T09:03+00:00",
+    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924526.png.webp?VersionId=YKGGbkn6FMI3Ip2YeLdCYpTqO892Exj1",
+    "via": "صحيفة عربية دولية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "اليابان تقرّ مشروع موازنة قياسية بـ151.7 تريليون ين",
+    "src": "الشرق الأوسط",
+    "grade": "حسن",
+    "link": "https://aawsat.com/node/5356751",
+    "fa": false,
+    "at": "2026-12-25T08:56+00:00",
+    "img": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1924528.jpeg.webp?VersionId=3hd6m3p5kx4RWJWOOImUMHAMLzfR3m0q",
+    "via": "صحيفة عربية دولية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "هيئة بحرية: إصابة ناقلتين بمقذوفات مجهولة قبالة سواحل سلطنة عمان",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/arab-and-world/2026/12/24/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%AC%D9%87%D9%88%D9%84-%D9%82%D8%B1%D8%A8-%D8%B4%D9%86%D8%A7%D8%B5-%D9%81%D9%8A-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86",
+    "fa": false,
+    "at": "2026-12-24T08:33+00:00",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "هيئة بحرية بريطانية: بلاغ عن واقعة أمنية قبالة عُمان",
+    "src": "Reuters",
+    "grade": "صحيح",
+    "link": "https://www.reuters.com/ar/world/5MDDMSUNJVNO3CU74A5NTHHI34-2026-12-24/",
+    "fa": false,
+    "at": "2026-12-24T17:58+00:00",
+    "isnad": {
+     "الاتصال": 2,
+     "عدالة المصدر": 2,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 6
+   },
+   {
+    "head": "جدول الإجازات الرسمية في سلطنة عمان 2027.. إليك التفاصيل - قناة ومنصة المشهد",
+    "src": "أخبار العالم اليوم",
+    "grade": "حسن",
+    "link": "https://www.almashhad.com/article/459217420284850-entertainment/319563681859930-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-2027/",
+    "fa": false,
+    "at": "2026-12-24T18:22+00:00",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 5
+   },
+   {
+    "head": "مقذوف مجهول يستهدف ناقلة نفط قبالة سواحل عمان",
+    "src": "سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.skynewsarabia.com/middle-east/1913343-%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%AC%D9%87%D9%88%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B9%D9%85%D8%A7%D9%86",
+    "fa": false,
+    "at": "2026-12-24T08:11+00:00",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "القيادة المركزية الأمريكية تنشر فيديو \"تعطيل\" سفينة حاولت خرق حصار إيران بخليج عُمان",
+    "src": "CNN Arabic",
+    "grade": "حسن",
+    "link": "https://arabic.cnn.com/middle-east/article/2026/12/23/centcom-disable-non-compliant-merchant-vessel-in-gulf-of-oman",
+    "fa": false,
+    "at": "2026-12-23T07:50+00:00",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   }
+  ],
+  "فلسطين": [
+   {
+    "head": "«مجلس السلام» يستهدف سلاح «حماس» وأموال «السلطة الفلسطينية»",
+    "src": "الشرق الأوسط",
+    "grade": "حسن",
+    "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5355635-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3-%D9%88%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9",
+    "fa": false,
+    "at": "2026-12-22T13:55+00:00",
+    "img": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1921154.jpeg.webp?VersionId=KKlEslP4NsGjeFgzEUcjIgUf7QsSefoz",
+    "he": "'Peace Council' Targets Hamas Weapons and Palestinian Authority Funds",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "100 طفل فلسطيني ولقاء استثنائي مع نجم فنربخشة في القاهرة (فيديو)",
+    "src": "الجزيرة نت",
+    "grade": "حسن",
+    "link": "https://www.ajnet.me/sport/2026/12/25/%D9%84%D8%A7%D8%B9%D8%A8-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%BA%D8%B2%D8%A9",
+    "fa": false,
+    "at": "2026-12-25T08:02+00:00",
+    "img": "https://www.ajnet.me/wp-content/uploads/2026/12/HaP_7RjXQAAI7N3-1798182228.jpeg?resize=1920%2C1280&amp;quality=80",
+    "he": "100 Palestinian Children Meet Fenerbahçe Star in Cairo (Video)",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "غزة حاضرة.. احتفالات عيد الميلاد تعود لكنيسة المهد في بيت لحم",
+    "src": "الجزيرة نت",
+    "grade": "حسن",
+    "link": "https://www.aljazeera.net/news/2026/12/25/%D8%A8%D8%AF%D8%A1-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D8%A7%D8%AA-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%81%D9%8A",
+    "fa": false,
+    "at": "2026-12-25T00:18+00:00",
+    "img": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b2d9c6b1b60-1798151275.jpg?resize=1920%2C1440",
+    "he": "Christmas Celebrations Return to Bethlehem's Church of the Nativity With Gaza in Mind",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   }
+  ],
   "إيران": [
    {
     "head": "من إيران إلى غزة وسوريا، ما الذي حمله أول لقاء بين آيزنكوت وترامب؟",
@@ -1170,7 +1138,7 @@
     "fa": false,
     "at": "2026-12-23T07:17+00:00",
     "img": "https://ichef.bbci.co.uk/news/1200/branded_arabic/c2a4/live/6f1c8800-fe22-11f1-8a12-ff4890b186c7.png",
-    "he": "From Iran to Gaza and Syria: Key Takeaways from First Eisenkot-Trump Meeting",
+    "he": "From Iran to Gaza and Syria: Key Takeaways From Eisenkot-Trump First Meeting",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1181,13 +1149,37 @@
     "score": 4
    },
    {
-    "head": "صعود الفتيات القويات في آسيا الوسطى؛ تقدم للمرأة أم محاباة للأقارب؟",
+    "head": "ترامب يلمح للسيطرة على نفط إيران: يمكننا جني الأموال كما نفعل بفنزويلا",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/25/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%84%D9%85%D8%AD-%D9%84%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D9%86%D9%81%D8%B7-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D9%85%D9%83%D9%86%D9%86%D8%A7-%D8%AC%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D9%85%D9%88%D8%A7%D9%84-%D9%83%D9%85%D8%A7-%D9%86%D9%81%D8%B9%D9%84-%D8%A8%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D8%A7",
+    "fa": false,
+    "at": "2026-12-25T02:56+00:00",
+    "w": 5,
+    "wsrc": [
+     "اليوم السابع",
+     "الجزيرة نت",
+     "الشرق",
+     "بوابة الأهرام"
+    ],
+    "he": "Trump Hints at Seizing Iranian Oil: 'We Can Make Money Like in Venezuela'",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "ترمب بشأن المسؤولين الإيرانيين: إذا لم يتصرفوا بشكل صحيح، فلن يصمدوا طويلاً",
     "src": "بي بي سي فارسي",
     "grade": "حسن",
-    "link": "https://www.bbc.com/persian/articles/cmvg2gd8nywdo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.co.uk/persian/live/c84gg2yp31get?at_medium=RSS&at_campaign=rss",
     "fa": true,
-    "at": "2026-12-24T07:49+00:00",
-    "he": "The Rise of Powerful Women in Central Asia: Female Empowerment or Nepotism?",
+    "at": "",
+    "he": "Trump Warns Iranian Officials: 'If They Don’t Behave, They Won't Last Long'",
     "via": "هيئة بث بريطانية عامة",
     "isnad": {
      "الاتصال": 1,
@@ -1199,13 +1191,13 @@
     "score": 3
    },
    {
-    "head": "حرب إيران؛ خلاف حول شن هجوم جديد وضغوط متزايدة على الاقتصاد الإيراني",
+    "head": "الوحوش والتوابيت والملابس الداخلية الحمراء؛ أغرب تقاليد عيد الميلاد ورأس السنة في العالم",
     "src": "بي بي سي فارسي",
     "grade": "حسن",
-    "link": "https://www.bbc.com/persian/articles/cw3dde17kn58o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/persian/articles/ckddd0zqml8jo?at_medium=RSS&at_campaign=rss",
     "fa": true,
-    "at": "2026-12-24T09:25+00:00",
-    "he": "Iran War: Rift Over Fresh Offensive Mounts as Economic Pressure Intensifies",
+    "at": "2026-12-25T08:14+00:00",
+    "he": "Monsters, Coffins, and Red Underwear: World's Quirkiest Christmas and New Year Traditions",
     "via": "هيئة بث بريطانية عامة",
     "isnad": {
      "الاتصال": 1,
@@ -1217,13 +1209,13 @@
     "score": 3
    },
    {
-    "head": "لغز خصخصة سايبا؛ لماذا يحظى عملاق صناعة السيارات الخاسر في إيران بكل هؤلاء المشترين؟",
+    "head": "ولاية الفقيه و«صخرة الانسداد الصلدة» في نظام الحكم",
     "src": "بي بي سي فارسي",
     "grade": "حسن",
-    "link": "https://www.bbc.com/persian/articles/cwx220xg1lz8o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.com/persian/articles/c6rrgr52vr8wo?at_medium=RSS&at_campaign=rss",
     "fa": true,
-    "at": "2026-12-24T06:15+00:00",
-    "he": "The SAIPA Privatization Mystery: Why Iran's Loss-Making Automaker Draws Surging Bids",
+    "at": "2026-12-25T07:23+00:00",
+    "he": "Wilayat al-Faqih and the 'Impenetrable Impasse' in Iran's Governance System",
     "via": "هيئة بث بريطانية عامة",
     "isnad": {
      "الاتصال": 1,
@@ -1235,14 +1227,50 @@
     "score": 3
    },
    {
-    "head": "قرباني مخاطباً استقلال: خسارة لخسارة خليفة، دعوه يبقى في ألومينيوم",
+    "head": "ترميم المغارة التي يُعتقد أنها مسقط رأس يسوع المسيح بعد نحو 600 عام",
+    "src": "بي بي سي فارسي",
+    "grade": "حسن",
+    "link": "https://www.bbc.com/persian/articles/c9333e6r3km3o?at_medium=RSS&at_campaign=rss",
+    "fa": true,
+    "at": "2026-12-25T01:36+00:00",
+    "he": "Restoration of Grotto Believed to Be Jesus's Birthplace Begins After Nearly 600 Years",
+    "via": "هيئة بث بريطانية عامة",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 5
+   },
+   {
+    "head": "عاصفة ليلة عيد الميلاد تجلب فوضى في رحلات الطيران وتحذيرات من الفيضانات في أمريكا",
+    "src": "بي بي سي فارسي",
+    "grade": "حسن",
+    "link": "https://www.bbc.com/persian/articles/cj2006ek9wr0o?at_medium=RSS&at_campaign=rss",
+    "fa": true,
+    "at": "2026-12-25T01:21+00:00",
+    "he": "Christmas Eve Storm Sparks Flight Chaos and Flood Warnings Across US",
+    "via": "هيئة بث بريطانية عامة",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "صدمة عيد الميلاد لليكرز؛ دونتشيتش يغيب عن مواجهة ليبرون جيمس",
     "src": "إيران إنترناشونال",
     "grade": "ضعيف الإسناد",
-    "link": "https://www.iranintl.com/202612241708",
+    "link": "https://www.iranintl.com/202612254044",
     "fa": true,
-    "at": "2026-12-24T21:44+00:00",
-    "img": "https://i.iranintl.com/images/rdk9umy0/production/ac6f2ad176a2a3ad97a2723ce200c9f9b4ddad6f-800x533.jpg?rect=0,58,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
-    "he": "Ghorbani to Esteghlal: Losing Khalifeh Is a Mistake, Let Him Stay at Aluminium",
+    "at": "2026-12-25T07:54+00:00",
+    "img": "https://i.iranintl.com/images/rdk9umy0/production/96d9ba3b0867e82d3d1134e3c9f1294c803e60c2-6408x4272.jpg?rect=0,459,6408,3354&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
+    "he": "Christmas Blow for Lakers: Dončić Sits Out Matchup Against LeBron James",
     "via": "قناة فارسية مقرّها لندن",
     "isnad": {
      "الاتصال": 1,
@@ -1254,71 +1282,14 @@
     "score": 2
    },
    {
-    "head": "توقعات حاسوب أوبتا العملاق؛ نهائي دوري أبطال أوروبا 2027 على الأرجح بين برشلونة وريال مدريد",
-    "src": "إيران إنترناشونال",
-    "grade": "حسن",
-    "link": "https://www.iranintl.com/202612244449",
-    "fa": true,
-    "at": "2026-12-24T21:14+00:00",
-    "img": "https://i.iranintl.com/images/rdk9umy0/production/972ad2d56d525ebacb715988d862b40270629dfe-3000x2100.jpg?rect=0,265,3000,1570&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
-    "he": "Opta Supercomputer Predicts Likely Barcelona-Real Madrid 2027 Champions League Final",
-    "via": "قناة فارسية مقرّها لندن",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 1,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "فليك، مدرب برشلونة: إذا كان عليّ اختيار لقب واحد، فسيكون دوري أبطال أوروبا",
-    "src": "إيران إنترناشونال",
-    "grade": "حسن",
-    "link": "https://www.iranintl.com/202612248550",
-    "fa": true,
-    "at": "2026-12-24T19:19+00:00",
-    "img": "https://i.iranintl.com/images/rdk9umy0/production/f00db61cad77bc860d5ff86d0ac4086206d33772-2800x1926.jpg?rect=0,282,2800,1465&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
-    "he": "Barcelona Coach Flick: If I Had to Choose One Trophy, It Would Be the Champions League",
-    "via": "قناة فارسية مقرّها لندن",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "وزارة الصحة: تسمم 666 شخصاً في مراسم الاعتكاف في المساجد",
-    "src": "إيران إنترناشونال",
-    "grade": "حسن",
-    "link": "https://www.iranintl.com/202612246547",
-    "fa": true,
-    "at": "2026-12-24T19:12+00:00",
-    "img": "https://i.iranintl.com/images/rdk9umy0/production/5554437f52d1729f7d60ed84c79b4718fbf68e51-800x557.jpg?rect=12,81,699,366&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
-    "he": "Health Ministry: 666 Poisoned During Mosque I'tikaf Observance",
-    "via": "قناة فارسية مقرّها لندن",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 1,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "استمرار صدارة استقلال وبالايش نفت آبادان في الدوري الممتاز لكرة الصالات للسيدات",
+    "head": "موعد كروي ليامال مع نجم الهلال في عطلة عيد الميلاد",
     "src": "إيران إنترناشونال",
     "grade": "ضعيف الإسناد",
-    "link": "https://www.iranintl.com/202612244129",
+    "link": "https://www.iranintl.com/202612255341",
     "fa": true,
-    "at": "2026-12-24T18:36+00:00",
-    "img": "https://i.iranintl.com/images/rdk9umy0/production/1d5ae667f8861b6acfb198ff187c4162d1220730-600x400.jpg?rect=0,43,600,314&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
-    "he": "Esteghlal and Palayesh Naft Abadan Retain Lead in Women's Premier Futsal League",
+    "at": "2026-12-25T07:36+00:00",
+    "img": "https://i.iranintl.com/images/rdk9umy0/production/df552b054655b50ac78a868e69b77e61b13761bf-1080x1440.jpg?rect=0,292,1080,565&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
+    "he": "Yamal to Face Al Hilal Star in Christmas Break Football Showdown",
     "via": "قناة فارسية مقرّها لندن",
     "isnad": {
      "الاتصال": 1,
@@ -1330,107 +1301,57 @@
     "score": 2
    },
    {
-    "head": "بعد 300 يوم من الحرب.. ماذا حققت واشنطن وتل أبيب في إيران؟",
-    "src": "الجزيرة نت",
+    "head": "اختراق نظام الجمارك في كوريا الجنوبية يعرض بيانات 860 ألف مسافر لخطر التسريب",
+    "src": "إيران إنترناشونال",
     "grade": "حسن",
-    "link": "https://www.aljazeera.net/news/2026/12/25/%d8%a8%d8%b9%d8%af-300-%d9%8a%d9%88%d9%85-%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%85%d8%a7%d8%b0%d8%a7-%d8%ad%d9%82%d9%82%d8%aa-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d9%88%d8%aa%d9%84?traffic_source=rss",
-    "fa": false,
-    "at": "2026-12-24T18:17+00:00",
-    "via": "شبكة إخبارية قطرية",
+    "link": "https://www.iranintl.com/2026122502980",
+    "fa": true,
+    "at": "2026-12-25T07:25+00:00",
+    "img": "https://i.iranintl.com/images/rdk9umy0/production/f132600caf82819cb4b17bb2e5a8685348272c45-800x475.jpg?rect=0,29,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
+    "he": "South Korea Customs Hack Exposes Data of 860,000 Travelers to Potential Leak",
+    "via": "قناة فارسية مقرّها لندن",
     "isnad": {
      "الاتصال": 1,
-     "عدالة المصدر": 1,
+     "عدالة المصدر": 0,
      "الضبط": 1,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "إيران مباشر.. انفجارات في ناقلات نفط بهرمز وواشنطن تتهم قيادة الحرس الثوري بالكذب",
-    "src": "الجزيرة نت",
-    "grade": "حسن",
-    "link": "https://www.aljazeera.net/news/liveblog/2026/12/25/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d9%86%d9%81%d8%b7?traffic_source=rss",
-    "fa": false,
-    "at": "2026-12-24T18:03+00:00",
-    "via": "شبكة إخبارية قطرية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
      "عدم الشذوذ": 1,
      "انتفاء العلة": 1
     },
     "score": 4
    },
    {
-    "head": "إسرائيل تصادر محافظ عملات رقمية مرتبطة بإيران",
-    "src": "سكاي نيوز عربية",
-    "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/middle-east/1913460-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B5%D8%A7%D8%AF%D8%B1-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A9-%D8%A8%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-    "fa": false,
-    "at": "2026-12-24T21:59+00:00",
-    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913492/95/53/1-1913492.jpg",
-    "via": "قناة إخبارية إماراتية بريطانية",
+    "head": "تأخر الحكومة في سداد مستحقات البطاقة التموينية يضع أصحاب المتاجر في مواجهة أزمة سيولة",
+    "src": "إيران إنترناشونال",
+    "grade": "ضعيف الإسناد",
+    "link": "https://www.iranintl.com/202612250896",
+    "fa": true,
+    "at": "2026-12-25T06:30+00:00",
+    "img": "https://i.iranintl.com/images/rdk9umy0/production/912265d99f4f9db02ba58b0bf89682346e429595-1532x1027.png?rect=0,113,1532,802&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
+    "he": "Delays in Government Ration Card Payments Trigger Liquidity Crunch for Store Owners",
+    "via": "قناة فارسية مقرّها لندن",
     "isnad": {
      "الاتصال": 1,
-     "عدالة المصدر": 1,
+     "عدالة المصدر": 0,
      "الضبط": 0,
      "عدم الشذوذ": 0,
      "انتفاء العلة": 1
     },
-    "score": 3
+    "score": 2
    },
    {
-    "head": "ماكرون وبزشكيان \"يتبادلان اللوم\" في مكالمة هاتفية",
-    "src": "سكاي نيوز عربية",
+    "head": "الرئيس الفرنسي يطلب من نظيره الإيراني وضع \"حد للأعمال العدائية\"، وبزشكيان يقول إن طهران لا ترغب في الحرب",
+    "src": "بي بي سي عربي",
     "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/middle-east/1913489-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A8%D8%B2%D8%B4%D9%83%D9%8A%D8%A7%D9%86-%D9%8A%D8%AA%D8%A8%D8%A7%D8%AF%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D9%84%D9%88%D9%85-%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9-%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A9",
+    "link": "https://www.bbc.com/arabic/articles/c54ggm4ve9nzo?at_medium=RSS&at_campaign=rss",
     "fa": false,
-    "at": "2026-12-24T21:15+00:00",
-    "img": "https://images.skynewsarabia.com/images/v1/2026/12/25/1913488/95/53/1-1913488.jpg",
-    "via": "قناة إخبارية إماراتية بريطانية",
+    "at": "2026-12-24T23:18+00:00",
+    "he": "Macron Urges Iranian Counterpart to 'End Hostilities'; Pezeshkian Says Tehran Seeks No War",
+    "via": "هيئة بث بريطانية عامة",
     "isnad": {
      "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "مقتدى الصدر يعلق على هجمات إيران على ناقلات نفط عراقية ودول الجوار.. ماذا قال؟",
-    "src": "CNN بالعربية",
-    "grade": "حسن",
-    "link": "https://arabic.cnn.com/middle-east/article/2026/12/24/al-sadr-comments-irans-attacks-iraqi-oil-tankers-neighborhood",
-    "fa": false,
-    "at": "2026-12-24T19:38+00:00",
-    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_96,w_5225,h_2939,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/24/images/353590.jpg",
-    "via": "شبكة إخبارية أمريكية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
+     "عدالة المصدر": 0,
      "الضبط": 0,
      "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "إيران.. قاليباف يتحدث عن أهمية \"ولاية الفقيه\" ويحذر من إضعاف دور المرشد الأعلى",
-    "src": "CNN بالعربية",
-    "grade": "حسن",
-    "link": "https://arabic.cnn.com/middle-east/article/2026/12/24/ghalibaf-importance-of-velayat-e-faqih",
-    "fa": false,
-    "at": "2026-12-24T18:13+00:00",
-    "img": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_298,w_8187,h_4605,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/24/images/353587.jpg",
-    "via": "شبكة إخبارية أمريكية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
      "انتفاء العلة": 1
     },
     "score": 3
@@ -1463,54 +1384,21 @@
      "الاتصال": 1,
      "عدالة المصدر": 1,
      "الضبط": 0,
-     "عدم الشذوذ": 0,
+     "عدم الشذوذ": 1,
      "انتفاء العلة": 1
     },
-    "score": 3
-   },
-   {
-    "head": "زامير: أحبطنا مخطط إيران لتدمير إسرائيل.. والجبهات لا تزال مفتوحة",
-    "src": "صحيفة الخليج",
-    "grade": "حسن",
-    "link": "https://www.alkhaleej.ae/2026-12-22/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B2%D8%A7%D9%85%D9%8A%D8%B1-%D8%A3%D8%AD%D8%A8%D8%B7%D9%86%D8%A7-%D9%85%D8%AE%D8%B7%D8%B7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D9%84%D8%A7-%D8%AA%D8%B2%D8%A7%D9%84-%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9",
-    "fa": false,
-    "at": "2026-12-22T08:45+00:00",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
+    "score": 4
    }
   ],
   "تقنية": [
    {
-    "head": "سحرة ومنجمون في وادي السيليكون.. لماذا تستعين بهم شركات الذكاء الاصطناعي؟",
+    "head": "من حفل زفاف افتراضي لاختراقات حقيقية.. بوادر لخروج الذكاء الاصطناعي عن السيطرة",
     "src": "العربية",
     "grade": "حسن",
-    "link": "https://www.alarabiya.net/aswaq/special-stories/2026/12/24/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B3%D9%8A%D9%84%D9%8A%D9%83%D9%88%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B3%D8%AD%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85%D9%8A%D9%86-%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D8%B5%D8%A9-",
+    "link": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/25/%D9%85%D9%86-%D8%AD%D9%81%D9%84-%D8%B2%D9%81%D8%A7%D9%81-%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A-%D9%84%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82%D8%A7%D8%AA-%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9-%D8%A8%D9%88%D8%A7%D8%AF%D8%B1-%D9%84%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9",
     "fa": false,
-    "at": "2026-12-24T05:02+00:00",
-    "he": "Witches and Astrologers in Silicon Valley: Why AI Firms Are Turning to Them",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "بنك اليابان: طفرة الذكاء الاصطناعي تدفع التضخم للارتفاع",
-    "src": "سكاي نيوز عربية",
-    "grade": "حسن",
-    "link": "https://www.skynewsarabia.com/business/1913380-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%B7%D9%81%D8%B1%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D8%AF%D9%81%D8%B9-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%84%D9%84%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9",
-    "fa": false,
-    "at": "2026-12-24T10:34+00:00",
-    "he": "Bank of Japan: AI Boom Driving Up Inflation",
+    "at": "2026-12-25T08:11+00:00",
+    "he": "From Virtual Weddings to Real Breaches: Signs AI Is Spiraling Out of Control",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1521,30 +1409,13 @@
     "score": 4
    },
    {
-    "head": "هل يخرج الذكاء الاصطناعي عن السيطرة؟ دراسة من داخل \"أنثروبيك\" تثير المخاوف",
-    "src": "CNN Arabic",
-    "grade": "حسن",
-    "link": "https://arabic.cnn.com/miscellaneous/article/2026/12/23/anthropics-internal-ai-agents-capable-going-rogue-without-being-caught",
-    "fa": false,
-    "at": "2026-12-23T12:37+00:00",
-    "he": "Is AI Spiraling Out of Control? Internal Anthropic Study Raises Concerns",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
-    "head": "آلاف وكلاء الذكاء الاصطناعي يديرون أعمال \"أنثروبيك\".. والموظفون يحاولون اللحاق بهم",
+    "head": "ترامب يتجه لتشديد قيود رقائق الذكاء الاصطناعي.. والصين تتوعد بالرد",
     "src": "العربية",
     "grade": "حسن",
-    "link": "https://www.alarabiya.net/technology/ai/2026/12/24/%D8%A7%D9%84%D8%A7%D9%81-%D9%88%D9%83%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%AF%D9%8A%D8%B1%D9%88%D9%86-%D8%A7%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%86%D8%AB%D8%B1%D9%88%D8%A8%D9%8A%D9%83-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%88%D9%86-%D9%8A%D8%AD%D8%A7%D9%88%D9%84%D9%88%D9%86-%D8%A7%D9%84%D9%84%D8%AD%D8%A7%D9%82-%D8%A8%D9%87%D9%850",
+    "link": "https://www.alarabiya.net/aswaq/economy/2026/12/25/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D8%AA%D8%B4%D8%AF%D9%8A%D8%AF-%D9%82%D9%8A%D9%88%D8%AF-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF",
     "fa": false,
-    "at": "2026-12-24T08:47+00:00",
-    "he": "Thousands of AI Agents Run Anthropic's Operations as Employees Strive to Keep Pace",
+    "at": "2026-12-25T06:50+00:00",
+    "he": "Trump Moves to Tighten AI Chip Curbs; China Vows Retaliation",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1555,14 +1426,31 @@
     "score": 4
    },
    {
-    "head": "طلبوا الإذن 61 ألف مرة.. وكلاء أنثروبيك يدفنون أنفسهم في البيروقراطية",
+    "head": "هل وقعت في حب \"شات جي بي تي\"؟ علامات تكشف تعلقك العاطفي بالذكاء الاصطناعي",
     "src": "الجزيرة نت",
     "grade": "حسن",
-    "link": "https://www.aljazeera.net/tech/2026/12/24/%D8%B7%D9%84%D8%A8%D9%88%D8%A7-%D8%A7%D9%84%D8%A5%D8%B0%D9%86-61-%D8%A3%D9%84%D9%81-%D9%85%D8%B1%D8%A9-%D9%88%D9%83%D9%84%D8%A7%D8%A1-%D8%A3%D9%86%D8%AB%D8%B1%D9%88%D8%A8%D9%8A%D9%83",
+    "link": "https://www.aljazeera.net/family/2026/12/24/6-%D8%B9%D9%84%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D8%B9%D9%84%D9%82%D9%83-%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%81%D9%8A-%D8%A8%D9%80%D8%B4%D8%A7%D8%AA-%D8%AC%D9%8A-%D8%A8%D9%8A",
     "fa": false,
-    "at": "2026-12-24T12:59+00:00",
-    "img": "https://www.aljazeera.net/wp-content/uploads/2026/11/reuters_6af302a6-1794310822.jpg?resize=1920%2C1440",
-    "he": "61,000 Permission Requests: Anthropic Agents Get Mired in Bureaucracy",
+    "at": "2026-12-24T16:53+00:00",
+    "img": "https://www.aljazeera.net/wp-content/uploads/2026/12/2148826035-1798130288.jpg?resize=1500%2C1080",
+    "he": "Falling for ChatGPT? Signs of Emotional Attachment to AI",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "الذكاء الاصطناعي يضاعف هجمات القرصنة.. وتحذيرات من أضرار أكبر في 2027",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/technology/cybersecurity-privacy/2026/12/24/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%B6%D8%A7%D8%B9%D9%81-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B1%D8%B5%D9%86%D8%A9-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D8%B6%D8%B1%D8%A7%D8%B1-%D8%A7%D9%83%D8%A8%D8%B1-%D9%81%D9%8A-2027",
+    "fa": false,
+    "at": "2026-12-24T08:21+00:00",
+    "he": "AI Doubles Cyberattacks as Warnings Mount Over Greater Damage by 2027",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1573,14 +1461,32 @@
     "score": 5
    },
    {
-    "head": "الذكاء الاصطناعي في مواجهة القراصنة.. آبل تسد ثغرة خطيرة في آيفون",
+    "head": "توفير 96% من الطاقة.. خدعة رياضية تقدم \"حلا سحريا\" لمشكلة الذكاء الاصطناعي",
     "src": "الجزيرة نت",
     "grade": "حسن",
-    "link": "https://www.aljazeera.net/tech/2026/12/24/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B5%D9%86%D8%A9",
+    "link": "https://www.ajnet.me/science/2026/12/23/96-%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D9%84%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%87%D9%84-%D9%88%D8%AC%D8%AF-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D9%84",
     "fa": false,
-    "at": "2026-12-24T20:19+00:00",
-    "img": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b2d3238-1798124088.jpg?resize=1920%2C1440",
-    "he": "AI vs. Hackers: Apple Patches Critical iPhone Flaw",
+    "at": "2026-12-23T14:48+00:00",
+    "img": "https://www.ajnet.me/wp-content/uploads/2026/12/lall-1798037082.jpeg?resize=1920%2C1440",
+    "he": "96% Energy Savings: Mathematical Trick Offers 'Magic Solution' to AI Challenge",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 5
+   },
+   {
+    "head": "تصاعد قياسي بالهجمات الإلكترونية المدعومة بالذكاء الاصطناعي",
+    "src": "سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.skynewsarabia.com/technology/1913417-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A-%D8%A8%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D8%B9%D9%88%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+    "fa": false,
+    "at": "2026-12-25T06:52+00:00",
+    "img": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913416/1200/630/1-1913416.png",
+    "he": "AI-Powered Cyberattacks Reach Record High",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1591,14 +1497,14 @@
     "score": 4
    },
    {
-    "head": "تطبيق ChatGPT الجديد لقطاع الخدمات المالية يصبح أكثر ذكاءً مع GPT-6.3 Astra",
+    "head": "إصدار ChatGPT الجديد للخدمات المالية يصبح أكثر ذكاءً مع GPT-6.3 Astra",
     "src": "أوبن إيه آي",
     "grade": "صحيح",
     "link": "https://openai.com/index/chatgpt-financial-services-updates",
     "fa": false,
     "at": "2026-12-22T19:00+00:00",
     "en": true,
-    "he": "New ChatGPT App for Financial Services Gets Smarter with GPT-6.3 Astra",
+    "he": "New Financial Services ChatGPT Edition Gets Smarter With GPT-6.3 Astra",
     "via": "مختبر أبحاث",
     "isnad": {
      "الاتصال": 2,
@@ -1610,21 +1516,24 @@
     "score": 6
    },
    {
-    "head": "وداعاً لعباءة الإخفاء التقليدية.. باحث روسي يكشف طريقة نظرية للاختفاء الكهرومغناطيسي",
-    "src": "العربية",
-    "grade": "حسن",
-    "link": "https://www.alarabiya.net/technology/in-focus/2026/12/22/%D9%88%D8%AF%D8%A7%D8%B9%D8%A7-%D9%84%D8%B9%D8%A8%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AE%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AD%D8%AB-%D8%B1%D9%88%D8%B3%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AE%D8%AA%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D9%88%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A",
+    "head": "توفير رقابة أمنية في الوقت الفعلي لوكلاء الذكاء الاصطناعي",
+    "src": "ديب مايند",
+    "grade": "صحيح",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "fa": false,
-    "at": "2026-12-22T11:00+00:00",
-    "he": "Beyond the Traditional Invisibility Cloak: Russian Researcher Unveils Theoretical Method for Electromagnetic Concealment",
+    "at": "2026-12-22T14:02+00:00",
+    "en": true,
+    "img": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+    "he": "Providing Real-Time Security Oversight for AI Agents",
+    "via": "مختبر أبحاث — غوغل",
     "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
+     "الاتصال": 2,
+     "عدالة المصدر": 2,
      "الضبط": 0,
-     "عدم الشذوذ": 0,
+     "عدم الشذوذ": 1,
      "انتفاء العلة": 1
     },
-    "score": 3
+    "score": 6
    },
    {
     "head": "أغرب التجارب التقنية في 2026... حين يتحول الخيال العلمي إلى أبحاث مختبرية",
@@ -1633,7 +1542,7 @@
     "link": "https://aawsat.com/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/5355954-%D8%A3%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-2026-%D8%AD%D9%8A%D9%86-%D9%8A%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-%D8%A5%D9%84%D9%89-%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB-%D9%85%D8%AE%D8%AA%D8%A8%D8%B1%D9%8A%D8%A9",
     "fa": false,
     "at": "2026-12-23T10:40+00:00",
-    "he": "2026's Strangest Tech Experiments: When Sci-Fi Becomes Lab Research",
+    "he": "2026's Strangest Tech Experiments: When Sci-Fi Enters Lab Research",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1650,7 +1559,7 @@
     "link": "https://www.alarabiya.net/aswaq/videos/closing-bell/2026/12/24/wsj-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%B1%D8%AE%D9%8A%D8%B5%D8%A9-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D9%86%D9%87%D8%A7%D9%8A%D8%AA%D9%87-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D9%86%D8%B5%D9%81-%D9%82%D8%B1%D9%86",
     "fa": false,
     "at": "2026-12-24T14:43+00:00",
-    "he": "WSJ: The Era of Cheap Technology Draws to a Close After More Than Half a Century",
+    "he": "WSJ: Era of Cheap Tech Nears End After Over Half a Century",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1661,13 +1570,13 @@
     "score": 3
    },
    {
-    "head": "تجربة ذكاء اصطناعي تربك الشرطة البريطانية.. وقت التدقيق تجاوز ما وفرته التقنية",
-    "src": "العربية",
+    "head": "المفاعلات المعيارية.. شريان الطاقة الخفي للسيادة التقنية والبنية التحتية",
+    "src": "الجزيرة نت",
     "grade": "حسن",
-    "link": "https://www.alarabiya.net/technology/ai/2026/12/23/%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D8%B1%D8%A8%D9%83-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D8%AA%D8%AF%D9%82%D9%8A%D9%82-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%85%D8%A7-%D9%88%D9%81%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9",
+    "link": "https://www.aljazeera.net/tech/2026/12/25/%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%B9%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%A7%D8%B1%D9%8A%D8%A9-%D8%B4%D8%B1%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9",
     "fa": false,
-    "at": "2026-12-23T15:38+00:00",
-    "he": "AI Trial Confounds UK Police as Verification Outlasts Time Saved",
+    "at": "2026-12-25T06:00+00:00",
+    "he": "Modular Reactors: The Hidden Powerhouse of Tech Sovereignty and Infrastructure",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1676,6 +1585,78 @@
      "انتفاء العلة": 1
     },
     "score": 3
+   },
+   {
+    "head": "\"التخصصي\" يطبق تقنية لحماية قدرات الكلام خلال جراحات الدماغ",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/saudi-today/2026/12/24/%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A-%D9%8A%D8%B7%D8%A8%D9%82-%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D9%85-%D8%AE%D9%84%D8%A7%D9%84-%D8%AC%D8%B1%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+    "fa": false,
+    "at": "2026-12-24T12:43+00:00",
+    "he": "King Faisal Specialist Hospital Deploys Tech to Protect Speech During Brain Surgery",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "ترمب يوقع مرسوماً يقيد وصول الصين إلى رقائق الذكاء الاصطناعي",
+    "src": "إيران إنترناشونال",
+    "grade": "حسن",
+    "link": "https://www.iranintl.com/2026122592550",
+    "fa": true,
+    "at": "2026-12-25T09:00+00:00",
+    "img": "https://i.iranintl.com/images/rdk9umy0/production/8fbea6a1a45cd74891fa38322961a90ca6d09a14-800x571.jpg?rect=0,77,800,419&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
+    "he": "Trump Signs Decree Restricting China's Access to AI Chips",
+    "via": "قناة فارسية مقرّها لندن",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 0,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "جمارك كوريا الجنوبية: نظامنا تعرض لهجوم قرصنة باستخدام الذكاء الاصطناعي",
+    "src": "إيران إنترناشونال",
+    "grade": "حسن",
+    "link": "https://www.iranintl.com/202612255279",
+    "fa": true,
+    "at": "2026-12-25T06:23+00:00",
+    "img": "https://i.iranintl.com/images/rdk9umy0/production/e96d696eb3ae3c0f760d8707821acb4d800aa0a5-678x452.jpg?rect=0,97,678,355&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
+    "he": "South Korea Customs: System Struck by AI-Powered Cyberattack",
+    "via": "قناة فارسية مقرّها لندن",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 0,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "هل يتسبب الذكاء الاصطناعي في الجائحة المقبلة؟",
+    "src": "اندبندنت عربية",
+    "grade": "حسن",
+    "link": "https://www.independent.co.uk/news/uk/home-news/ai-pandemic-biological-warfare-artificial-intelligence-b3106509.html",
+    "fa": false,
+    "at": "2026-12-24T14:02+00:00",
+    "via": "نسخة عربية من الإندبندنت البريطانية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 1,
+     "انتفاء العلة": 1
+    },
+    "score": 4
    },
    {
     "head": "هذا ما يفعله ترمب لتحصين جداره مع المكسيك بالذكاء الاصطناعي",
@@ -1684,23 +1665,6 @@
     "link": "https://www.independent.co.uk/news/world/americas/trump-border-wall-ai-surveillance-b3105246.html",
     "fa": false,
     "at": "2026-12-24T12:24+00:00",
-    "via": "نسخة عربية من الإندبندنت البريطانية",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 3
-   },
-   {
-    "head": "عندما يستعين الذكاء الاصطناعي بالبشر لإنجاز مهامه",
-    "src": "اندبندنت عربية",
-    "grade": "حسن",
-    "link": "https://www.independent.co.uk/tech/ai-agents-humans-tech-b3103028.html?reloaded=1-restored",
-    "fa": false,
-    "at": "2026-12-22T13:59+00:00",
     "via": "نسخة عربية من الإندبندنت البريطانية",
     "isnad": {
      "الاتصال": 1,
@@ -1733,14 +1697,14 @@
     "score": 5
    },
    {
-    "head": "سوناتة لآلة أخرى",
+    "head": "سونيت لآلة أخرى",
     "src": "أوبن إيه آي",
     "grade": "حسن",
     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "fa": false,
     "at": "2026-12-23T00:00+00:00",
     "en": true,
-    "he": "Sonata for Another Machine",
+    "he": "Sonnet for Another Machine",
     "via": "مختبر أبحاث",
     "isnad": {
      "الاتصال": 2,
@@ -1752,33 +1716,14 @@
     "score": 5
    },
    {
-    "head": "تحديث بشأن منهجية OpenAI في ملفات السلامة",
+    "head": "تحديث بشأن نهج OpenAI في حالات الأمان",
     "src": "أوبن إيه آي",
     "grade": "حسن",
     "link": "https://openai.com/index/openai-safety-cases-update",
     "fa": false,
     "at": "2026-12-22T12:00+00:00",
     "en": true,
-    "he": "Update on OpenAI's Safety Case Methodology",
-    "via": "مختبر أبحاث",
-    "isnad": {
-     "الاتصال": 2,
-     "عدالة المصدر": 2,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 5
-   },
-   {
-    "head": "افتتاح مكتب لشركة OpenAI في كندا",
-    "src": "أوبن إيه آي",
-    "grade": "حسن",
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "fa": false,
-    "at": "2026-12-22T00:00+00:00",
-    "en": true,
-    "he": "OpenAI Opens Office in Canada",
+    "he": "Update on OpenAI’s Approach to Safety Cases",
     "via": "مختبر أبحاث",
     "isnad": {
      "الاتصال": 2,
@@ -1792,30 +1737,13 @@
   ],
   "اقتصاد": [
    {
-    "head": "الأسهم الآسيوية تهبط مع تراجع أسهم التكنولوجيا وسط ترقب لعقدة تصدير الرقائق",
-    "src": "صحيفة الخليج",
-    "grade": "حسن",
-    "link": "https://www.alkhaleej.ae/2026-12-23/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A2%D8%B3%D9%8A%D9%88%D9%8A%D8%A9-%D8%AA%D9%87%D8%A8%D8%B7-%D9%85%D8%B9-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%84%D8%B9%D9%82%D8%AF%D8%A9-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
-    "fa": false,
-    "at": "2026-12-23T06:21+00:00",
-    "he": "Asian Equities Slump Led by Tech Amid Lingering Chip Export Impasse",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 1,
-     "الضبط": 0,
-     "عدم الشذوذ": 1,
-     "انتفاء العلة": 1
-    },
-    "score": 4
-   },
-   {
     "head": "أبرز الخاسرين في عالم التكنولوجيا خلال 2026.. ارتفاع في الأسعار وأزمات البنية التحتية",
     "src": "العربية",
     "grade": "حسن",
     "link": "https://www.alarabiya.net/technology/in-focus/2026/12/24/%D8%A7%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%AE%D8%A7%D8%B3%D8%B1%D9%8A%D9%86-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-2026-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D9%88%D8%A7%D8%B2%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-",
     "fa": false,
     "at": "2026-12-24T16:01+00:00",
-    "he": "Tech's Biggest Losers in 2026: Surging Costs and Infrastructure Crises",
+    "he": "Tech's Biggest Losers of 2026: Soaring Prices and Infrastructure Crises",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1826,32 +1754,13 @@
     "score": 4
    },
    {
-    "head": "عمال عقود الغاز في جنوب إيران يضربون عن العمل احتجاجاً على التمييز وتأخر دفع الرواتب",
-    "src": "إيران إنترناشونال",
-    "grade": "ضعيف الإسناد",
-    "link": "https://www.iranintl.com/202612247866",
-    "fa": true,
-    "at": "2026-12-24T18:51+00:00",
-    "img": "https://i.iranintl.com/images/rdk9umy0/production/dd0e0e3ae91262ad3518285c07f5b098e6fd7e67-747x498.jpg?rect=68,143,667,349&w=1200&h=628&fm=jpg&q=85&fit=max&auto=format",
-    "he": "Contract Gas Workers Strike in Southern Iran Over Discrimination and Pay Delays",
-    "via": "قناة فارسية مقرّها لندن",
-    "isnad": {
-     "الاتصال": 1,
-     "عدالة المصدر": 0,
-     "الضبط": 0,
-     "عدم الشذوذ": 0,
-     "انتفاء العلة": 1
-    },
-    "score": 2
-   },
-   {
-    "head": "الهدنة التجارية تدعم مكاسب وول ستريت وترفع الأسهم الأوروبية",
-    "src": "الجزيرة نت",
+    "head": "الأسهم الآسيوية تهبط مع تراجع أسهم التكنولوجيا وسط ترقب لعقدة تصدير الرقائق",
+    "src": "صحيفة الخليج",
     "grade": "حسن",
-    "link": "https://www.aljazeera.net/ebusiness/2026/12/25/%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d8%af%d8%b9%d9%85-%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d9%88%d9%88%d9%84-%d8%b3%d8%aa%d8%b1%d9%8a%d8%aa?traffic_source=rss",
+    "link": "https://www.alkhaleej.ae/2026-12-23/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A2%D8%B3%D9%8A%D9%88%D9%8A%D8%A9-%D8%AA%D9%87%D8%A8%D8%B7-%D9%85%D8%B9-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%84%D8%B9%D9%82%D8%AF%D8%A9-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
     "fa": false,
-    "at": "2026-12-24T18:38+00:00",
-    "via": "شبكة إخبارية قطرية",
+    "at": "2026-12-23T06:21+00:00",
+    "he": "Asian Equities Drop as Tech Slumps Ahead of Chip Export Deadlock",
     "isnad": {
      "الاتصال": 1,
      "عدالة المصدر": 1,
@@ -1860,6 +1769,89 @@
      "انتفاء العلة": 1
     },
     "score": 4
+   },
+   {
+    "head": "فائض الميزان التجاري للسعودية يقفز 160% في أكتوبر بدعم من صادرات النفط",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/aswaq/economy/2026/12/24/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-489-%D9%81%D9%8A-%D8%A7%D9%83%D8%AA%D9%88%D8%A8%D8%B1",
+    "fa": false,
+    "at": "2026-12-24T05:46+00:00",
+    "w": 5,
+    "wsrc": [
+     "مباشر",
+     "صحيفة عاجل",
+     "صحيفة صراحة الالكترونية",
+     "الجزيرة نت"
+    ],
+    "he": "Saudi Trade Surplus Surges 160% in October Driven by Oil Exports",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "أين تستثمر أموالك في 2027؟.. خريطة الفرص من أكبر مدير أصول بأوروبا",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/aswaq/special-stories/2026/12/24/%D8%A7%D9%8A%D9%86-%D8%AA%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D8%A7%D9%85%D9%88%D8%A7%D9%84%D9%83-%D9%81%D9%8A-2027-%D8%A7%D9%83%D8%A8%D8%B1-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D8%B5%D9%88%D9%84-%D8%A8%D8%A7%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%8A%D9%83%D8%B4%D9%81-%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D8%B5",
+    "fa": false,
+    "at": "2026-12-25T08:46+00:00",
+    "w": 5,
+    "wsrc": [
+     "صحيفة الوطن",
+     "مبتدا",
+     "CNBC عربية",
+     "العربي الجديد"
+    ],
+    "he": "Where to Invest in 2027? European Top Asset Manager Maps Out Opportunities",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 1,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 4
+   },
+   {
+    "head": "رفضت \"فورد\" زيادة راتبه دولاراً واحداً فأسس شركة بتريليون دولار",
+    "src": "العربية",
+    "grade": "حسن",
+    "link": "https://www.alarabiya.net/aswaq/special-stories/2026/12/24/%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF-%D8%BA%D9%8A%D8%B1-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%83%D9%8A%D9%81-%D8%AE%D8%B3%D8%B1%D8%AA-%D9%81%D9%88%D8%B1%D8%AF-%D9%85%D8%A4%D8%B3%D8%B3-tsmc-",
+    "fa": false,
+    "at": "2026-12-24T10:23+00:00",
+    "he": "Denied a $1 Raise at Ford, He Built a $1 Trillion Company",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
+   },
+   {
+    "head": "الفيدرالي في طريقه لرفع الفائدة في يناير ومارس",
+    "src": "سكاي نيوز عربية",
+    "grade": "حسن",
+    "link": "https://www.skynewsarabia.com/business/1913582-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D9%85%D8%A7%D8%B1%D8%B3",
+    "fa": false,
+    "at": "2026-12-25T08:36+00:00",
+    "img": "https://images.skynewsarabia.com/images/v1/2026/09/25/1894440/95/53/1-1894440.JPG",
+    "via": "قناة إخبارية إماراتية بريطانية",
+    "isnad": {
+     "الاتصال": 1,
+     "عدالة المصدر": 1,
+     "الضبط": 0,
+     "عدم الشذوذ": 0,
+     "انتفاء العلة": 1
+    },
+    "score": 3
    }
   ],
   "Kuwait & Gulf": [
@@ -1950,10 +1942,10 @@
      "الاتصال": 1,
      "عدالة المصدر": 1,
      "الضبط": 1,
-     "عدم الشذوذ": 1,
+     "عدم الشذوذ": 0,
      "انتفاء العلة": 1
     },
-    "score": 5
+    "score": 4
    },
    {
     "head": "مصر تفرض ضوابط جديدة لدخول اليمنيين اعتباراً من يناير 2027 https://ara.tv/a5srq",
@@ -2040,10 +2032,10 @@
      "الاتصال": 1,
      "عدالة المصدر": 1,
      "الضبط": 1,
-     "عدم الشذوذ": 0,
+     "عدم الشذوذ": 1,
      "انتفاء العلة": 1
     },
-    "score": 4
+    "score": 5
    },
    {
     "head": "العراق: استهداف ناقلتي نفط بمسيّرة جنوب ميناء البصرة https://ara.tv/4hfd9",
@@ -2094,10 +2086,10 @@
      "الاتصال": 1,
      "عدالة المصدر": 1,
      "الضبط": 1,
-     "عدم الشذوذ": 0,
+     "عدم الشذوذ": 1,
      "انتفاء العلة": 1
     },
-    "score": 4
+    "score": 5
    },
    {
     "head": "—❗️🇺🇸/🇰🇼/🇮🇷 The attack on U.S. bases in Kuwait is still ongoing@Middle_East_Spectator",
